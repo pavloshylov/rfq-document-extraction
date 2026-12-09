@@ -1,0 +1,105 @@
+{
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-8457",
+  "date": "2026-11-21",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "6007-3RS",
+    "description": "Ball bearing 6007 sealed 2RS",
+    "qty": 4,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": "please confirm lead time"
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "RL3056",
+    "description": "2\" tee",
+    "qty": 12,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "DIN933 M8x40 A4",
+    "description": "Hex bolt",
+    "qty": 100,
+    "unit": "each",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "DIN934-M6-8ZZ",
+    "description": "Hex nut M6 zp",
+    "qty": 1,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "TE-050-BR",
+    "description": "Tee (as before)",
+    "qty": 12,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "DIN1255-M8-8.8Z",
+    "description": "Washer M8 DIN125 8.8 ZP",
+    "qty": 8,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "NP-150-RB",
+    "description": "1-1/2\" BR hex nipple",
+    "qty": 10,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Union 1-1/4\" brass",
+    "qty": 100,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Hydraulic hose 1/2\" 2SN, 10 m coil",
+    "qty": 20,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": "BV-100-BR-25",
+    "description": "Ball valve 1 inch brass PN25",
+    "qty": 20,
+    "unit": "each",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 900,
+  "sec": 4.8,
+  "tries": 1
+ }
+}

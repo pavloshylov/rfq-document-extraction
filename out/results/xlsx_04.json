@@ -1,0 +1,367 @@
+{
+ "doc_id": "xlsx_04",
+ "type": "xlsx",
+ "file": "docs/xlsx_04.xlsx",
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-211",
+  "date": "2026-11-25"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "6306",
+    "description": "Ball bearing (as before)",
+    "qty": 12.0,
+    "unit": "pc",
+    "requested_date": "2027-01-01",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10589",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10589",
+      "mpn": "6306",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10211",
+      "mpn": "6010",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10043",
+      "mpn": "6002",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Ball valve DN32 SS316",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": "NW-11450",
+    "confidence": 0.8,
+    "method": "llm_rerank",
+    "llm_used": true,
+    "reason": "DN32 is equivalent to 1-1/4 BSP and SS316 matches stainless steel 316, making NW-11450 the only candidate satisfying all specifications.",
+    "candidates": [
+     {
+      "sku": "NW-11450",
+      "mpn": "BV-125-SS-40",
+      "score": 0.951,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11436",
+      "mpn": "BV-125-BR-16",
+      "score": 0.946,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11443",
+      "mpn": "BV-125-BR-25",
+      "score": 0.945,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11485",
+      "mpn": "BV-150-SS-40",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11345",
+      "mpn": "BV-050-SS-40",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 1.25
+    },
+    "llm_usage": {
+     "in": 420,
+     "out": 72,
+     "sec": 5.42,
+     "tries": 1
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "6308",
+    "description": "Ball bearing 6308 open",
+    "qty": 4.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10631",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10631",
+      "mpn": "6308",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10547",
+      "mpn": "6304",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10589",
+      "mpn": "6306",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6308",
+     "seal": "open"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "CP 100 BR",
+    "description": "Spare coupling",
+    "qty": 8.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-12031",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-12031",
+      "mpn": "CP-100-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12003",
+      "mpn": "CP-050-BR",
+      "score": 0.638,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12045",
+      "mpn": "CP-125-BR",
+      "score": 0.638,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12017",
+      "mpn": "CP-075-BR",
+      "score": 0.638,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12059",
+      "mpn": "CP-150-BR",
+      "score": 0.638,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "coupling"
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "BV 050 SS 40",
+    "description": "Ball valve 1/2 inch stainless 40 bar",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "urgent"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11345",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11345",
+      "mpn": "BV-050-SS-40",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11485",
+      "mpn": "BV-150-SS-40",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11450",
+      "mpn": "BV-125-SS-40",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11415",
+      "mpn": "BV-100-SS-40",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11520",
+      "mpn": "BV-200-SS-40",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 0.5,
+     "pn": 40,
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 409,
+  "extract_out": 132,
+  "extract_sec": 8.44,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 420,
+  "rerank_out": 72,
+  "wall_sec": 5.64
+ }
+}

@@ -1,0 +1,712 @@
+{
+ "doc_id": "pdf_13",
+ "type": "pdf",
+ "file": "docs/pdf_13.pdf",
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-1966",
+  "date": "2026-10-08"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "RL4122",
+    "description": "Screw hex head DIN933 M8",
+    "qty": 50.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10827",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10827",
+      "mpn": "DIN933-M8x35-A2",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10813",
+      "mpn": "DIN933-M8x30-8.8Z",
+      "score": 0.935,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10876",
+      "mpn": "DIN933-M8x50-8.8Z",
+      "score": 0.935,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10771",
+      "mpn": "DIN933-M8x20-8.8Z",
+      "score": 0.933,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10834",
+      "mpn": "DIN933-M8x35-8.8Z",
+      "score": 0.933,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "std": "933"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "6306",
+    "description": "Deep groove ball bearing 6306 open",
+    "qty": 6.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10589",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10589",
+      "mpn": "6306",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10547",
+      "mpn": "6304",
+      "score": 0.24,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.24,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10127",
+      "mpn": "6006",
+      "score": 0.24,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10484",
+      "mpn": "6301",
+      "score": 0.24,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6306",
+     "seal": "open"
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "6205-ZZ",
+    "description": "Ball bearing",
+    "qty": 50.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10351",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10351",
+      "mpn": "6205-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "DN20 brass ball valve PN25",
+    "qty": 1.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11373",
+    "confidence": 0.9568,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11373",
+      "mpn": "BV-075-BR-25",
+      "score": 0.957,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11478",
+      "mpn": "BV-150-BR-25",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11338",
+      "mpn": "BV-050-BR-25",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11443",
+      "mpn": "BV-125-BR-25",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11408",
+      "mpn": "BV-100-BR-25",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 0.75,
+     "pn": 25,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 1.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "DIN393-M12x80-A2",
+    "description": "M12x80 hex bolt A2-70",
+    "qty": 4.0,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11051",
+    "confidence": 0.9295,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11051",
+      "mpn": "DIN933-M12x80-A2",
+      "score": 0.929,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11107",
+      "mpn": "DIN933-M16x80-A2",
+      "score": 0.377,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11009",
+      "mpn": "DIN933-M12x40-A2",
+      "score": 0.376,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10995",
+      "mpn": "DIN933-M12x30-A2",
+      "score": 0.375,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11023",
+      "mpn": "DIN933-M12x50-A2",
+      "score": 0.375,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M12",
+     "length": 80,
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "DIN933-M10x255-8.8\nZ",
+    "description": "hex blt M10x25 zp 8.8",
+    "qty": 4.0,
+    "unit": "box of 100",
+    "requested_date": "2026-11-13",
+    "notes": null
+   },
+   "flags": [
+    "part_not_in_source"
+   ],
+   "match": {
+    "tie": false,
+    "sku": "NW-10897",
+    "confidence": 0.9406,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10897",
+      "mpn": "DIN933-M10x25-8.8Z",
+      "score": 0.941,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10960",
+      "mpn": "DIN933-M10x50-8.8Z",
+      "score": 0.375,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10792",
+      "mpn": "DIN933-M8x25-8.8Z",
+      "score": 0.365,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10729",
+      "mpn": "DIN933-M6x25-8.8Z",
+      "score": 0.364,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10981",
+      "mpn": "DIN933-M10x60-8.8Z",
+      "score": 0.363,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 25,
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 400.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "RL2801",
+    "description": "Ball bearing (as before)",
+    "qty": 6.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-13",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10043",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10043",
+      "mpn": "6002",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10211",
+      "mpn": "6010",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10169",
+      "mpn": "6008",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "RL3478",
+    "description": "Ball bearing",
+    "qty": 8.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10015",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10015",
+      "mpn": "6000-ZZ",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": "RL6571",
+    "description": "Tee 1-1/4\"",
+    "qty": 8.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11737",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11737",
+      "mpn": "TE-125-SS",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11730",
+      "mpn": "TE-125-BR",
+      "score": 0.946,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11744",
+      "mpn": "TE-125-GI",
+      "score": 0.941,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11758",
+      "mpn": "TE-150-SS",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11695",
+      "mpn": "TE-075-SS",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "tee",
+     "size_in": 1.25
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Ball bearing 6004 open type",
+    "qty": 25.0,
+    "unit": "pcs",
+    "requested_date": "2026-10-31",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10085",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10085",
+      "mpn": "6004",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10547",
+      "mpn": "6304",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10316",
+      "mpn": "6204",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10022",
+      "mpn": "6001",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6004",
+     "seal": "open"
+    }
+   },
+   "qty_base": 25.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 714,
+  "extract_sec": 73.54,
+  "extract_tries": 6,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.73
+ }
+}

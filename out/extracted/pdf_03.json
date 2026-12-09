@@ -1,0 +1,114 @@
+{
+ "extraction": {
+  "customer": "Harbor Mechanical Ltd",
+  "rfq_no": "HM-26-6347",
+  "date": "2026-11-15",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "40x90x23 shielded ZZ ball bearing",
+    "qty": 8,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "6304",
+    "description": "Ball bearing - spare",
+    "qty": 2,
+    "unit": "pc",
+    "requested_date": "2026-12-21",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "6007 2RS1",
+    "description": "Ball bearing - spare",
+    "qty": 50,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "for planned shutdown"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6210-ZZ",
+    "description": "Ball bearing",
+    "qty": 6,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "HM-2688",
+    "description": "Hex bolt M8",
+    "qty": 100,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "urgent"
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "63100-2RS",
+    "description": "brg 6310 2RS",
+    "qty": 12,
+    "unit": "pc",
+    "requested_date": "2026-12-18",
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "6309",
+    "description": "Ball bearing",
+    "qty": 6,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "partial delivery OK"
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Hydraulic hose 1/2\" 2SN, 10 m coil",
+    "qty": 20,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "EL90-078-SS",
+    "description": "3/4 inch SS316 elbow 90°",
+    "qty": 5,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Ball bearing 6302 metal shielded",
+    "qty": 6,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 11,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6000",
+    "qty": 8,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "urgent"
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 724,
+  "sec": 2.73,
+  "tries": 1
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "extraction": {
+  "customer": "Rideline Packaging Co.",
+  "rfq_no": "RP-RFQ-6041",
+  "date": "2026-10-18",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "RL7457",
+    "description": "12x37x12 ball bearing",
+    "qty": 4,
+    "unit": "box of 10",
+    "requested_date": "2026-11-02",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Hex bolt M5x20 A2",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": "2026-11-24",
+    "notes": "urgent"
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6203 ZZ",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-11-20",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6405-2RS",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": "2026-10-31",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "RL7428",
+    "description": "Ball valve 1-1/4 inch",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": "2026-11-02",
+    "notes": "alternative brand OK"
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "CP-075-SS",
+    "description": "Coupling",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": "2026-11-13",
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "45x100x25 open ball bearing",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-11-01",
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "RL7536",
+    "description": "Spare hex bolt",
+    "qty": 1000,
+    "unit": "pcs",
+    "requested_date": "2026-11-12",
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "6003",
+    "description": "Spare ball bearing",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": "2026-10-31",
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": "RL4122",
+    "description": "Screw hex head DIN933 M8",
+    "qty": 250,
+    "unit": "pcs",
+    "requested_date": "2026-11-06",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 1342,
+  "out": 938,
+  "sec": 134.34,
+  "tries": 7
+ }
+}

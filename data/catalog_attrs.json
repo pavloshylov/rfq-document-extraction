@@ -1,0 +1,1971 @@
+{
+ "NW-10001": {
+  "type": "bearing",
+  "designation": "6000",
+  "seal": "open",
+  "bore": 10,
+  "od": 26,
+  "width": 8
+ },
+ "NW-10008": {
+  "type": "bearing",
+  "designation": "6000",
+  "seal": "2RS",
+  "bore": 10,
+  "od": 26,
+  "width": 8
+ },
+ "NW-10015": {
+  "type": "bearing",
+  "designation": "6000",
+  "seal": "ZZ",
+  "bore": 10,
+  "od": 26,
+  "width": 8
+ },
+ "NW-10022": {
+  "type": "bearing",
+  "designation": "6001",
+  "seal": "open",
+  "bore": 12,
+  "od": 28,
+  "width": 8
+ },
+ "NW-10029": {
+  "type": "bearing",
+  "designation": "6001",
+  "seal": "2RS",
+  "bore": 12,
+  "od": 28,
+  "width": 8
+ },
+ "NW-10036": {
+  "type": "bearing",
+  "designation": "6001",
+  "seal": "ZZ",
+  "bore": 12,
+  "od": 28,
+  "width": 8
+ },
+ "NW-10043": {
+  "type": "bearing",
+  "designation": "6002",
+  "seal": "open",
+  "bore": 15,
+  "od": 32,
+  "width": 9
+ },
+ "NW-10050": {
+  "type": "bearing",
+  "designation": "6002",
+  "seal": "2RS",
+  "bore": 15,
+  "od": 32,
+  "width": 9
+ },
+ "NW-10057": {
+  "type": "bearing",
+  "designation": "6002",
+  "seal": "ZZ",
+  "bore": 15,
+  "od": 32,
+  "width": 9
+ },
+ "NW-10064": {
+  "type": "bearing",
+  "designation": "6003",
+  "seal": "open",
+  "bore": 17,
+  "od": 35,
+  "width": 10
+ },
+ "NW-10071": {
+  "type": "bearing",
+  "designation": "6003",
+  "seal": "2RS",
+  "bore": 17,
+  "od": 35,
+  "width": 10
+ },
+ "NW-10078": {
+  "type": "bearing",
+  "designation": "6003",
+  "seal": "ZZ",
+  "bore": 17,
+  "od": 35,
+  "width": 10
+ },
+ "NW-10085": {
+  "type": "bearing",
+  "designation": "6004",
+  "seal": "open",
+  "bore": 20,
+  "od": 42,
+  "width": 12
+ },
+ "NW-10092": {
+  "type": "bearing",
+  "designation": "6004",
+  "seal": "2RS",
+  "bore": 20,
+  "od": 42,
+  "width": 12
+ },
+ "NW-10099": {
+  "type": "bearing",
+  "designation": "6004",
+  "seal": "ZZ",
+  "bore": 20,
+  "od": 42,
+  "width": 12
+ },
+ "NW-10106": {
+  "type": "bearing",
+  "designation": "6005",
+  "seal": "open",
+  "bore": 25,
+  "od": 47,
+  "width": 12
+ },
+ "NW-10113": {
+  "type": "bearing",
+  "designation": "6005",
+  "seal": "2RS",
+  "bore": 25,
+  "od": 47,
+  "width": 12
+ },
+ "NW-10120": {
+  "type": "bearing",
+  "designation": "6005",
+  "seal": "ZZ",
+  "bore": 25,
+  "od": 47,
+  "width": 12
+ },
+ "NW-10127": {
+  "type": "bearing",
+  "designation": "6006",
+  "seal": "open",
+  "bore": 30,
+  "od": 55,
+  "width": 13
+ },
+ "NW-10134": {
+  "type": "bearing",
+  "designation": "6006",
+  "seal": "2RS",
+  "bore": 30,
+  "od": 55,
+  "width": 13
+ },
+ "NW-10141": {
+  "type": "bearing",
+  "designation": "6006",
+  "seal": "ZZ",
+  "bore": 30,
+  "od": 55,
+  "width": 13
+ },
+ "NW-10148": {
+  "type": "bearing",
+  "designation": "6007",
+  "seal": "open",
+  "bore": 35,
+  "od": 62,
+  "width": 14
+ },
+ "NW-10155": {
+  "type": "bearing",
+  "designation": "6007",
+  "seal": "2RS",
+  "bore": 35,
+  "od": 62,
+  "width": 14
+ },
+ "NW-10162": {
+  "type": "bearing",
+  "designation": "6007",
+  "seal": "ZZ",
+  "bore": 35,
+  "od": 62,
+  "width": 14
+ },
+ "NW-10169": {
+  "type": "bearing",
+  "designation": "6008",
+  "seal": "open",
+  "bore": 40,
+  "od": 68,
+  "width": 15
+ },
+ "NW-10176": {
+  "type": "bearing",
+  "designation": "6008",
+  "seal": "2RS",
+  "bore": 40,
+  "od": 68,
+  "width": 15
+ },
+ "NW-10183": {
+  "type": "bearing",
+  "designation": "6008",
+  "seal": "ZZ",
+  "bore": 40,
+  "od": 68,
+  "width": 15
+ },
+ "NW-10190": {
+  "type": "bearing",
+  "designation": "6009",
+  "seal": "open",
+  "bore": 45,
+  "od": 75,
+  "width": 16
+ },
+ "NW-10197": {
+  "type": "bearing",
+  "designation": "6009",
+  "seal": "2RS",
+  "bore": 45,
+  "od": 75,
+  "width": 16
+ },
+ "NW-10204": {
+  "type": "bearing",
+  "designation": "6009",
+  "seal": "ZZ",
+  "bore": 45,
+  "od": 75,
+  "width": 16
+ },
+ "NW-10211": {
+  "type": "bearing",
+  "designation": "6010",
+  "seal": "open",
+  "bore": 50,
+  "od": 80,
+  "width": 16
+ },
+ "NW-10218": {
+  "type": "bearing",
+  "designation": "6010",
+  "seal": "2RS",
+  "bore": 50,
+  "od": 80,
+  "width": 16
+ },
+ "NW-10225": {
+  "type": "bearing",
+  "designation": "6010",
+  "seal": "ZZ",
+  "bore": 50,
+  "od": 80,
+  "width": 16
+ },
+ "NW-10232": {
+  "type": "bearing",
+  "designation": "6200",
+  "seal": "open",
+  "bore": 10,
+  "od": 30,
+  "width": 9
+ },
+ "NW-10239": {
+  "type": "bearing",
+  "designation": "6200",
+  "seal": "2RS",
+  "bore": 10,
+  "od": 30,
+  "width": 9
+ },
+ "NW-10246": {
+  "type": "bearing",
+  "designation": "6200",
+  "seal": "ZZ",
+  "bore": 10,
+  "od": 30,
+  "width": 9
+ },
+ "NW-10253": {
+  "type": "bearing",
+  "designation": "6201",
+  "seal": "open",
+  "bore": 12,
+  "od": 32,
+  "width": 10
+ },
+ "NW-10260": {
+  "type": "bearing",
+  "designation": "6201",
+  "seal": "2RS",
+  "bore": 12,
+  "od": 32,
+  "width": 10
+ },
+ "NW-10267": {
+  "type": "bearing",
+  "designation": "6201",
+  "seal": "ZZ",
+  "bore": 12,
+  "od": 32,
+  "width": 10
+ },
+ "NW-10274": {
+  "type": "bearing",
+  "designation": "6202",
+  "seal": "open",
+  "bore": 15,
+  "od": 35,
+  "width": 11
+ },
+ "NW-10281": {
+  "type": "bearing",
+  "designation": "6202",
+  "seal": "2RS",
+  "bore": 15,
+  "od": 35,
+  "width": 11
+ },
+ "NW-10288": {
+  "type": "bearing",
+  "designation": "6202",
+  "seal": "ZZ",
+  "bore": 15,
+  "od": 35,
+  "width": 11
+ },
+ "NW-10295": {
+  "type": "bearing",
+  "designation": "6203",
+  "seal": "open",
+  "bore": 17,
+  "od": 40,
+  "width": 12
+ },
+ "NW-10302": {
+  "type": "bearing",
+  "designation": "6203",
+  "seal": "2RS",
+  "bore": 17,
+  "od": 40,
+  "width": 12
+ },
+ "NW-10309": {
+  "type": "bearing",
+  "designation": "6203",
+  "seal": "ZZ",
+  "bore": 17,
+  "od": 40,
+  "width": 12
+ },
+ "NW-10316": {
+  "type": "bearing",
+  "designation": "6204",
+  "seal": "open",
+  "bore": 20,
+  "od": 47,
+  "width": 14
+ },
+ "NW-10323": {
+  "type": "bearing",
+  "designation": "6204",
+  "seal": "2RS",
+  "bore": 20,
+  "od": 47,
+  "width": 14
+ },
+ "NW-10330": {
+  "type": "bearing",
+  "designation": "6204",
+  "seal": "ZZ",
+  "bore": 20,
+  "od": 47,
+  "width": 14
+ },
+ "NW-10337": {
+  "type": "bearing",
+  "designation": "6205",
+  "seal": "open",
+  "bore": 25,
+  "od": 52,
+  "width": 15
+ },
+ "NW-10344": {
+  "type": "bearing",
+  "designation": "6205",
+  "seal": "2RS",
+  "bore": 25,
+  "od": 52,
+  "width": 15
+ },
+ "NW-10351": {
+  "type": "bearing",
+  "designation": "6205",
+  "seal": "ZZ",
+  "bore": 25,
+  "od": 52,
+  "width": 15
+ },
+ "NW-10358": {
+  "type": "bearing",
+  "designation": "6206",
+  "seal": "open",
+  "bore": 30,
+  "od": 62,
+  "width": 16
+ },
+ "NW-10365": {
+  "type": "bearing",
+  "designation": "6206",
+  "seal": "2RS",
+  "bore": 30,
+  "od": 62,
+  "width": 16
+ },
+ "NW-10372": {
+  "type": "bearing",
+  "designation": "6206",
+  "seal": "ZZ",
+  "bore": 30,
+  "od": 62,
+  "width": 16
+ },
+ "NW-10379": {
+  "type": "bearing",
+  "designation": "6207",
+  "seal": "open",
+  "bore": 35,
+  "od": 72,
+  "width": 17
+ },
+ "NW-10386": {
+  "type": "bearing",
+  "designation": "6207",
+  "seal": "2RS",
+  "bore": 35,
+  "od": 72,
+  "width": 17
+ },
+ "NW-10393": {
+  "type": "bearing",
+  "designation": "6207",
+  "seal": "ZZ",
+  "bore": 35,
+  "od": 72,
+  "width": 17
+ },
+ "NW-10400": {
+  "type": "bearing",
+  "designation": "6208",
+  "seal": "open",
+  "bore": 40,
+  "od": 80,
+  "width": 18
+ },
+ "NW-10407": {
+  "type": "bearing",
+  "designation": "6208",
+  "seal": "2RS",
+  "bore": 40,
+  "od": 80,
+  "width": 18
+ },
+ "NW-10414": {
+  "type": "bearing",
+  "designation": "6208",
+  "seal": "ZZ",
+  "bore": 40,
+  "od": 80,
+  "width": 18
+ },
+ "NW-10421": {
+  "type": "bearing",
+  "designation": "6209",
+  "seal": "open",
+  "bore": 45,
+  "od": 85,
+  "width": 19
+ },
+ "NW-10428": {
+  "type": "bearing",
+  "designation": "6209",
+  "seal": "2RS",
+  "bore": 45,
+  "od": 85,
+  "width": 19
+ },
+ "NW-10435": {
+  "type": "bearing",
+  "designation": "6209",
+  "seal": "ZZ",
+  "bore": 45,
+  "od": 85,
+  "width": 19
+ },
+ "NW-10442": {
+  "type": "bearing",
+  "designation": "6210",
+  "seal": "open",
+  "bore": 50,
+  "od": 90,
+  "width": 20
+ },
+ "NW-10449": {
+  "type": "bearing",
+  "designation": "6210",
+  "seal": "2RS",
+  "bore": 50,
+  "od": 90,
+  "width": 20
+ },
+ "NW-10456": {
+  "type": "bearing",
+  "designation": "6210",
+  "seal": "ZZ",
+  "bore": 50,
+  "od": 90,
+  "width": 20
+ },
+ "NW-10463": {
+  "type": "bearing",
+  "designation": "6300",
+  "seal": "open",
+  "bore": 10,
+  "od": 35,
+  "width": 11
+ },
+ "NW-10470": {
+  "type": "bearing",
+  "designation": "6300",
+  "seal": "2RS",
+  "bore": 10,
+  "od": 35,
+  "width": 11
+ },
+ "NW-10477": {
+  "type": "bearing",
+  "designation": "6300",
+  "seal": "ZZ",
+  "bore": 10,
+  "od": 35,
+  "width": 11
+ },
+ "NW-10484": {
+  "type": "bearing",
+  "designation": "6301",
+  "seal": "open",
+  "bore": 12,
+  "od": 37,
+  "width": 12
+ },
+ "NW-10491": {
+  "type": "bearing",
+  "designation": "6301",
+  "seal": "2RS",
+  "bore": 12,
+  "od": 37,
+  "width": 12
+ },
+ "NW-10498": {
+  "type": "bearing",
+  "designation": "6301",
+  "seal": "ZZ",
+  "bore": 12,
+  "od": 37,
+  "width": 12
+ },
+ "NW-10505": {
+  "type": "bearing",
+  "designation": "6302",
+  "seal": "open",
+  "bore": 15,
+  "od": 42,
+  "width": 13
+ },
+ "NW-10512": {
+  "type": "bearing",
+  "designation": "6302",
+  "seal": "2RS",
+  "bore": 15,
+  "od": 42,
+  "width": 13
+ },
+ "NW-10519": {
+  "type": "bearing",
+  "designation": "6302",
+  "seal": "ZZ",
+  "bore": 15,
+  "od": 42,
+  "width": 13
+ },
+ "NW-10526": {
+  "type": "bearing",
+  "designation": "6303",
+  "seal": "open",
+  "bore": 17,
+  "od": 47,
+  "width": 14
+ },
+ "NW-10533": {
+  "type": "bearing",
+  "designation": "6303",
+  "seal": "2RS",
+  "bore": 17,
+  "od": 47,
+  "width": 14
+ },
+ "NW-10540": {
+  "type": "bearing",
+  "designation": "6303",
+  "seal": "ZZ",
+  "bore": 17,
+  "od": 47,
+  "width": 14
+ },
+ "NW-10547": {
+  "type": "bearing",
+  "designation": "6304",
+  "seal": "open",
+  "bore": 20,
+  "od": 52,
+  "width": 15
+ },
+ "NW-10554": {
+  "type": "bearing",
+  "designation": "6304",
+  "seal": "2RS",
+  "bore": 20,
+  "od": 52,
+  "width": 15
+ },
+ "NW-10561": {
+  "type": "bearing",
+  "designation": "6304",
+  "seal": "ZZ",
+  "bore": 20,
+  "od": 52,
+  "width": 15
+ },
+ "NW-10568": {
+  "type": "bearing",
+  "designation": "6305",
+  "seal": "open",
+  "bore": 25,
+  "od": 62,
+  "width": 17
+ },
+ "NW-10575": {
+  "type": "bearing",
+  "designation": "6305",
+  "seal": "2RS",
+  "bore": 25,
+  "od": 62,
+  "width": 17
+ },
+ "NW-10582": {
+  "type": "bearing",
+  "designation": "6305",
+  "seal": "ZZ",
+  "bore": 25,
+  "od": 62,
+  "width": 17
+ },
+ "NW-10589": {
+  "type": "bearing",
+  "designation": "6306",
+  "seal": "open",
+  "bore": 30,
+  "od": 72,
+  "width": 19
+ },
+ "NW-10596": {
+  "type": "bearing",
+  "designation": "6306",
+  "seal": "2RS",
+  "bore": 30,
+  "od": 72,
+  "width": 19
+ },
+ "NW-10603": {
+  "type": "bearing",
+  "designation": "6306",
+  "seal": "ZZ",
+  "bore": 30,
+  "od": 72,
+  "width": 19
+ },
+ "NW-10610": {
+  "type": "bearing",
+  "designation": "6307",
+  "seal": "open",
+  "bore": 35,
+  "od": 80,
+  "width": 21
+ },
+ "NW-10617": {
+  "type": "bearing",
+  "designation": "6307",
+  "seal": "2RS",
+  "bore": 35,
+  "od": 80,
+  "width": 21
+ },
+ "NW-10624": {
+  "type": "bearing",
+  "designation": "6307",
+  "seal": "ZZ",
+  "bore": 35,
+  "od": 80,
+  "width": 21
+ },
+ "NW-10631": {
+  "type": "bearing",
+  "designation": "6308",
+  "seal": "open",
+  "bore": 40,
+  "od": 90,
+  "width": 23
+ },
+ "NW-10638": {
+  "type": "bearing",
+  "designation": "6308",
+  "seal": "2RS",
+  "bore": 40,
+  "od": 90,
+  "width": 23
+ },
+ "NW-10645": {
+  "type": "bearing",
+  "designation": "6308",
+  "seal": "ZZ",
+  "bore": 40,
+  "od": 90,
+  "width": 23
+ },
+ "NW-10652": {
+  "type": "bearing",
+  "designation": "6309",
+  "seal": "open",
+  "bore": 45,
+  "od": 100,
+  "width": 25
+ },
+ "NW-10659": {
+  "type": "bearing",
+  "designation": "6309",
+  "seal": "2RS",
+  "bore": 45,
+  "od": 100,
+  "width": 25
+ },
+ "NW-10666": {
+  "type": "bearing",
+  "designation": "6309",
+  "seal": "ZZ",
+  "bore": 45,
+  "od": 100,
+  "width": 25
+ },
+ "NW-10673": {
+  "type": "bearing",
+  "designation": "6310",
+  "seal": "open",
+  "bore": 50,
+  "od": 110,
+  "width": 27
+ },
+ "NW-10680": {
+  "type": "bearing",
+  "designation": "6310",
+  "seal": "2RS",
+  "bore": 50,
+  "od": 110,
+  "width": 27
+ },
+ "NW-10687": {
+  "type": "bearing",
+  "designation": "6310",
+  "seal": "ZZ",
+  "bore": 50,
+  "od": 110,
+  "width": 27
+ },
+ "NW-10694": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 16,
+  "material": "A2"
+ },
+ "NW-10701": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 16,
+  "material": "8.8Z"
+ },
+ "NW-10708": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 20,
+  "material": "A2"
+ },
+ "NW-10715": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 20,
+  "material": "8.8Z"
+ },
+ "NW-10722": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 25,
+  "material": "A2"
+ },
+ "NW-10729": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 25,
+  "material": "8.8Z"
+ },
+ "NW-10736": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 30,
+  "material": "A2"
+ },
+ "NW-10743": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 30,
+  "material": "8.8Z"
+ },
+ "NW-10750": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 40,
+  "material": "A2"
+ },
+ "NW-10757": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M6",
+  "length": 40,
+  "material": "8.8Z"
+ },
+ "NW-10764": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 20,
+  "material": "A2"
+ },
+ "NW-10771": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 20,
+  "material": "8.8Z"
+ },
+ "NW-10778": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 20,
+  "material": "A4"
+ },
+ "NW-10785": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 25,
+  "material": "A2"
+ },
+ "NW-10792": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 25,
+  "material": "8.8Z"
+ },
+ "NW-10799": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 25,
+  "material": "A4"
+ },
+ "NW-10806": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 30,
+  "material": "A2"
+ },
+ "NW-10813": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 30,
+  "material": "8.8Z"
+ },
+ "NW-10820": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 30,
+  "material": "A4"
+ },
+ "NW-10827": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 35,
+  "material": "A2"
+ },
+ "NW-10834": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 35,
+  "material": "8.8Z"
+ },
+ "NW-10841": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 35,
+  "material": "A4"
+ },
+ "NW-10848": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 40,
+  "material": "A2"
+ },
+ "NW-10855": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 40,
+  "material": "8.8Z"
+ },
+ "NW-10862": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 40,
+  "material": "A4"
+ },
+ "NW-10869": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 50,
+  "material": "A2"
+ },
+ "NW-10876": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 50,
+  "material": "8.8Z"
+ },
+ "NW-10883": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M8",
+  "length": 50,
+  "material": "A4"
+ },
+ "NW-10890": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 25,
+  "material": "A2"
+ },
+ "NW-10897": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 25,
+  "material": "8.8Z"
+ },
+ "NW-10904": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 25,
+  "material": "A4"
+ },
+ "NW-10911": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 30,
+  "material": "A2"
+ },
+ "NW-10918": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 30,
+  "material": "8.8Z"
+ },
+ "NW-10925": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 30,
+  "material": "A4"
+ },
+ "NW-10932": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 40,
+  "material": "A2"
+ },
+ "NW-10939": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 40,
+  "material": "8.8Z"
+ },
+ "NW-10946": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 40,
+  "material": "A4"
+ },
+ "NW-10953": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 50,
+  "material": "A2"
+ },
+ "NW-10960": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 50,
+  "material": "8.8Z"
+ },
+ "NW-10967": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 50,
+  "material": "A4"
+ },
+ "NW-10974": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 60,
+  "material": "A2"
+ },
+ "NW-10981": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 60,
+  "material": "8.8Z"
+ },
+ "NW-10988": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M10",
+  "length": 60,
+  "material": "A4"
+ },
+ "NW-10995": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 30,
+  "material": "A2"
+ },
+ "NW-11002": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 30,
+  "material": "8.8Z"
+ },
+ "NW-11009": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 40,
+  "material": "A2"
+ },
+ "NW-11016": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 40,
+  "material": "8.8Z"
+ },
+ "NW-11023": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 50,
+  "material": "A2"
+ },
+ "NW-11030": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 50,
+  "material": "8.8Z"
+ },
+ "NW-11037": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 60,
+  "material": "A2"
+ },
+ "NW-11044": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 60,
+  "material": "8.8Z"
+ },
+ "NW-11051": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 80,
+  "material": "A2"
+ },
+ "NW-11058": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M12",
+  "length": 80,
+  "material": "8.8Z"
+ },
+ "NW-11065": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M16",
+  "length": 40,
+  "material": "A2"
+ },
+ "NW-11072": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M16",
+  "length": 40,
+  "material": "8.8Z"
+ },
+ "NW-11079": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M16",
+  "length": 50,
+  "material": "A2"
+ },
+ "NW-11086": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M16",
+  "length": 50,
+  "material": "8.8Z"
+ },
+ "NW-11093": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M16",
+  "length": 60,
+  "material": "A2"
+ },
+ "NW-11100": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M16",
+  "length": 60,
+  "material": "8.8Z"
+ },
+ "NW-11107": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M16",
+  "length": 80,
+  "material": "A2"
+ },
+ "NW-11114": {
+  "type": "hex bolt",
+  "std": "933",
+  "size": "M16",
+  "length": 80,
+  "material": "8.8Z"
+ },
+ "NW-11121": {
+  "type": "nut",
+  "std": "934",
+  "size": "M6",
+  "material": "A2"
+ },
+ "NW-11128": {
+  "type": "nut",
+  "std": "934",
+  "size": "M6",
+  "material": "8Z"
+ },
+ "NW-11135": {
+  "type": "washer",
+  "std": "125",
+  "size": "M6",
+  "material": "A2"
+ },
+ "NW-11142": {
+  "type": "washer",
+  "std": "125",
+  "size": "M6",
+  "material": "8.8Z"
+ },
+ "NW-11149": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M6",
+  "material": "A2"
+ },
+ "NW-11156": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M6",
+  "material": "4.8Z"
+ },
+ "NW-11163": {
+  "type": "nut",
+  "std": "934",
+  "size": "M8",
+  "material": "A2"
+ },
+ "NW-11170": {
+  "type": "nut",
+  "std": "934",
+  "size": "M8",
+  "material": "8Z"
+ },
+ "NW-11177": {
+  "type": "washer",
+  "std": "125",
+  "size": "M8",
+  "material": "A2"
+ },
+ "NW-11184": {
+  "type": "washer",
+  "std": "125",
+  "size": "M8",
+  "material": "8.8Z"
+ },
+ "NW-11191": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M8",
+  "material": "A2"
+ },
+ "NW-11198": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M8",
+  "material": "4.8Z"
+ },
+ "NW-11205": {
+  "type": "nut",
+  "std": "934",
+  "size": "M10",
+  "material": "A2"
+ },
+ "NW-11212": {
+  "type": "nut",
+  "std": "934",
+  "size": "M10",
+  "material": "8Z"
+ },
+ "NW-11219": {
+  "type": "washer",
+  "std": "125",
+  "size": "M10",
+  "material": "A2"
+ },
+ "NW-11226": {
+  "type": "washer",
+  "std": "125",
+  "size": "M10",
+  "material": "8.8Z"
+ },
+ "NW-11233": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M10",
+  "material": "A2"
+ },
+ "NW-11240": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M10",
+  "material": "4.8Z"
+ },
+ "NW-11247": {
+  "type": "nut",
+  "std": "934",
+  "size": "M12",
+  "material": "A2"
+ },
+ "NW-11254": {
+  "type": "nut",
+  "std": "934",
+  "size": "M12",
+  "material": "8Z"
+ },
+ "NW-11261": {
+  "type": "washer",
+  "std": "125",
+  "size": "M12",
+  "material": "A2"
+ },
+ "NW-11268": {
+  "type": "washer",
+  "std": "125",
+  "size": "M12",
+  "material": "8.8Z"
+ },
+ "NW-11275": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M12",
+  "material": "A2"
+ },
+ "NW-11282": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M12",
+  "material": "4.8Z"
+ },
+ "NW-11289": {
+  "type": "nut",
+  "std": "934",
+  "size": "M16",
+  "material": "A2"
+ },
+ "NW-11296": {
+  "type": "nut",
+  "std": "934",
+  "size": "M16",
+  "material": "8Z"
+ },
+ "NW-11303": {
+  "type": "washer",
+  "std": "125",
+  "size": "M16",
+  "material": "A2"
+ },
+ "NW-11310": {
+  "type": "washer",
+  "std": "125",
+  "size": "M16",
+  "material": "8.8Z"
+ },
+ "NW-11317": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M16",
+  "material": "A2"
+ },
+ "NW-11324": {
+  "type": "threaded rod",
+  "std": "975",
+  "size": "M16",
+  "material": "4.8Z"
+ },
+ "NW-11331": {
+  "type": "ball valve",
+  "size_in": 0.5,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11338": {
+  "type": "ball valve",
+  "size_in": 0.5,
+  "material": "BR",
+  "pn": 25
+ },
+ "NW-11345": {
+  "type": "ball valve",
+  "size_in": 0.5,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11352": {
+  "type": "check valve",
+  "size_in": 0.5,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11359": {
+  "type": "check valve",
+  "size_in": 0.5,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11366": {
+  "type": "ball valve",
+  "size_in": 0.75,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11373": {
+  "type": "ball valve",
+  "size_in": 0.75,
+  "material": "BR",
+  "pn": 25
+ },
+ "NW-11380": {
+  "type": "ball valve",
+  "size_in": 0.75,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11387": {
+  "type": "check valve",
+  "size_in": 0.75,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11394": {
+  "type": "check valve",
+  "size_in": 0.75,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11401": {
+  "type": "ball valve",
+  "size_in": 1.0,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11408": {
+  "type": "ball valve",
+  "size_in": 1.0,
+  "material": "BR",
+  "pn": 25
+ },
+ "NW-11415": {
+  "type": "ball valve",
+  "size_in": 1.0,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11422": {
+  "type": "check valve",
+  "size_in": 1.0,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11429": {
+  "type": "check valve",
+  "size_in": 1.0,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11436": {
+  "type": "ball valve",
+  "size_in": 1.25,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11443": {
+  "type": "ball valve",
+  "size_in": 1.25,
+  "material": "BR",
+  "pn": 25
+ },
+ "NW-11450": {
+  "type": "ball valve",
+  "size_in": 1.25,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11457": {
+  "type": "check valve",
+  "size_in": 1.25,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11464": {
+  "type": "check valve",
+  "size_in": 1.25,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11471": {
+  "type": "ball valve",
+  "size_in": 1.5,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11478": {
+  "type": "ball valve",
+  "size_in": 1.5,
+  "material": "BR",
+  "pn": 25
+ },
+ "NW-11485": {
+  "type": "ball valve",
+  "size_in": 1.5,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11492": {
+  "type": "check valve",
+  "size_in": 1.5,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11499": {
+  "type": "check valve",
+  "size_in": 1.5,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11506": {
+  "type": "ball valve",
+  "size_in": 2.0,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11513": {
+  "type": "ball valve",
+  "size_in": 2.0,
+  "material": "BR",
+  "pn": 25
+ },
+ "NW-11520": {
+  "type": "ball valve",
+  "size_in": 2.0,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11527": {
+  "type": "check valve",
+  "size_in": 2.0,
+  "material": "BR",
+  "pn": 16
+ },
+ "NW-11534": {
+  "type": "check valve",
+  "size_in": 2.0,
+  "material": "SS",
+  "pn": 40
+ },
+ "NW-11541": {
+  "type": "elbow",
+  "size_in": 0.5,
+  "material": "BR"
+ },
+ "NW-11548": {
+  "type": "elbow",
+  "size_in": 0.5,
+  "material": "SS"
+ },
+ "NW-11555": {
+  "type": "elbow",
+  "size_in": 0.5,
+  "material": "GI"
+ },
+ "NW-11562": {
+  "type": "elbow",
+  "size_in": 0.75,
+  "material": "BR"
+ },
+ "NW-11569": {
+  "type": "elbow",
+  "size_in": 0.75,
+  "material": "SS"
+ },
+ "NW-11576": {
+  "type": "elbow",
+  "size_in": 0.75,
+  "material": "GI"
+ },
+ "NW-11583": {
+  "type": "elbow",
+  "size_in": 1.0,
+  "material": "BR"
+ },
+ "NW-11590": {
+  "type": "elbow",
+  "size_in": 1.0,
+  "material": "SS"
+ },
+ "NW-11597": {
+  "type": "elbow",
+  "size_in": 1.0,
+  "material": "GI"
+ },
+ "NW-11604": {
+  "type": "elbow",
+  "size_in": 1.25,
+  "material": "BR"
+ },
+ "NW-11611": {
+  "type": "elbow",
+  "size_in": 1.25,
+  "material": "SS"
+ },
+ "NW-11618": {
+  "type": "elbow",
+  "size_in": 1.25,
+  "material": "GI"
+ },
+ "NW-11625": {
+  "type": "elbow",
+  "size_in": 1.5,
+  "material": "BR"
+ },
+ "NW-11632": {
+  "type": "elbow",
+  "size_in": 1.5,
+  "material": "SS"
+ },
+ "NW-11639": {
+  "type": "elbow",
+  "size_in": 1.5,
+  "material": "GI"
+ },
+ "NW-11646": {
+  "type": "elbow",
+  "size_in": 2.0,
+  "material": "BR"
+ },
+ "NW-11653": {
+  "type": "elbow",
+  "size_in": 2.0,
+  "material": "SS"
+ },
+ "NW-11660": {
+  "type": "elbow",
+  "size_in": 2.0,
+  "material": "GI"
+ },
+ "NW-11667": {
+  "type": "tee",
+  "size_in": 0.5,
+  "material": "BR"
+ },
+ "NW-11674": {
+  "type": "tee",
+  "size_in": 0.5,
+  "material": "SS"
+ },
+ "NW-11681": {
+  "type": "tee",
+  "size_in": 0.5,
+  "material": "GI"
+ },
+ "NW-11688": {
+  "type": "tee",
+  "size_in": 0.75,
+  "material": "BR"
+ },
+ "NW-11695": {
+  "type": "tee",
+  "size_in": 0.75,
+  "material": "SS"
+ },
+ "NW-11702": {
+  "type": "tee",
+  "size_in": 0.75,
+  "material": "GI"
+ },
+ "NW-11709": {
+  "type": "tee",
+  "size_in": 1.0,
+  "material": "BR"
+ },
+ "NW-11716": {
+  "type": "tee",
+  "size_in": 1.0,
+  "material": "SS"
+ },
+ "NW-11723": {
+  "type": "tee",
+  "size_in": 1.0,
+  "material": "GI"
+ },
+ "NW-11730": {
+  "type": "tee",
+  "size_in": 1.25,
+  "material": "BR"
+ },
+ "NW-11737": {
+  "type": "tee",
+  "size_in": 1.25,
+  "material": "SS"
+ },
+ "NW-11744": {
+  "type": "tee",
+  "size_in": 1.25,
+  "material": "GI"
+ },
+ "NW-11751": {
+  "type": "tee",
+  "size_in": 1.5,
+  "material": "BR"
+ },
+ "NW-11758": {
+  "type": "tee",
+  "size_in": 1.5,
+  "material": "SS"
+ },
+ "NW-11765": {
+  "type": "tee",
+  "size_in": 1.5,
+  "material": "GI"
+ },
+ "NW-11772": {
+  "type": "tee",
+  "size_in": 2.0,
+  "material": "BR"
+ },
+ "NW-11779": {
+  "type": "tee",
+  "size_in": 2.0,
+  "material": "SS"
+ },
+ "NW-11786": {
+  "type": "tee",
+  "size_in": 2.0,
+  "material": "GI"
+ },
+ "NW-11793": {
+  "type": "nipple",
+  "size_in": 0.5,
+  "material": "BR"
+ },
+ "NW-11800": {
+  "type": "nipple",
+  "size_in": 0.5,
+  "material": "SS"
+ },
+ "NW-11807": {
+  "type": "nipple",
+  "size_in": 0.5,
+  "material": "GI"
+ },
+ "NW-11814": {
+  "type": "nipple",
+  "size_in": 0.75,
+  "material": "BR"
+ },
+ "NW-11821": {
+  "type": "nipple",
+  "size_in": 0.75,
+  "material": "SS"
+ },
+ "NW-11828": {
+  "type": "nipple",
+  "size_in": 0.75,
+  "material": "GI"
+ },
+ "NW-11835": {
+  "type": "nipple",
+  "size_in": 1.0,
+  "material": "BR"
+ },
+ "NW-11842": {
+  "type": "nipple",
+  "size_in": 1.0,
+  "material": "SS"
+ },
+ "NW-11849": {
+  "type": "nipple",
+  "size_in": 1.0,
+  "material": "GI"
+ },
+ "NW-11856": {
+  "type": "nipple",
+  "size_in": 1.25,
+  "material": "BR"
+ },
+ "NW-11863": {
+  "type": "nipple",
+  "size_in": 1.25,
+  "material": "SS"
+ },
+ "NW-11870": {
+  "type": "nipple",
+  "size_in": 1.25,
+  "material": "GI"
+ },
+ "NW-11877": {
+  "type": "nipple",
+  "size_in": 1.5,
+  "material": "BR"
+ },
+ "NW-11884": {
+  "type": "nipple",
+  "size_in": 1.5,
+  "material": "SS"
+ },
+ "NW-11891": {
+  "type": "nipple",
+  "size_in": 1.5,
+  "material": "GI"
+ },
+ "NW-11898": {
+  "type": "nipple",
+  "size_in": 2.0,
+  "material": "BR"
+ },
+ "NW-11905": {
+  "type": "nipple",
+  "size_in": 2.0,
+  "material": "SS"
+ },
+ "NW-11912": {
+  "type": "nipple",
+  "size_in": 2.0,
+  "material": "GI"
+ },
+ "NW-11919": {
+  "type": "union",
+  "size_in": 0.5,
+  "material": "BR"
+ },
+ "NW-11926": {
+  "type": "union",
+  "size_in": 0.5,
+  "material": "SS"
+ },
+ "NW-11933": {
+  "type": "union",
+  "size_in": 0.75,
+  "material": "BR"
+ },
+ "NW-11940": {
+  "type": "union",
+  "size_in": 0.75,
+  "material": "SS"
+ },
+ "NW-11947": {
+  "type": "union",
+  "size_in": 1.0,
+  "material": "BR"
+ },
+ "NW-11954": {
+  "type": "union",
+  "size_in": 1.0,
+  "material": "SS"
+ },
+ "NW-11961": {
+  "type": "union",
+  "size_in": 1.25,
+  "material": "BR"
+ },
+ "NW-11968": {
+  "type": "union",
+  "size_in": 1.25,
+  "material": "SS"
+ },
+ "NW-11975": {
+  "type": "union",
+  "size_in": 1.5,
+  "material": "BR"
+ },
+ "NW-11982": {
+  "type": "union",
+  "size_in": 1.5,
+  "material": "SS"
+ },
+ "NW-11989": {
+  "type": "union",
+  "size_in": 2.0,
+  "material": "BR"
+ },
+ "NW-11996": {
+  "type": "union",
+  "size_in": 2.0,
+  "material": "SS"
+ },
+ "NW-12003": {
+  "type": "coupling",
+  "size_in": 0.5,
+  "material": "BR"
+ },
+ "NW-12010": {
+  "type": "coupling",
+  "size_in": 0.5,
+  "material": "SS"
+ },
+ "NW-12017": {
+  "type": "coupling",
+  "size_in": 0.75,
+  "material": "BR"
+ },
+ "NW-12024": {
+  "type": "coupling",
+  "size_in": 0.75,
+  "material": "SS"
+ },
+ "NW-12031": {
+  "type": "coupling",
+  "size_in": 1.0,
+  "material": "BR"
+ },
+ "NW-12038": {
+  "type": "coupling",
+  "size_in": 1.0,
+  "material": "SS"
+ },
+ "NW-12045": {
+  "type": "coupling",
+  "size_in": 1.25,
+  "material": "BR"
+ },
+ "NW-12052": {
+  "type": "coupling",
+  "size_in": 1.25,
+  "material": "SS"
+ },
+ "NW-12059": {
+  "type": "coupling",
+  "size_in": 1.5,
+  "material": "BR"
+ },
+ "NW-12066": {
+  "type": "coupling",
+  "size_in": 1.5,
+  "material": "SS"
+ },
+ "NW-12073": {
+  "type": "coupling",
+  "size_in": 2.0,
+  "material": "BR"
+ },
+ "NW-12080": {
+  "type": "coupling",
+  "size_in": 2.0,
+  "material": "SS"
+ }
+}

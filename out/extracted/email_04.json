@@ -1,0 +1,78 @@
+{
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-3034",
+  "date": "2026-10-21",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "NP 125 SS Nipple",
+    "qty": 24.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "RL8889",
+    "description": "1-1/2 inch ball valve",
+    "qty": 6.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "CV-100-SS-40",
+    "description": "Check valve",
+    "qty": 10.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "as before"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Non-return valve DN20 BR PN16",
+    "qty": 4.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Bolt M6 x 16 8.8 zinc",
+    "qty": 500.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "din934-m12-a2",
+    "description": "Hex nut",
+    "qty": 200.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "RL2019",
+    "description": "Check valve",
+    "qty": 1.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "as before"
+   }
+  ]
+ },
+ "usage": {
+  "in": 535,
+  "out": 467,
+  "sec": 8.78,
+  "tries": 1
+ }
+}

@@ -1,0 +1,651 @@
+{
+ "doc_id": "xlsx_08",
+ "type": "xlsx",
+ "file": "docs/xlsx_08.xlsx",
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-0411",
+  "date": "2026-10-31"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Screw hex head DIN933 M6x16 stainless A2",
+    "qty": 200.0,
+    "unit": "pcs",
+    "requested_date": "2026-12-03",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10694",
+    "confidence": 0.9502,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10694",
+      "mpn": "DIN933-M6x16-A2",
+      "score": 0.95,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10736",
+      "mpn": "DIN933-M6x30-A2",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10750",
+      "mpn": "DIN933-M6x40-A2",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10708",
+      "mpn": "DIN933-M6x20-A2",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10806",
+      "mpn": "DIN933-M8x30-A2",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M6",
+     "length": 16,
+     "std": "933",
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "DIN933-M6x20-A2",
+    "description": "Hex bolt",
+    "qty": 200.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10708",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10708",
+      "mpn": "DIN933-M6x20-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11016",
+      "mpn": "DIN933-M12x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Hydraulic hose 1/2\" 2SN, 10 m coil",
+    "qty": 1.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The catalog does not contain any hydraulic hoses, only ball valves and check valves.",
+    "candidates": [
+     {
+      "sku": "NW-11338",
+      "mpn": "BV-050-BR-25",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11345",
+      "mpn": "BV-050-SS-40",
+      "score": 0.632,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11359",
+      "mpn": "CV-050-SS-40",
+      "score": 0.628,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11352",
+      "mpn": "CV-050-BR-16",
+      "score": 0.626,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "size_in": 0.5
+    },
+    "llm_usage": {
+     "in": 419,
+     "out": 40,
+     "sec": 8.31,
+     "tries": 1
+    }
+   },
+   "qty_base": 1.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "6209-ZZ",
+    "description": "Spare ball bearing",
+    "qty": 4.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-23",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10435",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10435",
+      "mpn": "6209-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Union 1-1/2\" stainless 316",
+    "qty": 20.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-23",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11982",
+    "confidence": 0.9623,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11982",
+      "mpn": "UN-150-SS",
+      "score": 0.962,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11926",
+      "mpn": "UN-050-SS",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11968",
+      "mpn": "UN-125-SS",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11954",
+      "mpn": "UN-100-SS",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11996",
+      "mpn": "UN-200-SS",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "union",
+     "size_in": 1.5,
+     "materials": [
+      "A4",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Nut M12 DIN934 zinc plated",
+    "qty": 4.0,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11254",
+    "confidence": 0.9558,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11254",
+      "mpn": "DIN934-M12-8Z",
+      "score": 0.956,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11212",
+      "mpn": "DIN934-M10-8Z",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11296",
+      "mpn": "DIN934-M16-8Z",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11016",
+      "mpn": "DIN933-M12x40-8.8Z",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "std"
+      ]
+     },
+     {
+      "sku": "NW-11002",
+      "mpn": "DIN933-M12x30-8.8Z",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "std"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nut",
+     "size": "M12",
+     "std": "934",
+     "materials": [
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "BV-150-BR-25",
+    "description": "Spare ball valve",
+    "qty": 2.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-11",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11478",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11478",
+      "mpn": "BV-150-BR-25",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11436",
+      "mpn": "BV-125-BR-16",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11471",
+      "mpn": "BV-150-BR-16",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11443",
+      "mpn": "BV-125-BR-25",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "ball valve"
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "6307 ZZ",
+    "description": "Ball bearing 6307 ZZ",
+    "qty": 4.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10624",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10624",
+      "mpn": "6307-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10477",
+      "mpn": "6300-ZZ",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10666",
+      "mpn": "6309-ZZ",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10561",
+      "mpn": "6304-ZZ",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10603",
+      "mpn": "6306-ZZ",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6307",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": "6209 2Z",
+    "description": "Deep groove ball bearing 6209 ZZ",
+    "qty": 10.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10435",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10435",
+      "mpn": "6209-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10246",
+      "mpn": "6200-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10351",
+      "mpn": "6205-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10267",
+      "mpn": "6201-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10414",
+      "mpn": "6208-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6209",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 497,
+  "extract_out": 131,
+  "extract_sec": 5.28,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 419,
+  "rerank_out": 40,
+  "wall_sec": 8.64
+ }
+}

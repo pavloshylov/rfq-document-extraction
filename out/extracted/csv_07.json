@@ -1,0 +1,105 @@
+{
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-6846",
+  "date": "2026-10-23",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Coupling 1-1/4\"",
+    "qty": 12.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "DIN975M124.8Z",
+    "description": "Threaded rod (as before)",
+    "qty": 15.0,
+    "unit": "ft",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "17x40x12 ZZ ball bearing",
+    "qty": 10.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "DIN933-M8x23-8.8Z",
+    "description": "Screw hex head DIN933 M8x20 ZP 8.8",
+    "qty": 1000.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Gear oil ISO VG 220, 20 l drum",
+    "qty": 1.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "M10x30 hex bolt A4",
+    "qty": 200.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "DINN934-M16-A2",
+    "description": "Nut M16 DIN934 stainless A2",
+    "qty": 50.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Elbow 90° 2 inch",
+    "qty": 100.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "TE-120-GI",
+    "description": "1\" galv. tee",
+    "qty": 5.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Hex bolt M8x20 stainless A2",
+    "qty": 100.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 475,
+  "out": 134,
+  "sec": 16.19,
+  "tries": 2
+ }
+}

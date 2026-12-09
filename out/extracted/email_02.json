@@ -1,0 +1,105 @@
+{
+ "extraction": {
+  "customer": "Harbor Mechanical Ltd",
+  "rfq_no": "HM-26-1098",
+  "date": "2026-10-06",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "DIN933M10X508.8Z",
+    "description": "Hex bolt",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Bearing 6309 metal shielded",
+    "qty": 2,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Washer M16 DIN125 stainless A2",
+    "qty": 6,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Hydraulic hose 1/2\" 2SN",
+    "qty": 10,
+    "unit": "m coil",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "CP/075/SS",
+    "description": "Coupling",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "HM-2688",
+    "description": "Hex bolt M8",
+    "qty": 8,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "6030-ZZ",
+    "description": "brg 6300 ZZ",
+    "qty": 2,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "63308",
+    "description": "BRG 6308 open",
+    "qty": 6,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Hex nut M8 ZP",
+    "qty": 500,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": "6310",
+    "description": "Bearing 6310 open type",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 536,
+  "out": 511,
+  "sec": 5.2,
+  "tries": 1
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD07097",
+  "date": "2026-11-21",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "6302 ZZ",
+    "description": "Ball bearing",
+    "qty": 20.0,
+    "unit": "pc",
+    "requested_date": "2026-12-24",
+    "notes": "as before"
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "DIN933M16X60A2",
+    "description": "Hex bolt M16x60 A2",
+    "qty": 50.0,
+    "unit": "pc",
+    "requested_date": "2026-12-08",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Studding M10 stainless 1m",
+    "qty": 5.0,
+    "unit": "m",
+    "requested_date": "2026-12-05",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6308-ZZ",
+    "description": "Ball bearing",
+    "qty": 4.0,
+    "unit": "pc",
+    "requested_date": "2026-12-16",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex bolt M12x80 zinc plated 8.8",
+    "qty": 1000.0,
+    "unit": "pc",
+    "requested_date": "2026-12-19",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 509,
+  "sec": 10.17,
+  "tries": 1
+ }
+}

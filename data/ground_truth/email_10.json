@@ -1,0 +1,81 @@
+{
+ "doc_id": "email_10",
+ "file": "docs/email_10.eml",
+ "type": "email",
+ "subtype": "prose",
+ "customer": "Linden Conveyor Systems",
+ "rfq_no": "LCS-7234",
+ "date": "2026-11-19",
+ "lines": [
+  {
+   "customer_part_no": "6208-2RS",
+   "description": "Spare ball bearing",
+   "qty": 4,
+   "unit": "ea",
+   "gt_sku": "NW-10407",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 1,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "45x75x16 2RS ball bearing",
+   "qty": 50,
+   "unit": "ea",
+   "gt_sku": "NW-10197",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 2,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "6203-ZZ",
+   "description": "Ball bearing (as before)",
+   "qty": 6,
+   "unit": "ea",
+   "gt_sku": "NW-10309",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 3,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "6006ZZ",
+   "description": "Ball bearing 6006 metal shielded",
+   "qty": 20,
+   "unit": "ea",
+   "gt_sku": "NW-10141",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 4,
+   "notes": null,
+   "requested_date": "2026-12-19",
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "UN-20-BR",
+   "description": "Union 2\" BRS",
+   "qty": 10,
+   "unit": "ea",
+   "gt_sku": "NW-11989",
+   "difficulty": "typo_abbrev",
+   "ambiguous": false,
+   "line_no": 5,
+   "notes": "urgent",
+   "requested_date": "2026-12-16",
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ]
+}

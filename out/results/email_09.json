@@ -1,0 +1,799 @@
+{
+ "doc_id": "email_09",
+ "type": "email",
+ "file": "docs/email_09.eml",
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-0875",
+  "date": "2026-11-27"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Ball bearing 6007 2RS",
+    "qty": 2,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10155",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10155",
+      "mpn": "6007-2RS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10148",
+      "mpn": "6007",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10617",
+      "mpn": "6307-2RS",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10470",
+      "mpn": "6300-2RS",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10659",
+      "mpn": "6309-2RS",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6007",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "NP 050 BR",
+    "description": "Hex nipple 1/2 inch BR",
+    "qty": 5,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11793",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11835",
+      "mpn": "NP-100-BR",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11856",
+      "mpn": "NP-125-BR",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 0.5,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Non-return valve 1 inch stainless 316 PN40",
+    "qty": 6,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11429",
+    "confidence": 0.9703,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11429",
+      "mpn": "CV-100-SS-40",
+      "score": 0.97,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11464",
+      "mpn": "CV-125-SS-40",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11499",
+      "mpn": "CV-150-SS-40",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11359",
+      "mpn": "CV-050-SS-40",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11394",
+      "mpn": "CV-075-SS-40",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "check valve",
+     "size_in": 1.0,
+     "pn": 40,
+     "materials": [
+      "A4",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Hex nut M6 stainless steel",
+    "qty": 3,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11121",
+    "confidence": 0.9727,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11121",
+      "mpn": "DIN934-M6-A2",
+      "score": 0.973,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11289",
+      "mpn": "DIN934-M16-A2",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11163",
+      "mpn": "DIN934-M8-A2",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11247",
+      "mpn": "DIN934-M12-A2",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11205",
+      "mpn": "DIN934-M10-A2",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nut",
+     "size": "M6",
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 300.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "RL1417",
+    "description": "Threaded rod - spare",
+    "qty": 5,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11324",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11324",
+      "mpn": "DIN975-M16-4.8Z",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11149",
+      "mpn": "DIN975-M6-A2",
+      "score": 0.661,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.661,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.661,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11233",
+      "mpn": "DIN975-M10-A2",
+      "score": 0.661,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod"
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "el90-100-br",
+    "description": "Elbow 90° 1\" brass",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11583",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11583",
+      "mpn": "EL90-100-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11541",
+      "mpn": "EL90-050-BR",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11604",
+      "mpn": "EL90-125-BR",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11625",
+      "mpn": "EL90-150-BR",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11562",
+      "mpn": "EL90-075-BR",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 1.0,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "1/2 inch inox hex nipple",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11800",
+    "confidence": 0.9626,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11800",
+      "mpn": "NP-050-SS",
+      "score": 0.963,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11905",
+      "mpn": "NP-200-SS",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 0.5,
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "RL2103",
+    "description": "Ball bearing - spare",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10540",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10540",
+      "mpn": "6303-ZZ",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Safety gloves size 9 (pair)",
+    "qty": 5,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.2059,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": "no catalog item fits the line",
+    "candidates": [
+     {
+      "sku": "NW-11555",
+      "mpn": "EL90-050-GI",
+      "score": 0.293,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11639",
+      "mpn": "EL90-150-GI",
+      "score": 0.293,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11660",
+      "mpn": "EL90-200-GI",
+      "score": 0.292,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11576",
+      "mpn": "EL90-075-GI",
+      "score": 0.292,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11618",
+      "mpn": "EL90-125-GI",
+      "score": 0.291,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {}
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "1/2 inch SS316 ball valve PN40",
+    "qty": 6,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11345",
+    "confidence": 0.9688,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11345",
+      "mpn": "BV-050-SS-40",
+      "score": 0.969,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11485",
+      "mpn": "BV-150-SS-40",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11450",
+      "mpn": "BV-125-SS-40",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11520",
+      "mpn": "BV-200-SS-40",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11415",
+      "mpn": "BV-100-SS-40",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 0.5,
+     "pn": 40
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 11,
+    "customer_part_no": "EL90-050-I",
+    "description": "elb 90° 1/2\" GI",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11555",
+    "confidence": 0.9056,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11555",
+      "mpn": "EL90-050-GI",
+      "score": 0.906,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11541",
+      "mpn": "EL90-050-BR",
+      "score": 0.335,
+      "how": "fuzzy",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11660",
+      "mpn": "EL90-200-GI",
+      "score": 0.334,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11639",
+      "mpn": "EL90-150-GI",
+      "score": 0.333,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11597",
+      "mpn": "EL90-100-GI",
+      "score": 0.331,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 0.5,
+     "materials": [
+      "GALV"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 580,
+  "extract_out": 699,
+  "extract_sec": 10.7,
+  "extract_tries": 1,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.58
+ }
+}

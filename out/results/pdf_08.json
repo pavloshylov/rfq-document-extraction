@@ -1,0 +1,440 @@
+{
+ "doc_id": "pdf_08",
+ "type": "pdf",
+ "file": "docs/pdf_08.pdf",
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-9959",
+  "date": "2026-11-08"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "UN 150 SS - Spare union",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11982",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11982",
+      "mpn": "UN-150-SS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11968",
+      "mpn": "UN-125-SS",
+      "score": 0.897,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11954",
+      "mpn": "UN-100-SS",
+      "score": 0.895,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11940",
+      "mpn": "UN-075-SS",
+      "score": 0.895,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11926",
+      "mpn": "UN-050-SS",
+      "score": 0.895,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "union",
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "2\" BR tee",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11772",
+    "confidence": 0.9376,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11772",
+      "mpn": "TE-200-BR",
+      "score": 0.938,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11779",
+      "mpn": "TE-200-SS",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11674",
+      "mpn": "TE-050-SS",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11758",
+      "mpn": "TE-150-SS",
+      "score": 0.205,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11667",
+      "mpn": "TE-050-BR",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "tee",
+     "size_in": 2.0,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "din125-m6-a2",
+    "description": "Washer",
+    "qty": 6,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11135",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.644,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11177",
+      "mpn": "DIN125-M8-A2",
+      "score": 0.643,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.641,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "washer"
+    }
+   },
+   "qty_base": 600.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Hex nipple 2\" stainless",
+    "qty": 24,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11905",
+    "confidence": 0.9784,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11905",
+      "mpn": "NP-200-SS",
+      "score": 0.978,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11800",
+      "mpn": "NP-050-SS",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11884",
+      "mpn": "NP-150-SS",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11912",
+      "mpn": "NP-200-GI",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 2.0,
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 24.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex nipple 1/2 inch brass",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11793",
+    "confidence": 0.98,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.98,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11835",
+      "mpn": "NP-100-BR",
+      "score": 0.234,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11856",
+      "mpn": "NP-125-BR",
+      "score": 0.234,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 0.5,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "V-belt SPB 2240",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.2171,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The catalog contains only brass ball valves, whereas the requested item is a V-belt SPB 2240.",
+    "candidates": [
+     {
+      "sku": "NW-11401",
+      "mpn": "BV-100-BR-16",
+      "score": 0.309,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.308,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11471",
+      "mpn": "BV-150-BR-16",
+      "score": 0.307,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11436",
+      "mpn": "BV-125-BR-16",
+      "score": 0.307,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11506",
+      "mpn": "BV-200-BR-16",
+      "score": 0.307,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {},
+    "llm_usage": {
+     "in": 399,
+     "out": 49,
+     "sec": 34.62,
+     "tries": 5
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 384,
+  "extract_sec": 2.25,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 399,
+  "rerank_out": 49,
+  "wall_sec": 35.16
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD02658",
+  "date": "2026-10-30",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Hex nipple 1\"",
+    "qty": 8.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "DIN933-M10x30-8.8Z",
+    "description": "Screw hex head DIN933 M10x30 8.8 ZP",
+    "qty": 5.0,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6305",
+    "qty": 2.0,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "DN20 galvanised hex nipple",
+    "qty": 12.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Flat washer M3 A2",
+    "qty": 5.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Threaded rod M10 A2, 1 m",
+    "qty": 30.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6307 rubber sealed",
+    "qty": 6.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-26",
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "6202ZZ",
+    "description": "Ball bearing",
+    "qty": 4.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-09",
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Studding M8 1m",
+    "qty": 5.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": "DIN933M10X50A4",
+    "description": "Hex bolt M10x50 A4",
+    "qty": 200.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-14",
+    "notes": null
+   },
+   {
+    "line_no": 11,
+    "customer_part_no": null,
+    "description": "Washer M16 DIN125 zinc plated 8.8",
+    "qty": 3.0,
+    "unit": "pack of 50",
+    "requested_date": "2026-11-13",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 995,
+  "sec": 9.23,
+  "tries": 1
+ }
+}

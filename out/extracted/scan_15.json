@@ -1,0 +1,96 @@
+{
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-5226",
+  "date": "2026-10-30",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "UN-125-SS",
+    "description": "Union",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "DIIN934-M16-8Z",
+    "description": "Hex nut M16 zp",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "TE-125-BR",
+    "description": "Tee DN32 BR",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "BV-130-SS-40",
+    "description": "1\" SS316 Ball vlv PN40",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex bolt M12x80 zinc plated 8.8",
+    "qty": 2,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Bearing 6003",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "for planned shutdown"
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "RL3659",
+    "description": "Hex bolt (as before)",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Ball bearing 6010 ZZ",
+    "qty": 2,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "UN-200-BR",
+    "description": "2\" brass union",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 1342,
+  "out": 585,
+  "sec": 6.56,
+  "tries": 1
+ }
+}

@@ -1,0 +1,641 @@
+{
+ "doc_id": "email_08",
+ "type": "email",
+ "file": "docs/email_08.eml",
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-4267",
+  "date": "2026-10-16"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "EL90-1000-GI",
+    "description": "ELB 90\u0000 1 inch galv.",
+    "qty": 20,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11597",
+    "confidence": 0.9174,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11597",
+      "mpn": "EL90-100-GI",
+      "score": 0.917,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11639",
+      "mpn": "EL90-150-GI",
+      "score": 0.347,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11555",
+      "mpn": "EL90-050-GI",
+      "score": 0.347,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11660",
+      "mpn": "EL90-200-GI",
+      "score": 0.345,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11583",
+      "mpn": "EL90-100-BR",
+      "score": 0.18,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 1.0,
+     "materials": [
+      "GALV"
+     ]
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Bolt M16 x 40 stainless",
+    "qty": 1,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11065",
+    "confidence": 0.9548,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11065",
+      "mpn": "DIN933-M16x40-A2",
+      "score": 0.955,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11093",
+      "mpn": "DIN933-M16x60-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11079",
+      "mpn": "DIN933-M16x50-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10932",
+      "mpn": "DIN933-M10x40-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11107",
+      "mpn": "DIN933-M16x80-A2",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M16",
+     "length": 40,
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "RL1003",
+    "description": "Hex bolt M12",
+    "qty": 500,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11009",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11009",
+      "mpn": "DIN933-M12x40-A2",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11023",
+      "mpn": "DIN933-M12x50-A2",
+      "score": 0.946,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11037",
+      "mpn": "DIN933-M12x60-A2",
+      "score": 0.946,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11051",
+      "mpn": "DIN933-M12x80-A2",
+      "score": 0.945,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10995",
+      "mpn": "DIN933-M12x30-A2",
+      "score": 0.945,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M12"
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "DIN125-M6-A2",
+    "description": "Washer M6 DIN125 stainless A2",
+    "qty": 500,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11135",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11177",
+      "mpn": "DIN125-M8-A2",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M6",
+     "std": "125",
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "RL7457",
+    "description": "Ball bearing",
+    "qty": 4,
+    "unit": "each",
+    "requested_date": null,
+    "notes": "as before - RoHS cert. required"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10491",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10491",
+      "mpn": "6301-2RS",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Hex bolt M5x20 A2",
+    "qty": 5,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": null,
+    "confidence": 0.2116,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": "no catalog item fits the line",
+    "candidates": [
+     {
+      "sku": "NW-10708",
+      "mpn": "DIN933-M6x20-A2",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10764",
+      "mpn": "DIN933-M8x20-A2",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11037",
+      "mpn": "DIN933-M12x60-A2",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11023",
+      "mpn": "DIN933-M12x50-A2",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10750",
+      "mpn": "DIN933-M6x40-A2",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M5",
+     "length": 20,
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "DIN934-M12-8Z",
+    "description": "Hex nut",
+    "qty": 250,
+    "unit": "each",
+    "requested_date": null,
+    "notes": "as before"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11254",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11254",
+      "mpn": "DIN934-M12-8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11121",
+      "mpn": "DIN934-M6-A2",
+      "score": 0.66,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11163",
+      "mpn": "DIN934-M8-A2",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11289",
+      "mpn": "DIN934-M16-A2",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11247",
+      "mpn": "DIN934-M12-A2",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "nut"
+    }
+   },
+   "qty_base": 250.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "RL2677",
+    "description": "Screw hex head DIN933 M10",
+    "qty": 5,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10939",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10939",
+      "mpn": "DIN933-M10x40-8.8Z",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10911",
+      "mpn": "DIN933-M10x30-A2",
+      "score": 0.931,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10953",
+      "mpn": "DIN933-M10x50-A2",
+      "score": 0.931,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10918",
+      "mpn": "DIN933-M10x30-8.8Z",
+      "score": 0.93,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10974",
+      "mpn": "DIN933-M10x60-A2",
+      "score": 0.93,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "std": "933"
+    }
+   },
+   "qty_base": 1250.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": "RL1861",
+    "description": "Ball bearing",
+    "qty": 2,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10652",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 602,
+  "extract_out": 601,
+  "extract_sec": 1.57,
+  "extract_tries": 1,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.36
+ }
+}

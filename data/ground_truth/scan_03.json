@@ -1,0 +1,81 @@
+{
+ "doc_id": "scan_03",
+ "file": "docs/scan_03.jpg",
+ "type": "scan",
+ "subtype": "C",
+ "customer": "Ridgeline Packaging Co.",
+ "rfq_no": "RP-RFQ-2177",
+ "date": "2026-10-12",
+ "lines": [
+  {
+   "customer_part_no": "RL3478",
+   "description": "Ball bearing",
+   "qty": 25,
+   "unit": "nos",
+   "gt_sku": "NW-10015",
+   "difficulty": "xref",
+   "ambiguous": false,
+   "line_no": 1,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 25.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "Threaded rod M12 zinc plated, 1 m",
+   "qty": 10,
+   "unit": "m",
+   "gt_sku": "NW-11282",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 2,
+   "notes": null,
+   "requested_date": "2026-11-06",
+   "qty_base": 10.0,
+   "unit_base": "m"
+  },
+  {
+   "customer_part_no": "",
+   "description": "Washer M6 DIN125",
+   "qty": 500,
+   "unit": "nos",
+   "gt_sku": "NW-11142",
+   "difficulty": "ambiguous",
+   "ambiguous": true,
+   "line_no": 3,
+   "notes": null,
+   "requested_date": "2026-11-07",
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "Hex nut M24 A2",
+   "qty": 5,
+   "unit": "nos",
+   "gt_sku": null,
+   "difficulty": "not_in_catalog",
+   "ambiguous": false,
+   "line_no": 4,
+   "notes": "ship with order 4471",
+   "requested_date": "2026-10-25",
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "30x62x16 shielded ZZ ball bearing",
+   "qty": 12,
+   "unit": "nos",
+   "gt_sku": "NW-10372",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 5,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  }
+ ]
+}

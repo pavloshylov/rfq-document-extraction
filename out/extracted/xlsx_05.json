@@ -1,0 +1,78 @@
+{
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-712",
+  "date": "2026-10-22",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "DIN933-M6x16-8.8Z",
+    "description": "Hex bolt",
+    "qty": 1000.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "6002-ZZ",
+    "description": "Ball bearing",
+    "qty": 20.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "CP-150-BR",
+    "description": "1-1/2\" brass coupling",
+    "qty": 5.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Threaded rod M20 A2 1 m",
+    "qty": 4.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "6000-ZZ",
+    "description": "Deep groove ball bearing 6000 ZZ",
+    "qty": 12.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "DIN933-M10x60-8.Z",
+    "description": "Bolt M10 x 60 8.8 ZP",
+    "qty": 4.0,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "30x62x16 metal shielded ball bearing",
+    "qty": 8.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 415,
+  "out": 130,
+  "sec": 7.94,
+  "tries": 1
+ }
+}

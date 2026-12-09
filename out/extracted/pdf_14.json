@@ -1,0 +1,114 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-0875",
+  "date": "2026-11-12",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "DIN933-M12x80-8.8Z",
+    "description": "Hex bolts",
+    "qty": 250,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 1,
+    "customer_part_no": "DIN933-M16x80-A2",
+    "description": "Hex bolts",
+    "qty": 250,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "6208-2RS",
+    "description": "Deep groove ball bearing 6208 sealed 2RS",
+    "qty": 6,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": "urgent"
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "6003-ZZ",
+    "description": "Ball bearing",
+    "qty": 12,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": "for planned shutdown"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "DIN933-M6x16-8.8Z",
+    "description": "Hex bolt (as before)",
+    "qty": 4,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Bolt M8 x 40 stainless A2",
+    "qty": 500,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "6001-ZZ",
+    "description": "Ball bearing (as before)",
+    "qty": 2,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "BV-125-SS-40",
+    "description": "Ball valve 1-1/4\" stainless 40 bar",
+    "qty": 1,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "UN 050 SS",
+    "description": "Union 1/2\" SS",
+    "qty": 100,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "DIN933-M8x40-4",
+    "description": "Bolt M8 x 40 A4",
+    "qty": 500,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": "DIN933-M6x40-8.8Z",
+    "description": "M6x40 hex bolt 8.8 zinc",
+    "qty": 100,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 986,
+  "sec": 5.76,
+  "tries": 1
+ }
+}

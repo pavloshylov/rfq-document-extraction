@@ -1,0 +1,834 @@
+{
+ "doc_id": "scan_02",
+ "type": "scan",
+ "file": "docs/scan_02.pdf",
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD02658",
+  "date": "2026-10-30"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Hex nipple 1\"",
+    "qty": 8.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer requested a hex nipple in 1\" size without specifying the material, making it impossible to choose between the brass, galvanised steel, and stainless steel options.",
+    "candidates": [
+     {
+      "sku": "NW-11835",
+      "mpn": "NP-100-BR",
+      "score": 0.975,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11849",
+      "mpn": "NP-100-GI",
+      "score": 0.971,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11842",
+      "mpn": "NP-100-SS",
+      "score": 0.969,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11856",
+      "mpn": "NP-125-BR",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 1.0
+    },
+    "llm_usage": {
+     "in": 363,
+     "out": 58,
+     "sec": 9.59,
+     "tries": 1
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "DIN933-M10x30-8.8Z",
+    "description": "Screw hex head DIN933 M10x30 8.8 ZP",
+    "qty": 5.0,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10918",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10918",
+      "mpn": "DIN933-M10x30-8.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11002",
+      "mpn": "DIN933-M12x30-8.8Z",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10981",
+      "mpn": "DIN933-M10x60-8.8Z",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10960",
+      "mpn": "DIN933-M10x50-8.8Z",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 30,
+     "std": "933",
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 1250.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6305",
+    "qty": 2.0,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": "NW-10568",
+    "confidence": 0.8,
+    "method": "llm_rerank",
+    "llm_used": true,
+    "reason": "The RFQ requests a standard 6305 deep groove ball bearing without specifying seals or shields, which uniquely matches the open bearing NW-10568.",
+    "candidates": [
+     {
+      "sku": "NW-10568",
+      "mpn": "6305",
+      "score": 0.982,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10575",
+      "mpn": "6305-2RS",
+      "score": 0.974,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10582",
+      "mpn": "6305-ZZ",
+      "score": 0.971,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10337",
+      "mpn": "6205",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6305"
+    },
+    "llm_usage": {
+     "in": 417,
+     "out": 66,
+     "sec": 0.69,
+     "tries": 1
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "DN20 galvanised hex nipple",
+    "qty": 12.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11828",
+    "confidence": 0.9544,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11828",
+      "mpn": "NP-075-GI",
+      "score": 0.954,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11807",
+      "mpn": "NP-050-GI",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11849",
+      "mpn": "NP-100-GI",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11870",
+      "mpn": "NP-125-GI",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11891",
+      "mpn": "NP-150-GI",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 0.75,
+     "materials": [
+      "GALV"
+     ]
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Flat washer M3 A2",
+    "qty": 5.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": null,
+    "confidence": 0.2101,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": "no catalog item fits the line",
+    "candidates": [
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11177",
+      "mpn": "DIN125-M8-A2",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M3",
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Threaded rod M10 A2, 1 m",
+    "qty": 30.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11233",
+    "confidence": 0.9694,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11233",
+      "mpn": "DIN975-M10-A2",
+      "score": 0.969,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11275",
+      "mpn": "DIN975-M12-A2",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11317",
+      "mpn": "DIN975-M16-A2",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod",
+     "size": "M10",
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 30.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6307 rubber sealed",
+    "qty": 6.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-26",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10617",
+    "confidence": 0.9822,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10617",
+      "mpn": "6307-2RS",
+      "score": 0.982,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10610",
+      "mpn": "6307",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10491",
+      "mpn": "6301-2RS",
+      "score": 0.237,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10575",
+      "mpn": "6305-2RS",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10596",
+      "mpn": "6306-2RS",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6307",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "6202ZZ",
+    "description": "Ball bearing",
+    "qty": 4.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-09",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10288",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10288",
+      "mpn": "6202-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Studding M8 1m",
+    "qty": 5.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The RFQ requests an M8 1m threaded rod (studding) but does not specify the material or grade, making it impossible to choose between zinc plated and stainless steel A2 options.",
+    "candidates": [
+     {
+      "sku": "NW-11198",
+      "mpn": "DIN975-M8-4.8Z",
+      "score": 0.884,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11191",
+      "mpn": "DIN975-M8-A2",
+      "score": 0.876,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11170",
+      "mpn": "DIN934-M8-8Z",
+      "score": 0.175,
+      "how": "semantic",
+      "conflicts": [
+       "type"
+      ]
+     },
+     {
+      "sku": "NW-10960",
+      "mpn": "DIN933-M10x50-8.8Z",
+      "score": 0.172,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11058",
+      "mpn": "DIN933-M12x80-8.8Z",
+      "score": 0.172,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod",
+     "size": "M8"
+    },
+    "llm_usage": {
+     "in": 428,
+     "out": 64,
+     "sec": 15.83,
+     "tries": 3
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 10,
+    "customer_part_no": "DIN933M10X50A4",
+    "description": "Hex bolt M10x50 A4",
+    "qty": 200.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-14",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10967",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10967",
+      "mpn": "DIN933-M10x50-A4",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10988",
+      "mpn": "DIN933-M10x60-A4",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10946",
+      "mpn": "DIN933-M10x40-A4",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10925",
+      "mpn": "DIN933-M10x30-A4",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10904",
+      "mpn": "DIN933-M10x25-A4",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 50,
+     "materials": [
+      "A4"
+     ]
+    }
+   },
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 11,
+    "customer_part_no": null,
+    "description": "Washer M16 DIN125 zinc plated 8.8",
+    "qty": 3.0,
+    "unit": "pack of 50",
+    "requested_date": "2026-11-13",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11310",
+    "confidence": 0.976,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11310",
+      "mpn": "DIN125-M16-8.8Z",
+      "score": 0.976,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11142",
+      "mpn": "DIN125-M6-8.8Z",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11226",
+      "mpn": "DIN125-M10-8.8Z",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11268",
+      "mpn": "DIN125-M12-8.8Z",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11184",
+      "mpn": "DIN125-M8-8.8Z",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M16",
+     "std": "125",
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 150.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 995,
+  "extract_sec": 9.23,
+  "extract_tries": 1,
+  "rerank_calls": 3,
+  "rerank_in": 1208,
+  "rerank_out": 188,
+  "wall_sec": 26.56
+ }
+}

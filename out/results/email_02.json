@@ -1,0 +1,722 @@
+{
+ "doc_id": "email_02",
+ "type": "email",
+ "file": "docs/email_02.eml",
+ "extraction": {
+  "customer": "Harbor Mechanical Ltd",
+  "rfq_no": "HM-26-1098",
+  "date": "2026-10-06"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "DIN933M10X508.8Z",
+    "description": "Hex bolt",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10960",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10960",
+      "mpn": "DIN933-M10x50-8.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11016",
+      "mpn": "DIN933-M12x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Bearing 6309 metal shielded",
+    "qty": 2,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10666",
+    "confidence": 0.9281,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10666",
+      "mpn": "6309-ZZ",
+      "score": 0.928,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10477",
+      "mpn": "6300-ZZ",
+      "score": 0.197,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10519",
+      "mpn": "6302-ZZ",
+      "score": 0.196,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10624",
+      "mpn": "6307-ZZ",
+      "score": 0.196,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6309",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Washer M16 DIN125 stainless A2",
+    "qty": 6,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11303",
+    "confidence": 0.9728,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.973,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11177",
+      "mpn": "DIN125-M8-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M16",
+     "std": "125",
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 300.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Hydraulic hose 1/2\" 2SN",
+    "qty": 10,
+    "unit": "m coil",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [
+    "unit_unknown"
+   ],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The catalog contains only ball valves and check valves in 1/2 size, whereas the customer is requesting a hydraulic hose.",
+    "candidates": [
+     {
+      "sku": "NW-11338",
+      "mpn": "BV-050-BR-25",
+      "score": 0.636,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.635,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11345",
+      "mpn": "BV-050-SS-40",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11359",
+      "mpn": "CV-050-SS-40",
+      "score": 0.631,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11352",
+      "mpn": "CV-050-BR-16",
+      "score": 0.628,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "size_in": 0.5
+    },
+    "llm_usage": {
+     "in": 412,
+     "out": 49,
+     "sec": 8.14,
+     "tries": 1
+    }
+   },
+   "qty_base": null,
+   "unit_base": null
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "CP/075/SS",
+    "description": "Coupling",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-12024",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-12024",
+      "mpn": "CP-075-SS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12031",
+      "mpn": "CP-100-BR",
+      "score": 0.644,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12003",
+      "mpn": "CP-050-BR",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12059",
+      "mpn": "CP-150-BR",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12073",
+      "mpn": "CP-200-BR",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "coupling"
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "HM-2688",
+    "description": "Hex bolt M8",
+    "qty": 8,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10764",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10764",
+      "mpn": "DIN933-M8x20-A2",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10876",
+      "mpn": "DIN933-M8x50-8.8Z",
+      "score": 0.946,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10771",
+      "mpn": "DIN933-M8x20-8.8Z",
+      "score": 0.945,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10855",
+      "mpn": "DIN933-M8x40-8.8Z",
+      "score": 0.945,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10813",
+      "mpn": "DIN933-M8x30-8.8Z",
+      "score": 0.944,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8"
+    }
+   },
+   "qty_base": 800.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "6030-ZZ",
+    "description": "brg 6300 ZZ",
+    "qty": 2,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10477",
+    "confidence": 0.8976,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10477",
+      "mpn": "6300-ZZ",
+      "score": 0.898,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10015",
+      "mpn": "6000-ZZ",
+      "score": 0.341,
+      "how": "fuzzy",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10141",
+      "mpn": "6006-ZZ",
+      "score": 0.338,
+      "how": "fuzzy",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10162",
+      "mpn": "6007-ZZ",
+      "score": 0.338,
+      "how": "fuzzy",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10036",
+      "mpn": "6001-ZZ",
+      "score": 0.337,
+      "how": "fuzzy",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6300",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "63308",
+    "description": "BRG 6308 open",
+    "qty": 6,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10631",
+    "confidence": 0.8716,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10631",
+      "mpn": "6308",
+      "score": 0.872,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11254",
+      "mpn": "DIN934-M12-8Z",
+      "score": 0.158,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11709",
+      "mpn": "TE-100-BR",
+      "score": 0.158,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11170",
+      "mpn": "DIN934-M8-8Z",
+      "score": 0.158,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11751",
+      "mpn": "TE-150-BR",
+      "score": 0.158,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6308",
+     "seal": "open"
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Hex nut M8 ZP",
+    "qty": 500,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11170",
+    "confidence": 0.9553,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11170",
+      "mpn": "DIN934-M8-8Z",
+      "score": 0.955,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11128",
+      "mpn": "DIN934-M6-8Z",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11296",
+      "mpn": "DIN934-M16-8Z",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11254",
+      "mpn": "DIN934-M12-8Z",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11212",
+      "mpn": "DIN934-M10-8Z",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nut",
+     "size": "M8",
+     "materials": [
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 10,
+    "customer_part_no": "6310",
+    "description": "Bearing 6310 open type",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10673",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10673",
+      "mpn": "6310",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.19,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.19,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.189,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10547",
+      "mpn": "6304",
+      "score": 0.188,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6310",
+     "seal": "open"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 536,
+  "extract_out": 511,
+  "extract_sec": 5.2,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 412,
+  "rerank_out": 49,
+  "wall_sec": 8.41
+ }
+}

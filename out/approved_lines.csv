@@ -1,0 +1,410 @@
+doc_id,customer,rfq_no,line_no,sku,mpn,description,qty,unit,confidence,match_method
+csv_01,Tessin Pump Works GmbH,TPW/2026/8511,1,NW-11072,DIN933-M16x40-8.8Z,"Hex bolt DIN 933 M16x40 mm, zinc plated 8.8",100.0,pcs,0.97,xref
+csv_01,Tessin Pump Works GmbH,TPW/2026/8511,2,NW-11443,BV-125-BR-25,"Ball valve 1-1/4"" BSP, brass, PN25, full bore",1.0,pcs,0.97,exact
+csv_01,Tessin Pump Works GmbH,TPW/2026/8511,3,NW-10547,6304,"Deep groove ball bearing 6304, 20x52x15 mm, open",8.0,pcs,0.97,exact
+csv_01,Tessin Pump Works GmbH,TPW/2026/8511,5,NW-12052,CP-125-SS,"Coupling (socket) female-female 1-1/4"" BSP, stainless steel 316",4.0,pcs,0.97,xref
+csv_02,Harbor Mechanical Ltd,HM-26-3790,1,NW-10246,6200-ZZ,"Deep groove ball bearing 6200-ZZ, 10x30x9 mm, metal shielded (ZZ)",50.0,pcs,0.97,xref
+csv_02,Harbor Mechanical Ltd,HM-26-3790,3,NW-11009,DIN933-M12x40-A2,"Hex bolt DIN 933 M12x40 mm, stainless steel A2 (304)",100.0,pcs,0.97,exact
+csv_02,Harbor Mechanical Ltd,HM-26-3790,6,NW-10337,6205,"Deep groove ball bearing 6205, 25x52x15 mm, open",4.0,pcs,0.97,xref
+csv_02,Harbor Mechanical Ltd,HM-26-3790,7,NW-10799,DIN933-M8x25-A4,"Hex bolt DIN 933 M8x25 mm, stainless steel A4 (316)",1000.0,pcs,0.97,xref
+csv_02,Harbor Mechanical Ltd,HM-26-3790,8,NW-11933,UN-075-BR,"Union female-female 3/4"" BSP, brass",50.0,pcs,0.97,exact
+csv_03,Tessin Pump Works GmbH,TPW/2026/8061,1,NW-11170,DIN934-M8-8Z,"Hex nut DIN 934 M8, zinc plated class 8",350.0,pcs,0.97,exact
+csv_03,Tessin Pump Works GmbH,TPW/2026/8061,2,NW-11632,EL90-150-SS,"Elbow 90 deg female-female 1-1/2"" BSP, stainless steel 316",4.0,pcs,0.97,xref
+csv_03,Tessin Pump Works GmbH,TPW/2026/8061,3,NW-11772,TE-200-BR,"Tee female 2"" BSP, brass",20.0,pcs,0.97,xref
+csv_03,Tessin Pump Works GmbH,TPW/2026/8061,4,NW-10736,DIN933-M6x30-A2,"Hex bolt DIN 933 M6x30 mm, stainless steel A2 (304)",500.0,pcs,0.9464,fuzzy
+csv_03,Tessin Pump Works GmbH,TPW/2026/8061,5,NW-10260,6201-2RS,"Deep groove ball bearing 6201-2RS, 12x32x10 mm, rubber sealed (2RS)",4.0,pcs,0.9721,semantic
+csv_03,Tessin Pump Works GmbH,TPW/2026/8061,6,NW-10533,6303-2RS,"Deep groove ball bearing 6303-2RS, 17x47x14 mm, rubber sealed (2RS)",8.0,pcs,0.97,exact
+csv_04,Linden Conveyor Systems,LCS-5553,1,NW-12038,CP-100-SS,"Coupling (socket) female-female 1"" BSP, stainless steel 316",4.0,pcs,0.9171,fuzzy
+csv_04,Linden Conveyor Systems,LCS-5553,2,NW-11751,TE-150-BR,"Tee female 1-1/2"" BSP, brass",100.0,pcs,0.97,exact
+csv_04,Linden Conveyor Systems,LCS-5553,3,NW-11534,CV-200-SS-40,"Check valve (non-return) 2"" BSP, stainless steel 316, PN40",4.0,pcs,0.97,exact
+csv_04,Linden Conveyor Systems,LCS-5553,5,NW-10281,6202-2RS,"Deep groove ball bearing 6202-2RS, 15x35x11 mm, rubber sealed (2RS)",2.0,pcs,0.9649,semantic
+csv_04,Linden Conveyor Systems,LCS-5553,6,NW-11191,DIN975-M8-A2,"Threaded rod DIN 975 M8, 1 m length, stainless steel A2 (304)",10.0,m,0.97,exact
+csv_04,Linden Conveyor Systems,LCS-5553,7,NW-10211,6010,"Deep groove ball bearing 6010, 50x80x16 mm, open",10.0,pcs,0.97,exact
+csv_04,Linden Conveyor Systems,LCS-5553,8,NW-10470,6300-2RS,"Deep groove ball bearing 6300-2RS, 10x35x11 mm, rubber sealed (2RS)",10.0,pcs,0.9858,semantic
+csv_04,Linden Conveyor Systems,LCS-5553,9,NW-11562,EL90-075-BR,"Elbow 90 deg female-female 3/4"" BSP, brass",10.0,pcs,0.8906,fuzzy
+csv_05,Marlow Agricultural Supply,MAS-RFQ-262,1,NW-11254,DIN934-M12-8Z,"Hex nut DIN 934 M12, zinc plated class 8",200.0,pcs,0.97,exact
+csv_05,Marlow Agricultural Supply,MAS-RFQ-262,2,NW-11177,DIN125-M8-A2,"Flat washer DIN 125 for M8, stainless steel A2 (304)",50.0,pcs,0.97,exact
+csv_05,Marlow Agricultural Supply,MAS-RFQ-262,3,NW-11156,DIN975-M6-4.8Z,"Threaded rod DIN 975 M6, 1 m length, zinc plated 4.8",10.0,m,0.97,exact
+csv_05,Marlow Agricultural Supply,MAS-RFQ-262,4,NW-11135,DIN125-M6-A2,"Flat washer DIN 125 for M6, stainless steel A2 (304)",1250.0,pcs,0.97,exact
+csv_05,Marlow Agricultural Supply,MAS-RFQ-262,5,NW-10764,DIN933-M8x20-A2,"Hex bolt DIN 933 M8x20 mm, stainless steel A2 (304)",300.0,pcs,0.9482,semantic
+csv_05,Marlow Agricultural Supply,MAS-RFQ-262,6,NW-11583,EL90-100-BR,"Elbow 90 deg female-female 1"" BSP, brass",12.0,pcs,0.8805,fuzzy
+csv_05,Marlow Agricultural Supply,MAS-RFQ-262,8,NW-11191,DIN975-M8-A2,"Threaded rod DIN 975 M8, 1 m length, stainless steel A2 (304)",10.0,m,0.97,exact
+csv_05,Marlow Agricultural Supply,MAS-RFQ-262,9,NW-10302,6203-2RS,"Deep groove ball bearing 6203-2RS, 17x40x12 mm, rubber sealed (2RS)",25.0,pcs,0.97,exact
+csv_06,Tessin Pump Works GmbH,TPW/2026/5639,1,NW-10694,DIN933-M6x16-A2,"Hex bolt DIN 933 M6x16 mm, stainless steel A2 (304)",2500.0,pcs,0.97,exact
+csv_06,Tessin Pump Works GmbH,TPW/2026/5639,2,NW-11345,BV-050-SS-40,"Ball valve 1/2"" BSP, stainless steel 316, PN40, full bore",2.0,pcs,0.9551,semantic
+csv_06,Tessin Pump Works GmbH,TPW/2026/5639,3,NW-10869,DIN933-M8x50-A2,"Hex bolt DIN 933 M8x50 mm, stainless steel A2 (304)",50.0,pcs,0.97,xref
+csv_06,Tessin Pump Works GmbH,TPW/2026/5639,4,NW-10540,6303-ZZ,"Deep groove ball bearing 6303-ZZ, 17x47x14 mm, metal shielded (ZZ)",10.0,pcs,0.97,xref
+csv_06,Tessin Pump Works GmbH,TPW/2026/5639,5,NW-10876,DIN933-M8x50-8.8Z,"Hex bolt DIN 933 M8x50 mm, zinc plated 8.8",1000.0,pcs,0.97,exact
+csv_07,Ridgeline Packaging Co.,RP-RFQ-6846,2,NW-11282,DIN975-M12-4.8Z,"Threaded rod DIN 975 M12, 1 m length, zinc plated 4.8",4.572,m,0.97,exact
+csv_07,Ridgeline Packaging Co.,RP-RFQ-6846,3,NW-10309,6203-ZZ,"Deep groove ball bearing 6203-ZZ, 17x40x12 mm, metal shielded (ZZ)",10.0,pcs,0.9722,semantic
+csv_07,Ridgeline Packaging Co.,RP-RFQ-6846,4,NW-10771,DIN933-M8x20-8.8Z,"Hex bolt DIN 933 M8x20 mm, zinc plated 8.8",1000.0,pcs,0.9262,fuzzy
+csv_07,Ridgeline Packaging Co.,RP-RFQ-6846,6,NW-10925,DIN933-M10x30-A4,"Hex bolt DIN 933 M10x30 mm, stainless steel A4 (316)",200.0,pcs,0.9594,semantic
+csv_07,Ridgeline Packaging Co.,RP-RFQ-6846,7,NW-11289,DIN934-M16-A2,"Hex nut DIN 934 M16, stainless steel A2 (304)",50.0,pcs,0.959,fuzzy
+csv_07,Ridgeline Packaging Co.,RP-RFQ-6846,9,NW-11723,TE-100-GI,"Tee female 1"" BSP, galvanised steel",5.0,pcs,0.8911,fuzzy
+csv_07,Ridgeline Packaging Co.,RP-RFQ-6846,10,NW-10764,DIN933-M8x20-A2,"Hex bolt DIN 933 M8x20 mm, stainless steel A2 (304)",100.0,pcs,0.9708,semantic
+email_01,Copperfield Dairy Ltd,CD06468,2,NW-11436,BV-125-BR-16,"Ball valve 1-1/4"" BSP, brass, PN16, full bore",2.0,pcs,0.982,semantic
+email_01,Copperfield Dairy Ltd,CD06468,3,NW-11093,DIN933-M16x60-A2,"Hex bolt DIN 933 M16x60 mm, stainless steel A2 (304)",1000.0,pcs,0.9574,semantic
+email_01,Copperfield Dairy Ltd,CD06468,4,NW-10197,6009-2RS,"Deep groove ball bearing 6009-2RS, 45x75x16 mm, rubber sealed (2RS)",4.0,pcs,0.97,exact
+email_01,Copperfield Dairy Ltd,CD06468,5,NW-11198,DIN975-M8-4.8Z,"Threaded rod DIN 975 M8, 1 m length, zinc plated 4.8",30.0,m,0.97,exact
+email_01,Copperfield Dairy Ltd,CD06468,6,NW-11331,BV-050-BR-16,"Ball valve 1/2"" BSP, brass, PN16, full bore",10.0,pcs,0.97,exact
+email_01,Copperfield Dairy Ltd,CD06468,7,NW-11205,DIN934-M10-A2,"Hex nut DIN 934 M10, stainless steel A2 (304)",200.0,pcs,0.97,exact
+email_01,Copperfield Dairy Ltd,CD06468,8,NW-10078,6003-ZZ,"Deep groove ball bearing 6003-ZZ, 17x35x10 mm, metal shielded (ZZ)",30.0,pcs,0.97,exact
+email_02,Harbor Mechanical Ltd,HM-26-1098,1,NW-10960,DIN933-M10x50-8.8Z,"Hex bolt DIN 933 M10x50 mm, zinc plated 8.8",100.0,pcs,0.97,exact
+email_02,Harbor Mechanical Ltd,HM-26-1098,2,NW-10666,6309-ZZ,"Deep groove ball bearing 6309-ZZ, 45x100x25 mm, metal shielded (ZZ)",2.0,pcs,0.9281,semantic
+email_02,Harbor Mechanical Ltd,HM-26-1098,3,NW-11303,DIN125-M16-A2,"Flat washer DIN 125 for M16, stainless steel A2 (304)",300.0,pcs,0.9728,semantic
+email_02,Harbor Mechanical Ltd,HM-26-1098,5,NW-12024,CP-075-SS,"Coupling (socket) female-female 3/4"" BSP, stainless steel 316",20.0,pcs,0.97,exact
+email_02,Harbor Mechanical Ltd,HM-26-1098,6,NW-10764,DIN933-M8x20-A2,"Hex bolt DIN 933 M8x20 mm, stainless steel A2 (304)",800.0,pcs,0.97,xref
+email_02,Harbor Mechanical Ltd,HM-26-1098,7,NW-10477,6300-ZZ,"Deep groove ball bearing 6300-ZZ, 10x35x11 mm, metal shielded (ZZ)",2.0,pcs,0.8976,semantic
+email_02,Harbor Mechanical Ltd,HM-26-1098,8,NW-10631,6308,"Deep groove ball bearing 6308, 40x90x23 mm, open",6.0,pcs,0.8716,fuzzy
+email_02,Harbor Mechanical Ltd,HM-26-1098,9,NW-11170,DIN934-M8-8Z,"Hex nut DIN 934 M8, zinc plated class 8",500.0,pcs,0.9553,semantic
+email_02,Harbor Mechanical Ltd,HM-26-1098,10,NW-10673,6310,"Deep groove ball bearing 6310, 50x110x27 mm, open",50.0,pcs,0.97,exact
+email_03,Linden Conveyor Systems,LCS-8010,1,NW-10519,6302-ZZ,"Deep groove ball bearing 6302-ZZ, 15x42x13 mm, metal shielded (ZZ)",10.0,pcs,0.97,exact
+email_03,Linden Conveyor Systems,LCS-8010,2,NW-10393,6207-ZZ,"Deep groove ball bearing 6207-ZZ, 35x72x17 mm, metal shielded (ZZ)",4.0,pcs,0.9702,semantic
+email_03,Linden Conveyor Systems,LCS-8010,3,NW-11527,CV-200-BR-16,"Check valve (non-return) 2"" BSP, brass, PN16",4.0,pcs,0.9144,fuzzy
+email_03,Linden Conveyor Systems,LCS-8010,4,NW-10064,6003,"Deep groove ball bearing 6003, 17x35x10 mm, open",20.0,pcs,0.97,exact
+email_03,Linden Conveyor Systems,LCS-8010,5,NW-10911,DIN933-M10x30-A2,"Hex bolt DIN 933 M10x30 mm, stainless steel A2 (304)",50.0,pcs,0.9564,semantic
+email_04,Ridgeline Packaging Co.,RP-RFQ-3034,1,NW-11863,NP-125-SS,"Hex nipple male-male 1-1/4"" BSP, stainless steel 316",24.0,pcs,0.97,exact
+email_04,Ridgeline Packaging Co.,RP-RFQ-3034,2,NW-11485,BV-150-SS-40,"Ball valve 1-1/2"" BSP, stainless steel 316, PN40, full bore",6.0,pcs,0.97,xref
+email_04,Ridgeline Packaging Co.,RP-RFQ-3034,3,NW-11429,CV-100-SS-40,"Check valve (non-return) 1"" BSP, stainless steel 316, PN40",10.0,pcs,0.97,exact
+email_04,Ridgeline Packaging Co.,RP-RFQ-3034,4,NW-11387,CV-075-BR-16,"Check valve (non-return) 3/4"" BSP, brass, PN16",4.0,pcs,0.9355,semantic
+email_04,Ridgeline Packaging Co.,RP-RFQ-3034,5,NW-10701,DIN933-M6x16-8.8Z,"Hex bolt DIN 933 M6x16 mm, zinc plated 8.8",500.0,pcs,0.9624,semantic
+email_04,Ridgeline Packaging Co.,RP-RFQ-3034,6,NW-11247,DIN934-M12-A2,"Hex nut DIN 934 M12, stainless steel A2 (304)",200.0,pcs,0.97,exact
+email_04,Ridgeline Packaging Co.,RP-RFQ-3034,7,NW-11359,CV-050-SS-40,"Check valve (non-return) 1/2"" BSP, stainless steel 316, PN40",1.0,pcs,0.97,xref
+email_05,Harbor Mechanical Ltd,HM-26-1766,1,NW-10176,6008-2RS,"Deep groove ball bearing 6008-2RS, 40x68x15 mm, rubber sealed (2RS)",6.0,pcs,0.97,exact
+email_05,Harbor Mechanical Ltd,HM-26-1766,2,NW-11254,DIN934-M12-8Z,"Hex nut DIN 934 M12, zinc plated class 8",100.0,pcs,0.97,exact
+email_05,Harbor Mechanical Ltd,HM-26-1766,3,NW-10694,DIN933-M6x16-A2,"Hex bolt DIN 933 M6x16 mm, stainless steel A2 (304)",500.0,pcs,0.97,exact
+email_05,Harbor Mechanical Ltd,HM-26-1766,4,NW-11058,DIN933-M12x80-8.8Z,"Hex bolt DIN 933 M12x80 mm, zinc plated 8.8",200.0,pcs,0.97,exact
+email_05,Harbor Mechanical Ltd,HM-26-1766,5,NW-10799,DIN933-M8x25-A4,"Hex bolt DIN 933 M8x25 mm, stainless steel A4 (316)",100.0,pcs,0.97,xref
+email_05,Harbor Mechanical Ltd,HM-26-1766,6,NW-11310,DIN125-M16-8.8Z,"Flat washer DIN 125 for M16, zinc plated 8.8",900.0,pcs,0.97,xref
+email_05,Harbor Mechanical Ltd,HM-26-1766,7,NW-10309,6203-ZZ,"Deep groove ball bearing 6203-ZZ, 17x40x12 mm, metal shielded (ZZ)",12.0,pcs,0.97,xref
+email_05,Harbor Mechanical Ltd,HM-26-1766,8,NW-10134,6006-2RS,"Deep groove ball bearing 6006-2RS, 30x55x13 mm, rubber sealed (2RS)",2.0,pcs,0.97,xref
+email_05,Harbor Mechanical Ltd,HM-26-1766,9,NW-10638,6308-2RS,"Deep groove ball bearing 6308-2RS, 40x90x23 mm, rubber sealed (2RS)",10.0,pcs,0.9848,semantic
+email_05,Harbor Mechanical Ltd,HM-26-1766,10,NW-10386,6207-2RS,"Deep groove ball bearing 6207-2RS, 35x72x17 mm, rubber sealed (2RS)",20.0,pcs,0.97,exact
+email_06,Marlow Agricultural Supply,MAS-RFQ-999,2,NW-10190,6009,"Deep groove ball bearing 6009, 45x75x16 mm, open",2.0,pcs,0.97,exact
+email_06,Marlow Agricultural Supply,MAS-RFQ-999,3,NW-11842,NP-100-SS,"Hex nipple male-male 1"" BSP, stainless steel 316",10.0,pcs,0.97,exact
+email_06,Marlow Agricultural Supply,MAS-RFQ-999,6,NW-10561,6304-ZZ,"Deep groove ball bearing 6304-ZZ, 20x52x15 mm, metal shielded (ZZ)",4.0,pcs,0.97,exact
+email_06,Marlow Agricultural Supply,MAS-RFQ-999,7,NW-10785,DIN933-M8x25-A2,"Hex bolt DIN 933 M8x25 mm, stainless steel A2 (304)",500.0,pcs,0.97,exact
+email_06,Marlow Agricultural Supply,MAS-RFQ-999,7,NW-10806,DIN933-M8x30-A2,"Hex bolt DIN 933 M8x30 mm, stainless steel A2 (304)",500.0,pcs,0.97,exact
+email_06,Marlow Agricultural Supply,MAS-RFQ-999,8,NW-11380,BV-075-SS-40,"Ball valve 3/4"" BSP, stainless steel 316, PN40, full bore",5.0,pcs,0.9705,semantic
+email_07,Copperfield Dairy Ltd,CD09194,1,NW-11849,NP-100-GI,"Hex nipple male-male 1"" BSP, galvanised steel",4.0,pcs,0.97,exact
+email_07,Copperfield Dairy Ltd,CD09194,4,NW-11373,BV-075-BR-25,"Ball valve 3/4"" BSP, brass, PN25, full bore",1.0,pcs,0.9718,semantic
+email_07,Copperfield Dairy Ltd,CD09194,5,NW-10484,6301,"Deep groove ball bearing 6301, 12x37x12 mm, open",20.0,pcs,0.8721,semantic
+email_07,Copperfield Dairy Ltd,CD09194,6,NW-11464,CV-125-SS-40,"Check valve (non-return) 1-1/4"" BSP, stainless steel 316, PN40",1.0,pcs,0.97,exact
+email_07,Copperfield Dairy Ltd,CD09194,7,NW-11821,NP-075-SS,"Hex nipple male-male 3/4"" BSP, stainless steel 316",8.0,pcs,0.97,exact
+email_07,Copperfield Dairy Ltd,CD09194,9,NW-10358,6206,"Deep groove ball bearing 6206, 30x62x16 mm, open",4.0,pcs,0.97,exact
+email_07,Copperfield Dairy Ltd,CD09194,10,NW-11002,DIN933-M12x30-8.8Z,"Hex bolt DIN 933 M12x30 mm, zinc plated 8.8",50.0,pcs,0.97,exact
+email_07,Copperfield Dairy Ltd,CD09194,11,NW-11555,EL90-050-GI,"Elbow 90 deg female-female 1/2"" BSP, galvanised steel",10.0,pcs,0.97,exact
+email_08,Ridgeline Packaging Co.,RP-RFQ-4267,1,NW-11597,EL90-100-GI,"Elbow 90 deg female-female 1"" BSP, galvanised steel",20.0,pcs,0.9174,fuzzy
+email_08,Ridgeline Packaging Co.,RP-RFQ-4267,2,NW-11065,DIN933-M16x40-A2,"Hex bolt DIN 933 M16x40 mm, stainless steel A2 (304)",100.0,pcs,0.9548,semantic
+email_08,Ridgeline Packaging Co.,RP-RFQ-4267,3,NW-11009,DIN933-M12x40-A2,"Hex bolt DIN 933 M12x40 mm, stainless steel A2 (304)",500.0,pcs,0.97,xref
+email_08,Ridgeline Packaging Co.,RP-RFQ-4267,4,NW-11135,DIN125-M6-A2,"Flat washer DIN 125 for M6, stainless steel A2 (304)",500.0,pcs,0.97,exact
+email_08,Ridgeline Packaging Co.,RP-RFQ-4267,5,NW-10491,6301-2RS,"Deep groove ball bearing 6301-2RS, 12x37x12 mm, rubber sealed (2RS)",4.0,pcs,0.97,xref
+email_08,Ridgeline Packaging Co.,RP-RFQ-4267,7,NW-11254,DIN934-M12-8Z,"Hex nut DIN 934 M12, zinc plated class 8",250.0,pcs,0.97,exact
+email_08,Ridgeline Packaging Co.,RP-RFQ-4267,8,NW-10939,DIN933-M10x40-8.8Z,"Hex bolt DIN 933 M10x40 mm, zinc plated 8.8",1250.0,pcs,0.97,xref
+email_08,Ridgeline Packaging Co.,RP-RFQ-4267,9,NW-10652,6309,"Deep groove ball bearing 6309, 45x100x25 mm, open",2.0,pcs,0.97,xref
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,1,NW-10155,6007-2RS,"Deep groove ball bearing 6007-2RS, 35x62x14 mm, rubber sealed (2RS)",2.0,pcs,0.97,exact
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,2,NW-11793,NP-050-BR,"Hex nipple male-male 1/2"" BSP, brass",5.0,pcs,0.97,exact
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,3,NW-11429,CV-100-SS-40,"Check valve (non-return) 1"" BSP, stainless steel 316, PN40",6.0,pcs,0.9703,semantic
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,4,NW-11121,DIN934-M6-A2,"Hex nut DIN 934 M6, stainless steel A2 (304)",300.0,pcs,0.9727,semantic
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,5,NW-11324,DIN975-M16-4.8Z,"Threaded rod DIN 975 M16, 1 m length, zinc plated 4.8",5.0,m,0.97,xref
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,6,NW-11583,EL90-100-BR,"Elbow 90 deg female-female 1"" BSP, brass",20.0,pcs,0.97,exact
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,7,NW-11800,NP-050-SS,"Hex nipple male-male 1/2"" BSP, stainless steel 316",100.0,pcs,0.9626,semantic
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,8,NW-10540,6303-ZZ,"Deep groove ball bearing 6303-ZZ, 17x47x14 mm, metal shielded (ZZ)",8.0,pcs,0.97,xref
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,10,NW-11345,BV-050-SS-40,"Ball valve 1/2"" BSP, stainless steel 316, PN40, full bore",6.0,pcs,0.9688,semantic
+email_09,Ridgeline Packaging Co.,RP-RFQ-0875,11,NW-11555,EL90-050-GI,"Elbow 90 deg female-female 1/2"" BSP, galvanised steel",50.0,pcs,0.9056,fuzzy
+email_10,Linden Conveyor Systems,LCS-7234,1,NW-10407,6208-2RS,"Deep groove ball bearing 6208-2RS, 40x80x18 mm, rubber sealed (2RS)",4.0,pcs,0.97,exact
+email_10,Linden Conveyor Systems,LCS-7234,2,NW-10197,6009-2RS,"Deep groove ball bearing 6009-2RS, 45x75x16 mm, rubber sealed (2RS)",50.0,pcs,0.9469,semantic
+email_10,Linden Conveyor Systems,LCS-7234,3,NW-10309,6203-ZZ,"Deep groove ball bearing 6203-ZZ, 17x40x12 mm, metal shielded (ZZ)",6.0,pcs,0.97,exact
+email_10,Linden Conveyor Systems,LCS-7234,4,NW-10141,6006-ZZ,"Deep groove ball bearing 6006-ZZ, 30x55x13 mm, metal shielded (ZZ)",20.0,pcs,0.97,exact
+email_10,Linden Conveyor Systems,LCS-7234,5,NW-11989,UN-200-BR,"Union female-female 2"" BSP, brass",10.0,pcs,0.9251,fuzzy
+pdf_01,Linden Conveyor Systems,LCS-2875,1,NW-11303,DIN125-M16-A2,"Flat washer DIN 125 for M16, stainless steel A2 (304)",50.0,pcs,0.9654,semantic
+pdf_01,Linden Conveyor Systems,LCS-2875,2,NW-11709,TE-100-BR,"Tee female 1"" BSP, brass",8.0,pcs,0.97,exact
+pdf_01,Linden Conveyor Systems,LCS-2875,3,NW-11212,DIN934-M10-8Z,"Hex nut DIN 934 M10, zinc plated class 8",50.0,pcs,0.97,exact
+pdf_01,Linden Conveyor Systems,LCS-2875,4,NW-11464,CV-125-SS-40,"Check valve (non-return) 1-1/4"" BSP, stainless steel 316, PN40",4.0,pcs,0.9548,fuzzy
+pdf_01,Linden Conveyor Systems,LCS-2875,5,NW-10596,6306-2RS,"Deep groove ball bearing 6306-2RS, 30x72x19 mm, rubber sealed (2RS)",20.0,pcs,0.97,exact
+pdf_01,Linden Conveyor Systems,LCS-2875,6,NW-10799,DIN933-M8x25-A4,"Hex bolt DIN 933 M8x25 mm, stainless steel A4 (316)",1000.0,pcs,0.97,exact
+pdf_01,Linden Conveyor Systems,LCS-2875,7,NW-11632,EL90-150-SS,"Elbow 90 deg female-female 1-1/2"" BSP, stainless steel 316",50.0,pcs,0.92,fuzzy
+pdf_01,Linden Conveyor Systems,LCS-2875,8,NW-10820,DIN933-M8x30-A4,"Hex bolt DIN 933 M8x30 mm, stainless steel A4 (316)",50.0,pcs,0.97,exact
+pdf_01,Linden Conveyor Systems,LCS-2875,9,NW-11275,DIN975-M12-A2,"Threaded rod DIN 975 M12, 1 m length, stainless steel A2 (304)",20.0,m,0.97,exact
+pdf_02,Marlow Agricultural Supply,MAS-RFQ-740,1,NW-11303,DIN125-M16-A2,"Flat washer DIN 125 for M16, stainless steel A2 (304)",500.0,pcs,0.939,fuzzy
+pdf_02,Marlow Agricultural Supply,MAS-RFQ-740,2,NW-10701,DIN933-M6x16-8.8Z,"Hex bolt DIN 933 M6x16 mm, zinc plated 8.8",250.0,pcs,0.97,exact
+pdf_02,Marlow Agricultural Supply,MAS-RFQ-740,3,NW-11429,CV-100-SS-40,"Check valve (non-return) 1"" BSP, stainless steel 316, PN40",12.0,pcs,0.97,exact
+pdf_02,Marlow Agricultural Supply,MAS-RFQ-740,4,NW-10610,6307,"Deep groove ball bearing 6307, 35x80x21 mm, open",12.0,pcs,0.97,exact
+pdf_02,Marlow Agricultural Supply,MAS-RFQ-740,5,NW-10701,DIN933-M6x16-8.8Z,"Hex bolt DIN 933 M6x16 mm, zinc plated 8.8",100.0,pcs,0.97,exact
+pdf_03,Harbor Mechanical Ltd,HM-26-6347,1,NW-10645,6308-ZZ,"Deep groove ball bearing 6308-ZZ, 40x90x23 mm, metal shielded (ZZ)",8.0,pcs,0.9702,semantic
+pdf_03,Harbor Mechanical Ltd,HM-26-6347,2,NW-10547,6304,"Deep groove ball bearing 6304, 20x52x15 mm, open",2.0,pcs,0.97,exact
+pdf_03,Harbor Mechanical Ltd,HM-26-6347,3,NW-10155,6007-2RS,"Deep groove ball bearing 6007-2RS, 35x62x14 mm, rubber sealed (2RS)",50.0,pcs,0.97,exact
+pdf_03,Harbor Mechanical Ltd,HM-26-6347,4,NW-10456,6210-ZZ,"Deep groove ball bearing 6210-ZZ, 50x90x20 mm, metal shielded (ZZ)",6.0,pcs,0.97,exact
+pdf_03,Harbor Mechanical Ltd,HM-26-6347,5,NW-10764,DIN933-M8x20-A2,"Hex bolt DIN 933 M8x20 mm, stainless steel A2 (304)",100.0,pcs,0.97,xref
+pdf_03,Harbor Mechanical Ltd,HM-26-6347,6,NW-10680,6310-2RS,"Deep groove ball bearing 6310-2RS, 50x110x27 mm, rubber sealed (2RS)",12.0,pcs,0.8898,fuzzy
+pdf_03,Harbor Mechanical Ltd,HM-26-6347,7,NW-10652,6309,"Deep groove ball bearing 6309, 45x100x25 mm, open",6.0,pcs,0.97,exact
+pdf_03,Harbor Mechanical Ltd,HM-26-6347,10,NW-10519,6302-ZZ,"Deep groove ball bearing 6302-ZZ, 15x42x13 mm, metal shielded (ZZ)",6.0,pcs,0.9595,semantic
+pdf_04,Harbor Mechanical Ltd,HM-26-3774,1,NW-11198,DIN975-M8-4.8Z,"Threaded rod DIN 975 M8, 1 m length, zinc plated 4.8",30.0,m,0.97,exact
+pdf_04,Harbor Mechanical Ltd,HM-26-3774,3,NW-10862,DIN933-M8x40-A4,"Hex bolt DIN 933 M8x40 mm, stainless steel A4 (316)",200.0,pcs,0.97,xref
+pdf_04,Harbor Mechanical Ltd,HM-26-3774,4,NW-10162,6007-ZZ,"Deep groove ball bearing 6007-ZZ, 35x62x14 mm, metal shielded (ZZ)",12.0,pcs,0.97,exact
+pdf_05,Copperfield Dairy Ltd,CD02294,1,NW-11562,EL90-075-BR,"Elbow 90 deg female-female 3/4"" BSP, brass",10.0,pcs,0.97,exact
+pdf_05,Copperfield Dairy Ltd,CD02294,2,NW-10036,6001-ZZ,"Deep groove ball bearing 6001-ZZ, 12x28x8 mm, metal shielded (ZZ)",40.0,pcs,0.97,exact
+pdf_05,Copperfield Dairy Ltd,CD02294,3,NW-11667,TE-050-BR,"Tee female 1/2"" BSP, brass",5.0,pcs,0.97,exact
+pdf_05,Copperfield Dairy Ltd,CD02294,4,NW-10281,6202-2RS,"Deep groove ball bearing 6202-2RS, 15x35x11 mm, rubber sealed (2RS)",6.0,pcs,0.9823,semantic
+pdf_05,Copperfield Dairy Ltd,CD02294,5,NW-11086,DIN933-M16x50-8.8Z,"Hex bolt DIN 933 M16x50 mm, zinc plated 8.8",250.0,pcs,0.9826,semantic
+pdf_06,Harbor Mechanical Ltd,HM-26-4738,1,NW-11394,CV-075-SS-40,"Check valve (non-return) 3/4"" BSP, stainless steel 316, PN40",20.0,pcs,0.9624,semantic
+pdf_06,Harbor Mechanical Ltd,HM-26-4738,2,NW-11492,CV-150-BR-16,"Check valve (non-return) 1-1/2"" BSP, brass, PN16",6.0,pcs,0.97,exact
+pdf_06,Harbor Mechanical Ltd,HM-26-4738,3,NW-10183,6008-ZZ,"Deep groove ball bearing 6008-ZZ, 40x68x15 mm, metal shielded (ZZ)",6.0,pcs,0.97,exact
+pdf_06,Harbor Mechanical Ltd,HM-26-4738,4,NW-11485,BV-150-SS-40,"Ball valve 1-1/2"" BSP, stainless steel 316, PN40, full bore",4.0,pcs,0.935,llm_rerank
+pdf_06,Harbor Mechanical Ltd,HM-26-4738,5,NW-12003,CP-050-BR,"Coupling (socket) female-female 1/2"" BSP, brass",100.0,pcs,0.9365,semantic
+pdf_06,Harbor Mechanical Ltd,HM-26-4738,6,NW-10134,6006-2RS,"Deep groove ball bearing 6006-2RS, 30x55x13 mm, rubber sealed (2RS)",50.0,pcs,0.97,xref
+pdf_06,Harbor Mechanical Ltd,HM-26-4738,8,NW-10561,6304-ZZ,"Deep groove ball bearing 6304-ZZ, 20x52x15 mm, metal shielded (ZZ)",20.0,pcs,0.9705,semantic
+pdf_07,Copperfield Dairy Ltd,CD07703,1,NW-11723,TE-100-GI,"Tee female 1"" BSP, galvanised steel",100.0,pcs,0.9024,fuzzy
+pdf_07,Copperfield Dairy Ltd,CD07703,3,NW-10785,DIN933-M8x25-A2,"Hex bolt DIN 933 M8x25 mm, stainless steel A2 (304)",1000.0,pcs,0.97,exact
+pdf_07,Copperfield Dairy Ltd,CD07703,5,NW-11142,DIN125-M6-8.8Z,"Flat washer DIN 125 for M6, zinc plated 8.8",50.0,pcs,0.97,exact
+pdf_07,Copperfield Dairy Ltd,CD07703,6,NW-12038,CP-100-SS,"Coupling (socket) female-female 1"" BSP, stainless steel 316",100.0,pcs,0.9503,semantic
+pdf_07,Copperfield Dairy Ltd,CD07703,7,NW-10162,6007-ZZ,"Deep groove ball bearing 6007-ZZ, 35x62x14 mm, metal shielded (ZZ)",50.0,pcs,0.97,exact
+pdf_07,Copperfield Dairy Ltd,CD07703,8,NW-12080,CP-200-SS,"Coupling (socket) female-female 2"" BSP, stainless steel 316",50.0,pcs,0.8965,llm_rerank
+pdf_07,Copperfield Dairy Ltd,CD07703,9,NW-10981,DIN933-M10x60-8.8Z,"Hex bolt DIN 933 M10x60 mm, zinc plated 8.8",450.0,pcs,0.9738,semantic
+pdf_07,Copperfield Dairy Ltd,CD07703,10,NW-10288,6202-ZZ,"Deep groove ball bearing 6202-ZZ, 15x35x11 mm, metal shielded (ZZ)",50.0,pcs,0.97,exact
+pdf_07,Copperfield Dairy Ltd,CD07703,11,NW-10386,6207-2RS,"Deep groove ball bearing 6207-2RS, 35x72x17 mm, rubber sealed (2RS)",8.0,pcs,0.97,exact
+pdf_08,Linden Conveyor Systems,LCS-9959,1,NW-11982,UN-150-SS,"Union female-female 1-1/2"" BSP, stainless steel 316",12.0,pcs,0.97,exact
+pdf_08,Linden Conveyor Systems,LCS-9959,2,NW-11772,TE-200-BR,"Tee female 2"" BSP, brass",10.0,pcs,0.9376,semantic
+pdf_08,Linden Conveyor Systems,LCS-9959,3,NW-11135,DIN125-M6-A2,"Flat washer DIN 125 for M6, stainless steel A2 (304)",600.0,pcs,0.97,exact
+pdf_08,Linden Conveyor Systems,LCS-9959,4,NW-11905,NP-200-SS,"Hex nipple male-male 2"" BSP, stainless steel 316",24.0,pcs,0.9784,semantic
+pdf_08,Linden Conveyor Systems,LCS-9959,5,NW-11793,NP-050-BR,"Hex nipple male-male 1/2"" BSP, brass",4.0,pcs,0.98,semantic
+pdf_09,Ridgeline Packaging Co.,RP-RFQ-8457,1,NW-10155,6007-2RS,"Deep groove ball bearing 6007-2RS, 35x62x14 mm, rubber sealed (2RS)",40.0,pcs,0.9101,fuzzy
+pdf_09,Ridgeline Packaging Co.,RP-RFQ-8457,2,NW-11779,TE-200-SS,"Tee female 2"" BSP, stainless steel 316",12.0,pcs,0.97,xref
+pdf_09,Ridgeline Packaging Co.,RP-RFQ-8457,3,NW-10862,DIN933-M8x40-A4,"Hex bolt DIN 933 M8x40 mm, stainless steel A4 (316)",100.0,pcs,0.97,exact
+pdf_09,Ridgeline Packaging Co.,RP-RFQ-8457,4,NW-11128,DIN934-M6-8Z,"Hex nut DIN 934 M6, zinc plated class 8",250.0,pcs,0.9474,fuzzy
+pdf_09,Ridgeline Packaging Co.,RP-RFQ-8457,5,NW-11667,TE-050-BR,"Tee female 1/2"" BSP, brass",12.0,pcs,0.97,exact
+pdf_09,Ridgeline Packaging Co.,RP-RFQ-8457,6,NW-11184,DIN125-M8-8.8Z,"Flat washer DIN 125 for M8, zinc plated 8.8",800.0,pcs,0.9547,fuzzy
+pdf_09,Ridgeline Packaging Co.,RP-RFQ-8457,7,NW-11877,NP-150-BR,"Hex nipple male-male 1-1/2"" BSP, brass",10.0,pcs,0.9143,fuzzy
+pdf_09,Ridgeline Packaging Co.,RP-RFQ-8457,8,NW-11961,UN-125-BR,"Union female-female 1-1/4"" BSP, brass",100.0,pcs,0.9624,semantic
+pdf_09,Ridgeline Packaging Co.,RP-RFQ-8457,10,NW-11408,BV-100-BR-25,"Ball valve 1"" BSP, brass, PN25, full bore",20.0,pcs,0.97,exact
+pdf_10,Tessin Pump Works GmbH,TPW/2026/5626,2,NW-11947,UN-100-BR,"Union female-female 1"" BSP, brass",50.0,pcs,0.9047,fuzzy
+pdf_10,Tessin Pump Works GmbH,TPW/2026/5626,3,NW-11030,DIN933-M12x50-8.8Z,"Hex bolt DIN 933 M12x50 mm, zinc plated 8.8",100.0,pcs,0.97,xref
+pdf_10,Tessin Pump Works GmbH,TPW/2026/5626,4,NW-10890,DIN933-M10x25-A2,"Hex bolt DIN 933 M10x25 mm, stainless steel A2 (304)",500.0,pcs,0.97,exact
+pdf_10,Tessin Pump Works GmbH,TPW/2026/5626,5,NW-10743,DIN933-M6x30-8.8Z,"Hex bolt DIN 933 M6x30 mm, zinc plated 8.8",100.0,pcs,0.9539,semantic
+pdf_10,Tessin Pump Works GmbH,TPW/2026/5626,6,NW-11779,TE-200-SS,"Tee female 2"" BSP, stainless steel 316",20.0,pcs,0.97,xref
+pdf_11,Linden Conveyor Systems,LCS-2742,1,NW-11471,BV-150-BR-16,"Ball valve 1-1/2"" BSP, brass, PN16, full bore",5.0,pcs,0.9676,semantic
+pdf_11,Linden Conveyor Systems,LCS-2742,2,NW-10029,6001-2RS,"Deep groove ball bearing 6001-2RS, 12x28x8 mm, rubber sealed (2RS)",10.0,pcs,0.9406,semantic
+pdf_11,Linden Conveyor Systems,LCS-2742,3,NW-11457,CV-125-BR-16,"Check valve (non-return) 1-1/4"" BSP, brass, PN16",2.0,pcs,0.97,exact
+pdf_11,Linden Conveyor Systems,LCS-2742,4,NW-11611,EL90-125-SS,"Elbow 90 deg female-female 1-1/4"" BSP, stainless steel 316",20.0,pcs,0.97,exact
+pdf_11,Linden Conveyor Systems,LCS-2742,5,NW-10484,6301,"Deep groove ball bearing 6301, 12x37x12 mm, open",2.0,pcs,0.97,exact
+pdf_11,Linden Conveyor Systems,LCS-2742,6,NW-12010,CP-050-SS,"Coupling (socket) female-female 1/2"" BSP, stainless steel 316",10.0,pcs,0.8899,fuzzy
+pdf_11,Linden Conveyor Systems,LCS-2742,7,NW-11198,DIN975-M8-4.8Z,"Threaded rod DIN 975 M8, 1 m length, zinc plated 4.8",30.0,m,0.97,exact
+pdf_11,Linden Conveyor Systems,LCS-2742,8,NW-10953,DIN933-M10x50-A2,"Hex bolt DIN 933 M10x50 mm, stainless steel A2 (304)",500.0,pcs,0.9462,semantic
+pdf_11,Linden Conveyor Systems,LCS-2742,9,NW-10694,DIN933-M6x16-A2,"Hex bolt DIN 933 M6x16 mm, stainless steel A2 (304)",450.0,pcs,0.97,exact
+pdf_12,Linden Conveyor Systems,LCS-8380,1,NW-11989,UN-200-BR,"Union female-female 2"" BSP, brass",8.0,pcs,0.9027,fuzzy
+pdf_12,Linden Conveyor Systems,LCS-8380,2,NW-11625,EL90-150-BR,"Elbow 90 deg female-female 1-1/2"" BSP, brass",4.0,pcs,0.97,exact
+pdf_12,Linden Conveyor Systems,LCS-8380,3,NW-11478,BV-150-BR-25,"Ball valve 1-1/2"" BSP, brass, PN25, full bore",20.0,pcs,0.951,semantic
+pdf_12,Linden Conveyor Systems,LCS-8380,4,NW-10526,6303,"Deep groove ball bearing 6303, 17x47x14 mm, open",12.0,pcs,0.97,exact
+pdf_12,Linden Conveyor Systems,LCS-8380,4,NW-10057,6002-ZZ,"Deep groove ball bearing 6002-ZZ, 15x32x9 mm, metal shielded (ZZ)",12.0,pcs,0.97,exact
+pdf_12,Linden Conveyor Systems,LCS-8380,5,NW-11891,NP-150-GI,"Hex nipple male-male 1-1/2"" BSP, galvanised steel",10.0,pcs,0.9466,fuzzy
+pdf_12,Linden Conveyor Systems,LCS-8380,6,NW-10078,6003-ZZ,"Deep groove ball bearing 6003-ZZ, 17x35x10 mm, metal shielded (ZZ)",20.0,pcs,0.97,exact
+pdf_12,Linden Conveyor Systems,LCS-8380,7,NW-11961,UN-125-BR,"Union female-female 1-1/4"" BSP, brass",12.0,pcs,0.97,exact
+pdf_12,Linden Conveyor Systems,LCS-8380,8,NW-11324,DIN975-M16-4.8Z,"Threaded rod DIN 975 M16, 1 m length, zinc plated 4.8",30.0,m,0.9819,semantic
+pdf_13,Ridgeline Packaging Co.,RP-RFQ-1966,1,NW-10827,DIN933-M8x35-A2,"Hex bolt DIN 933 M8x35 mm, stainless steel A2 (304)",50.0,pcs,0.97,xref
+pdf_13,Ridgeline Packaging Co.,RP-RFQ-1966,2,NW-10589,6306,"Deep groove ball bearing 6306, 30x72x19 mm, open",6.0,pcs,0.97,exact
+pdf_13,Ridgeline Packaging Co.,RP-RFQ-1966,3,NW-10351,6205-ZZ,"Deep groove ball bearing 6205-ZZ, 25x52x15 mm, metal shielded (ZZ)",50.0,pcs,0.97,exact
+pdf_13,Ridgeline Packaging Co.,RP-RFQ-1966,4,NW-11373,BV-075-BR-25,"Ball valve 3/4"" BSP, brass, PN25, full bore",1.0,pcs,0.9568,semantic
+pdf_13,Ridgeline Packaging Co.,RP-RFQ-1966,5,NW-11051,DIN933-M12x80-A2,"Hex bolt DIN 933 M12x80 mm, stainless steel A2 (304)",200.0,pcs,0.9295,fuzzy
+pdf_13,Ridgeline Packaging Co.,RP-RFQ-1966,7,NW-10043,6002,"Deep groove ball bearing 6002, 15x32x9 mm, open",6.0,pcs,0.97,xref
+pdf_13,Ridgeline Packaging Co.,RP-RFQ-1966,8,NW-10015,6000-ZZ,"Deep groove ball bearing 6000-ZZ, 10x26x8 mm, metal shielded (ZZ)",8.0,pcs,0.97,xref
+pdf_13,Ridgeline Packaging Co.,RP-RFQ-1966,9,NW-11737,TE-125-SS,"Tee female 1-1/4"" BSP, stainless steel 316",8.0,pcs,0.97,xref
+pdf_13,Ridgeline Packaging Co.,RP-RFQ-1966,10,NW-10085,6004,"Deep groove ball bearing 6004, 20x42x12 mm, open",25.0,pcs,0.97,exact
+pdf_14,Linden Conveyor Systems,LCS-0875,1,NW-11058,DIN933-M12x80-8.8Z,"Hex bolt DIN 933 M12x80 mm, zinc plated 8.8",250.0,pcs,0.97,exact
+pdf_14,Linden Conveyor Systems,LCS-0875,1,NW-11107,DIN933-M16x80-A2,"Hex bolt DIN 933 M16x80 mm, stainless steel A2 (304)",250.0,pcs,0.97,exact
+pdf_14,Linden Conveyor Systems,LCS-0875,2,NW-10407,6208-2RS,"Deep groove ball bearing 6208-2RS, 40x80x18 mm, rubber sealed (2RS)",6.0,pcs,0.97,exact
+pdf_14,Linden Conveyor Systems,LCS-0875,3,NW-10078,6003-ZZ,"Deep groove ball bearing 6003-ZZ, 17x35x10 mm, metal shielded (ZZ)",12.0,pcs,0.97,exact
+pdf_14,Linden Conveyor Systems,LCS-0875,4,NW-10701,DIN933-M6x16-8.8Z,"Hex bolt DIN 933 M6x16 mm, zinc plated 8.8",1000.0,pcs,0.97,exact
+pdf_14,Linden Conveyor Systems,LCS-0875,5,NW-10848,DIN933-M8x40-A2,"Hex bolt DIN 933 M8x40 mm, stainless steel A2 (304)",500.0,pcs,0.9564,semantic
+pdf_14,Linden Conveyor Systems,LCS-0875,6,NW-10036,6001-ZZ,"Deep groove ball bearing 6001-ZZ, 12x28x8 mm, metal shielded (ZZ)",2.0,pcs,0.97,exact
+pdf_14,Linden Conveyor Systems,LCS-0875,7,NW-11450,BV-125-SS-40,"Ball valve 1-1/4"" BSP, stainless steel 316, PN40, full bore",1.0,pcs,0.97,exact
+pdf_14,Linden Conveyor Systems,LCS-0875,8,NW-11926,UN-050-SS,"Union female-female 1/2"" BSP, stainless steel 316",100.0,pcs,0.97,exact
+pdf_14,Linden Conveyor Systems,LCS-0875,9,NW-10862,DIN933-M8x40-A4,"Hex bolt DIN 933 M8x40 mm, stainless steel A4 (316)",500.0,pcs,0.951,fuzzy
+pdf_14,Linden Conveyor Systems,LCS-0875,10,NW-10757,DIN933-M6x40-8.8Z,"Hex bolt DIN 933 M6x40 mm, zinc plated 8.8",100.0,pcs,0.97,exact
+pdf_15,Tessin Pump Works GmbH,TPW/2026/9852,1,NW-11975,UN-150-BR,"Union female-female 1-1/2"" BSP, brass",5.0,pcs,0.8941,fuzzy
+pdf_15,Tessin Pump Works GmbH,TPW/2026/9852,2,NW-10134,6006-2RS,"Deep groove ball bearing 6006-2RS, 30x55x13 mm, rubber sealed (2RS)",10.0,pcs,0.97,exact
+pdf_15,Tessin Pump Works GmbH,TPW/2026/9852,3,NW-10617,6307-2RS,"Deep groove ball bearing 6307-2RS, 35x80x21 mm, rubber sealed (2RS)",4.0,pcs,0.9534,fuzzy
+pdf_15,Tessin Pump Works GmbH,TPW/2026/9852,4,NW-10470,6300-2RS,"Deep groove ball bearing 6300-2RS, 10x35x11 mm, rubber sealed (2RS)",12.0,pcs,0.97,exact
+pdf_15,Tessin Pump Works GmbH,TPW/2026/9852,5,NW-10274,6202,"Deep groove ball bearing 6202, 15x35x11 mm, open",50.0,pcs,0.97,xref
+pdf_15,Tessin Pump Works GmbH,TPW/2026/9852,6,NW-11429,CV-100-SS-40,"Check valve (non-return) 1"" BSP, stainless steel 316, PN40",10.0,pcs,0.97,exact
+pdf_16,Copperfield Dairy Ltd,CD07097,1,NW-10519,6302-ZZ,"Deep groove ball bearing 6302-ZZ, 15x42x13 mm, metal shielded (ZZ)",20.0,pcs,0.97,exact
+pdf_16,Copperfield Dairy Ltd,CD07097,2,NW-11093,DIN933-M16x60-A2,"Hex bolt DIN 933 M16x60 mm, stainless steel A2 (304)",50.0,pcs,0.97,exact
+pdf_16,Copperfield Dairy Ltd,CD07097,3,NW-11233,DIN975-M10-A2,"Threaded rod DIN 975 M10, 1 m length, stainless steel A2 (304)",5.0,m,0.9157,semantic
+pdf_16,Copperfield Dairy Ltd,CD07097,4,NW-10645,6308-ZZ,"Deep groove ball bearing 6308-ZZ, 40x90x23 mm, metal shielded (ZZ)",4.0,pcs,0.97,exact
+pdf_16,Copperfield Dairy Ltd,CD07097,5,NW-11058,DIN933-M12x80-8.8Z,"Hex bolt DIN 933 M12x80 mm, zinc plated 8.8",1000.0,pcs,0.9814,semantic
+pdf_17,Ridgeline Packaging Co.,RP-RFQ-5987,1,NW-11352,CV-050-BR-16,"Check valve (non-return) 1/2"" BSP, brass, PN16",2.0,pcs,0.97,exact
+pdf_17,Ridgeline Packaging Co.,RP-RFQ-5987,2,NW-11751,TE-150-BR,"Tee female 1-1/2"" BSP, brass",8.0,pcs,0.97,exact
+pdf_17,Ridgeline Packaging Co.,RP-RFQ-5987,3,NW-10008,6000-2RS,"Deep groove ball bearing 6000-2RS, 10x26x8 mm, rubber sealed (2RS)",8.0,pcs,0.97,exact
+pdf_17,Ridgeline Packaging Co.,RP-RFQ-5987,4,NW-11261,DIN125-M12-A2,"Flat washer DIN 125 for M12, stainless steel A2 (304)",100.0,pcs,0.97,exact
+pdf_17,Ridgeline Packaging Co.,RP-RFQ-5987,6,NW-10155,6007-2RS,"Deep groove ball bearing 6007-2RS, 35x62x14 mm, rubber sealed (2RS)",4.0,pcs,0.97,exact
+pdf_17,Ridgeline Packaging Co.,RP-RFQ-5987,8,NW-10890,DIN933-M10x25-A2,"Hex bolt DIN 933 M10x25 mm, stainless steel A2 (304)",200.0,pcs,0.97,exact
+pdf_17,Ridgeline Packaging Co.,RP-RFQ-5987,9,NW-10344,6205-2RS,"Deep groove ball bearing 6205-2RS, 25x52x15 mm, rubber sealed (2RS)",8.0,pcs,0.97,exact
+pdf_18,Tessin Pump Works GmbH,TPW/2026/8781,1,NW-11877,NP-150-BR,"Hex nipple male-male 1-1/2"" BSP, brass",100.0,pcs,0.9808,semantic
+pdf_18,Tessin Pump Works GmbH,TPW/2026/8781,2,NW-10540,6303-ZZ,"Deep groove ball bearing 6303-ZZ, 17x47x14 mm, metal shielded (ZZ)",50.0,pcs,0.97,xref
+pdf_18,Tessin Pump Works GmbH,TPW/2026/8781,3,NW-10015,6000-ZZ,"Deep groove ball bearing 6000-ZZ, 10x26x8 mm, metal shielded (ZZ)",10.0,pcs,0.97,exact
+pdf_18,Tessin Pump Works GmbH,TPW/2026/8781,5,NW-10813,DIN933-M8x30-8.8Z,"Hex bolt DIN 933 M8x30 mm, zinc plated 8.8",250.0,pcs,0.97,exact
+pdf_18,Tessin Pump Works GmbH,TPW/2026/8781,6,NW-10197,6009-2RS,"Deep groove ball bearing 6009-2RS, 45x75x16 mm, rubber sealed (2RS)",12.0,pcs,0.97,exact
+pdf_18,Tessin Pump Works GmbH,TPW/2026/8781,7,NW-10113,6005-2RS,"Deep groove ball bearing 6005-2RS, 25x47x12 mm, rubber sealed (2RS)",50.0,pcs,0.97,exact
+pdf_18,Tessin Pump Works GmbH,TPW/2026/8781,8,NW-11772,TE-200-BR,"Tee female 2"" BSP, brass",50.0,pcs,0.97,xref
+pdf_19,Copperfield Dairy Ltd,CD05537,1,NW-11464,CV-125-SS-40,"Check valve (non-return) 1-1/4"" BSP, stainless steel 316, PN40",5.0,pcs,0.97,exact
+pdf_19,Copperfield Dairy Ltd,CD05537,2,NW-10722,DIN933-M6x25-A2,"Hex bolt DIN 933 M6x25 mm, stainless steel A2 (304)",2000.0,pcs,0.97,exact
+pdf_19,Copperfield Dairy Ltd,CD05537,3,NW-11863,NP-125-SS,"Hex nipple male-male 1-1/4"" BSP, stainless steel 316",10.0,pcs,0.97,exact
+pdf_19,Copperfield Dairy Ltd,CD05537,4,NW-11275,DIN975-M12-A2,"Threaded rod DIN 975 M12, 1 m length, stainless steel A2 (304)",30.0,m,0.97,exact
+pdf_19,Copperfield Dairy Ltd,CD05537,5,NW-11310,DIN125-M16-8.8Z,"Flat washer DIN 125 for M16, zinc plated 8.8",600.0,pcs,0.97,exact
+pdf_19,Copperfield Dairy Ltd,CD05537,6,NW-11583,EL90-100-BR,"Elbow 90 deg female-female 1"" BSP, brass",10.0,pcs,0.9418,semantic
+pdf_19,Copperfield Dairy Ltd,CD05537,7,NW-10344,6205-2RS,"Deep groove ball bearing 6205-2RS, 25x52x15 mm, rubber sealed (2RS)",25.0,pcs,0.97,exact
+pdf_19,Copperfield Dairy Ltd,CD05537,8,NW-11163,DIN934-M8-A2,"Hex nut DIN 934 M8, stainless steel A2 (304)",100.0,pcs,0.97,exact
+pdf_19,Copperfield Dairy Ltd,CD05537,9,NW-10533,6303-2RS,"Deep groove ball bearing 6303-2RS, 17x47x14 mm, rubber sealed (2RS)",2.0,pcs,0.9804,semantic
+pdf_19,Copperfield Dairy Ltd,CD05537,11,NW-11023,DIN933-M12x50-A2,"Hex bolt DIN 933 M12x50 mm, stainless steel A2 (304)",100.0,pcs,0.9385,semantic
+pdf_20,Marlow Agricultural Supply,MAS-RFQ-529,1,NW-12052,CP-125-SS,"Coupling (socket) female-female 1-1/4"" BSP, stainless steel 316",100.0,pcs,0.97,exact
+pdf_20,Marlow Agricultural Supply,MAS-RFQ-529,2,NW-10897,DIN933-M10x25-8.8Z,"Hex bolt DIN 933 M10x25 mm, zinc plated 8.8",500.0,pcs,0.97,exact
+pdf_20,Marlow Agricultural Supply,MAS-RFQ-529,3,NW-11807,NP-050-GI,"Hex nipple male-male 1/2"" BSP, galvanised steel",10.0,pcs,0.97,exact
+pdf_20,Marlow Agricultural Supply,MAS-RFQ-529,4,NW-11919,UN-050-BR,"Union female-female 1/2"" BSP, brass",8.0,pcs,0.9254,semantic
+pdf_20,Marlow Agricultural Supply,MAS-RFQ-529,5,NW-11793,NP-050-BR,"Hex nipple male-male 1/2"" BSP, brass",5.0,pcs,0.97,exact
+scan_01,Linden Conveyor Systems,LCS-9348,1,NW-10869,DIN933-M8x50-A2,"Hex bolt DIN 933 M8x50 mm, stainless steel A2 (304)",50.0,pcs,0.9524,fuzzy
+scan_01,Linden Conveyor Systems,LCS-9348,2,NW-10862,DIN933-M8x40-A4,"Hex bolt DIN 933 M8x40 mm, stainless steel A4 (316)",500.0,pcs,0.9748,semantic
+scan_01,Linden Conveyor Systems,LCS-9348,3,NW-10456,6210-ZZ,"Deep groove ball bearing 6210-ZZ, 50x90x20 mm, metal shielded (ZZ)",25.0,pcs,0.895,fuzzy
+scan_01,Linden Conveyor Systems,LCS-9348,4,NW-10316,6204,"Deep groove ball bearing 6204, 20x47x14 mm, open",12.0,pcs,0.97,exact
+scan_01,Linden Conveyor Systems,LCS-9348,5,NW-11646,EL90-200-BR,"Elbow 90 deg female-female 2"" BSP, brass",10.0,pcs,0.97,exact
+scan_02,Copperfield Dairy Ltd,CD02658,2,NW-10918,DIN933-M10x30-8.8Z,"Hex bolt DIN 933 M10x30 mm, zinc plated 8.8",1250.0,pcs,0.97,exact
+scan_02,Copperfield Dairy Ltd,CD02658,4,NW-11828,NP-075-GI,"Hex nipple male-male 3/4"" BSP, galvanised steel",12.0,pcs,0.9544,semantic
+scan_02,Copperfield Dairy Ltd,CD02658,6,NW-11233,DIN975-M10-A2,"Threaded rod DIN 975 M10, 1 m length, stainless steel A2 (304)",30.0,m,0.9694,semantic
+scan_02,Copperfield Dairy Ltd,CD02658,7,NW-10617,6307-2RS,"Deep groove ball bearing 6307-2RS, 35x80x21 mm, rubber sealed (2RS)",6.0,pcs,0.9822,semantic
+scan_02,Copperfield Dairy Ltd,CD02658,8,NW-10288,6202-ZZ,"Deep groove ball bearing 6202-ZZ, 15x35x11 mm, metal shielded (ZZ)",4.0,pcs,0.97,exact
+scan_02,Copperfield Dairy Ltd,CD02658,10,NW-10967,DIN933-M10x50-A4,"Hex bolt DIN 933 M10x50 mm, stainless steel A4 (316)",200.0,pcs,0.97,exact
+scan_02,Copperfield Dairy Ltd,CD02658,11,NW-11310,DIN125-M16-8.8Z,"Flat washer DIN 125 for M16, zinc plated 8.8",150.0,pcs,0.976,semantic
+scan_03,Ridgeline Packaging Co.,RP-RFQ-2177,1,NW-10015,6000-ZZ,"Deep groove ball bearing 6000-ZZ, 10x26x8 mm, metal shielded (ZZ)",25.0,pcs,0.97,xref
+scan_03,Ridgeline Packaging Co.,RP-RFQ-2177,2,NW-11282,DIN975-M12-4.8Z,"Threaded rod DIN 975 M12, 1 m length, zinc plated 4.8",10.0,m,0.9823,semantic
+scan_03,Ridgeline Packaging Co.,RP-RFQ-2177,5,NW-10372,6206-ZZ,"Deep groove ball bearing 6206-ZZ, 30x62x16 mm, metal shielded (ZZ)",12.0,pcs,0.9725,semantic
+scan_04,Marlow Agricultural Supply,MAS-RFQ-795,1,NW-11618,EL90-125-GI,"Elbow 90 deg female-female 1-1/4"" BSP, galvanised steel",24.0,pcs,0.97,exact
+scan_04,Marlow Agricultural Supply,MAS-RFQ-795,2,NW-11555,EL90-050-GI,"Elbow 90 deg female-female 1/2"" BSP, galvanised steel",10.0,pcs,0.97,exact
+scan_04,Marlow Agricultural Supply,MAS-RFQ-795,3,NW-11065,DIN933-M16x40-A2,"Hex bolt DIN 933 M16x40 mm, stainless steel A2 (304)",250.0,pcs,0.97,exact
+scan_04,Marlow Agricultural Supply,MAS-RFQ-795,4,NW-10736,DIN933-M6x30-A2,"Hex bolt DIN 933 M6x30 mm, stainless steel A2 (304)",500.0,pcs,0.9466,fuzzy
+scan_04,Marlow Agricultural Supply,MAS-RFQ-795,6,NW-10813,DIN933-M8x30-8.8Z,"Hex bolt DIN 933 M8x30 mm, zinc plated 8.8",300.0,pcs,0.97,exact
+scan_04,Marlow Agricultural Supply,MAS-RFQ-795,7,NW-10624,6307-ZZ,"Deep groove ball bearing 6307-ZZ, 35x80x21 mm, metal shielded (ZZ)",20.0,pcs,0.97,exact
+scan_05,Harbor Mechanical Ltd,HM-26-8490,1,NW-11450,BV-125-SS-40,"Ball valve 1-1/4"" BSP, stainless steel 316, PN40, full bore",4.0,pcs,0.97,exact
+scan_05,Harbor Mechanical Ltd,HM-26-8490,3,NW-10876,DIN933-M8x50-8.8Z,"Hex bolt DIN 933 M8x50 mm, zinc plated 8.8",50.0,pcs,0.97,exact
+scan_05,Harbor Mechanical Ltd,HM-26-8490,4,NW-11464,CV-125-SS-40,"Check valve (non-return) 1-1/4"" BSP, stainless steel 316, PN40",4.0,pcs,0.97,exact
+scan_05,Harbor Mechanical Ltd,HM-26-8490,5,NW-12066,CP-150-SS,"Coupling (socket) female-female 1-1/2"" BSP, stainless steel 316",24.0,pcs,0.97,xref
+scan_05,Harbor Mechanical Ltd,HM-26-8490,6,NW-11604,EL90-125-BR,"Elbow 90 deg female-female 1-1/4"" BSP, brass",50.0,pcs,0.97,exact
+scan_05,Harbor Mechanical Ltd,HM-26-8490,7,NW-11191,DIN975-M8-A2,"Threaded rod DIN 975 M8, 1 m length, stainless steel A2 (304)",5.0,m,0.8789,fuzzy
+scan_05,Harbor Mechanical Ltd,HM-26-8490,8,NW-11555,EL90-050-GI,"Elbow 90 deg female-female 1/2"" BSP, galvanised steel",24.0,pcs,0.97,exact
+scan_05,Harbor Mechanical Ltd,HM-26-8490,9,NW-12024,CP-075-SS,"Coupling (socket) female-female 3/4"" BSP, stainless steel 316",5.0,pcs,0.97,xref
+scan_05,Harbor Mechanical Ltd,HM-26-8490,10,NW-10309,6203-ZZ,"Deep groove ball bearing 6203-ZZ, 17x40x12 mm, metal shielded (ZZ)",30.0,pcs,0.9588,semantic
+scan_06,Tessin Pump Works GmbH,TPW/2026/5521,1,NW-11772,TE-200-BR,"Tee female 2"" BSP, brass",100.0,pcs,0.97,xref
+scan_06,Tessin Pump Works GmbH,TPW/2026/5521,2,NW-11219,DIN125-M10-A2,"Flat washer DIN 125 for M10, stainless steel A2 (304)",50.0,pcs,0.97,exact
+scan_06,Tessin Pump Works GmbH,TPW/2026/5521,4,NW-10736,DIN933-M6x30-A2,"Hex bolt DIN 933 M6x30 mm, stainless steel A2 (304)",500.0,pcs,0.97,exact
+scan_06,Tessin Pump Works GmbH,TPW/2026/5521,5,NW-10575,6305-2RS,"Deep groove ball bearing 6305-2RS, 25x62x17 mm, rubber sealed (2RS)",50.0,pcs,0.97,exact
+scan_06,Tessin Pump Works GmbH,TPW/2026/5521,6,NW-11121,DIN934-M6-A2,"Hex nut DIN 934 M6, stainless steel A2 (304)",1000.0,pcs,0.97,xref
+scan_06,Tessin Pump Works GmbH,TPW/2026/5521,7,NW-10743,DIN933-M6x30-8.8Z,"Hex bolt DIN 933 M6x30 mm, zinc plated 8.8",1000.0,pcs,0.9463,fuzzy
+scan_06,Tessin Pump Works GmbH,TPW/2026/5521,8,NW-11436,BV-125-BR-16,"Ball valve 1-1/4"" BSP, brass, PN16, full bore",5.0,pcs,0.9756,semantic
+scan_07,Linden Conveyor Systems,LCS-6764,1,NW-11478,BV-150-BR-25,"Ball valve 1-1/2"" BSP, brass, PN25, full bore",5.0,pcs,0.97,semantic
+scan_07,Linden Conveyor Systems,LCS-6764,2,NW-10918,DIN933-M10x30-8.8Z,"Hex bolt DIN 933 M10x30 mm, zinc plated 8.8",500.0,pcs,0.97,exact
+scan_07,Linden Conveyor Systems,LCS-6764,3,NW-10120,6005-ZZ,"Deep groove ball bearing 6005-ZZ, 25x47x12 mm, metal shielded (ZZ)",8.0,pcs,0.9598,semantic
+scan_07,Linden Conveyor Systems,LCS-6764,4,NW-12024,CP-075-SS,"Coupling (socket) female-female 3/4"" BSP, stainless steel 316",12.0,pcs,0.97,exact
+scan_07,Linden Conveyor Systems,LCS-6764,6,NW-10183,6008-ZZ,"Deep groove ball bearing 6008-ZZ, 40x68x15 mm, metal shielded (ZZ)",25.0,pcs,0.97,exact
+scan_07,Linden Conveyor Systems,LCS-6764,7,NW-10442,6210,"Deep groove ball bearing 6210, 50x90x20 mm, open",50.0,pcs,0.8737,fuzzy
+scan_07,Linden Conveyor Systems,LCS-6764,9,NW-10596,6306-2RS,"Deep groove ball bearing 6306-2RS, 30x72x19 mm, rubber sealed (2RS)",20.0,pcs,0.9335,semantic
+scan_07,Linden Conveyor Systems,LCS-6764,10,NW-10638,6308-2RS,"Deep groove ball bearing 6308-2RS, 40x90x23 mm, rubber sealed (2RS)",6.0,pcs,0.8714,fuzzy
+scan_07,Linden Conveyor Systems,LCS-6764,11,NW-12010,CP-050-SS,"Coupling (socket) female-female 1/2"" BSP, stainless steel 316",50.0,pcs,0.97,exact
+scan_08,Linden Conveyor Systems,LCS-0546,1,NW-11107,DIN933-M16x80-A2,"Hex bolt DIN 933 M16x80 mm, stainless steel A2 (304)",1000.0,pcs,0.97,exact
+scan_08,Linden Conveyor Systems,LCS-0546,2,NW-11436,BV-125-BR-16,"Ball valve 1-1/4"" BSP, brass, PN16, full bore",3.0,pcs,0.97,exact
+scan_08,Linden Conveyor Systems,LCS-0546,3,NW-10624,6307-ZZ,"Deep groove ball bearing 6307-ZZ, 35x80x21 mm, metal shielded (ZZ)",30.0,pcs,0.97,exact
+scan_08,Linden Conveyor Systems,LCS-0546,4,NW-11163,DIN934-M8-A2,"Hex nut DIN 934 M8, stainless steel A2 (304)",500.0,pcs,0.97,exact
+scan_08,Linden Conveyor Systems,LCS-0546,5,NW-10134,6006-2RS,"Deep groove ball bearing 6006-2RS, 30x55x13 mm, rubber sealed (2RS)",40.0,pcs,0.97,exact
+scan_08,Linden Conveyor Systems,LCS-0546,6,NW-11548,EL90-050-SS,"Elbow 90 deg female-female 1/2"" BSP, stainless steel 316",100.0,pcs,0.9549,semantic
+scan_08,Linden Conveyor Systems,LCS-0546,7,NW-10603,6306-ZZ,"Deep groove ball bearing 6306-ZZ, 30x72x19 mm, metal shielded (ZZ)",50.0,pcs,0.97,exact
+scan_08,Linden Conveyor Systems,LCS-0546,8,NW-10337,6205,"Deep groove ball bearing 6205, 25x52x15 mm, open",6.0,pcs,0.8715,semantic
+scan_08,Linden Conveyor Systems,LCS-0546,9,NW-11562,EL90-075-BR,"Elbow 90 deg female-female 3/4"" BSP, brass",4.0,pcs,0.97,exact
+scan_09,Ridgeline Packaging Co.,RP-RFQ-9232,3,NW-10281,6202-2RS,"Deep groove ball bearing 6202-2RS, 15x35x11 mm, rubber sealed (2RS)",50.0,pcs,0.97,exact
+scan_09,Ridgeline Packaging Co.,RP-RFQ-9232,5,NW-11667,TE-050-BR,"Tee female 1/2"" BSP, brass",4.0,pcs,0.9323,fuzzy
+scan_09,Ridgeline Packaging Co.,RP-RFQ-9232,6,NW-10288,6202-ZZ,"Deep groove ball bearing 6202-ZZ, 15x35x11 mm, metal shielded (ZZ)",10.0,pcs,0.97,xref
+scan_09,Ridgeline Packaging Co.,RP-RFQ-9232,7,NW-11072,DIN933-M16x40-8.8Z,"Hex bolt DIN 933 M16x40 mm, zinc plated 8.8",100.0,pcs,0.9586,semantic
+scan_09,Ridgeline Packaging Co.,RP-RFQ-9232,8,NW-10834,DIN933-M8x35-8.8Z,"Hex bolt DIN 933 M8x35 mm, zinc plated 8.8",350.0,pcs,0.97,xref
+scan_09,Ridgeline Packaging Co.,RP-RFQ-9232,9,NW-11541,EL90-050-BR,"Elbow 90 deg female-female 1/2"" BSP, brass",20.0,pcs,0.97,exact
+scan_10,Marlow Agricultural Supply,MAS-RFQ-942,2,NW-10610,6307,"Deep groove ball bearing 6307, 35x80x21 mm, open",50.0,pcs,0.97,exact
+scan_10,Marlow Agricultural Supply,MAS-RFQ-942,3,NW-11947,UN-100-BR,"Union female-female 1"" BSP, brass",20.0,pcs,0.97,exact
+scan_10,Marlow Agricultural Supply,MAS-RFQ-942,4,NW-10484,6301,"Deep groove ball bearing 6301, 12x37x12 mm, open",10.0,pcs,0.97,exact
+scan_10,Marlow Agricultural Supply,MAS-RFQ-942,5,NW-10043,6002,"Deep groove ball bearing 6002, 15x32x9 mm, open",10.0,pcs,0.97,exact
+scan_11,Rideline Packaging Co.,RP-RFQ-6041,3,NW-10309,6203-ZZ,"Deep groove ball bearing 6203-ZZ, 17x40x12 mm, metal shielded (ZZ)",4.0,pcs,0.97,exact
+scan_11,Rideline Packaging Co.,RP-RFQ-6041,6,NW-12024,CP-075-SS,"Coupling (socket) female-female 3/4"" BSP, stainless steel 316",50.0,pcs,0.97,exact
+scan_11,Rideline Packaging Co.,RP-RFQ-6041,7,NW-10652,6309,"Deep groove ball bearing 6309, 45x100x25 mm, open",4.0,pcs,0.9732,semantic
+scan_11,Rideline Packaging Co.,RP-RFQ-6041,9,NW-10064,6003,"Deep groove ball bearing 6003, 17x35x10 mm, open",8.0,pcs,0.97,exact
+scan_12,Copperfield Dairy Ltd,CD00493,1,NW-10498,6301-ZZ,"Deep groove ball bearing 6301-ZZ, 12x37x12 mm, metal shielded (ZZ)",4.0,pcs,0.97,exact
+scan_12,Copperfield Dairy Ltd,CD00493,3,NW-10113,6005-2RS,"Deep groove ball bearing 6005-2RS, 25x47x12 mm, rubber sealed (2RS)",10.0,pcs,0.97,exact
+scan_12,Copperfield Dairy Ltd,CD00493,4,NW-11737,TE-125-SS,"Tee female 1-1/4"" BSP, stainless steel 316",50.0,pcs,0.97,exact
+scan_12,Copperfield Dairy Ltd,CD00493,5,NW-10876,DIN933-M8x50-8.8Z,"Hex bolt DIN 933 M8x50 mm, zinc plated 8.8",50.0,pcs,0.9399,semantic
+scan_12,Copperfield Dairy Ltd,CD00493,6,NW-11541,EL90-050-BR,"Elbow 90 deg female-female 1/2"" BSP, brass",50.0,pcs,0.9008,fuzzy
+scan_12,Copperfield Dairy Ltd,CD00493,7,NW-11975,UN-150-BR,"Union female-female 1-1/2"" BSP, brass",100.0,pcs,0.97,exact
+scan_12,Copperfield Dairy Ltd,CD00493,8,NW-10057,6002-ZZ,"Deep groove ball bearing 6002-ZZ, 15x32x9 mm, metal shielded (ZZ)",12.0,pcs,0.8975,fuzzy
+scan_13,Marlow Agricultural Supply,MAS-RFQ-401,1,NW-10225,6010-ZZ,"Deep groove ball bearing 6010-ZZ, 50x80x16 mm, metal shielded (ZZ)",50.0,pcs,0.9786,semantic
+scan_13,Marlow Agricultural Supply,MAS-RFQ-401,2,NW-11702,TE-075-GI,"Tee female 3/4"" BSP, galvanised steel",12.0,pcs,0.9331,semantic
+scan_13,Marlow Agricultural Supply,MAS-RFQ-401,3,NW-10610,6307,"Deep groove ball bearing 6307, 35x80x21 mm, open",4.0,pcs,0.8548,fuzzy
+scan_13,Marlow Agricultural Supply,MAS-RFQ-401,4,NW-10358,6206,"Deep groove ball bearing 6206, 30x62x16 mm, open",8.0,pcs,0.97,exact
+scan_13,Marlow Agricultural Supply,MAS-RFQ-401,5,NW-10743,DIN933-M6x30-8.8Z,"Hex bolt DIN 933 M6x30 mm, zinc plated 8.8",450.0,pcs,0.9337,fuzzy
+scan_13,Marlow Agricultural Supply,MAS-RFQ-401,6,NW-12038,CP-100-SS,"Coupling (socket) female-female 1"" BSP, stainless steel 316",100.0,pcs,0.97,exact
+scan_14,Tessin Pump Works GmbH,TPW/2026/4392,1,NW-11030,DIN933-M12x50-8.8Z,"Hex bolt DIN 933 M12x50 mm, zinc plated 8.8",250.0,pcs,0.97,xref
+scan_14,Tessin Pump Works GmbH,TPW/2026/4392,3,NW-10589,6306,"Deep groove ball bearing 6306, 30x72x19 mm, open",25.0,pcs,0.97,xref
+scan_14,Tessin Pump Works GmbH,TPW/2026/4392,4,NW-11912,NP-200-GI,"Hex nipple male-male 2"" BSP, galvanised steel",50.0,pcs,0.97,exact
+scan_14,Tessin Pump Works GmbH,TPW/2026/4392,5,NW-11205,DIN934-M10-A2,"Hex nut DIN 934 M10, stainless steel A2 (304)",600.0,pcs,0.97,exact
+scan_14,Tessin Pump Works GmbH,TPW/2026/4392,6,NW-10743,DIN933-M6x30-8.8Z,"Hex bolt DIN 933 M6x30 mm, zinc plated 8.8",100.0,pcs,0.9674,semantic
+scan_14,Tessin Pump Works GmbH,TPW/2026/4392,7,NW-10393,6207-ZZ,"Deep groove ball bearing 6207-ZZ, 35x72x17 mm, metal shielded (ZZ)",6.0,pcs,0.97,exact
+scan_15,Ridgeline Packaging Co.,RP-RFQ-5226,1,NW-11968,UN-125-SS,"Union female-female 1-1/4"" BSP, stainless steel 316",20.0,pcs,0.97,exact
+scan_15,Ridgeline Packaging Co.,RP-RFQ-5226,2,NW-11296,DIN934-M16-8Z,"Hex nut DIN 934 M16, zinc plated class 8",100.0,pcs,0.9509,fuzzy
+scan_15,Ridgeline Packaging Co.,RP-RFQ-5226,3,NW-11730,TE-125-BR,"Tee female 1-1/4"" BSP, brass",8.0,pcs,0.97,exact
+scan_15,Ridgeline Packaging Co.,RP-RFQ-5226,4,NW-11415,BV-100-SS-40,"Ball valve 1"" BSP, stainless steel 316, PN40, full bore",12.0,pcs,0.9092,fuzzy
+scan_15,Ridgeline Packaging Co.,RP-RFQ-5226,5,NW-11058,DIN933-M12x80-8.8Z,"Hex bolt DIN 933 M12x80 mm, zinc plated 8.8",100.0,pcs,0.9814,semantic
+scan_15,Ridgeline Packaging Co.,RP-RFQ-5226,7,NW-10834,DIN933-M8x35-8.8Z,"Hex bolt DIN 933 M8x35 mm, zinc plated 8.8",100.0,pcs,0.97,xref
+scan_15,Ridgeline Packaging Co.,RP-RFQ-5226,8,NW-10225,6010-ZZ,"Deep groove ball bearing 6010-ZZ, 50x80x16 mm, metal shielded (ZZ)",20.0,pcs,0.97,exact
+scan_15,Ridgeline Packaging Co.,RP-RFQ-5226,9,NW-11989,UN-200-BR,"Union female-female 2"" BSP, brass",8.0,pcs,0.97,exact
+xlsx_01,Ridgeline Packaging Co.,RP-RFQ-6872,1,NW-10526,6303,"Deep groove ball bearing 6303, 17x47x14 mm, open",6.0,pcs,0.97,exact
+xlsx_01,Ridgeline Packaging Co.,RP-RFQ-6872,3,NW-11786,TE-200-GI,"Tee female 2"" BSP, galvanised steel",20.0,pcs,0.9173,fuzzy
+xlsx_01,Ridgeline Packaging Co.,RP-RFQ-6872,4,NW-11422,CV-100-BR-16,"Check valve (non-return) 1"" BSP, brass, PN16",5.0,pcs,0.9654,semantic
+xlsx_01,Ridgeline Packaging Co.,RP-RFQ-6872,5,NW-11380,BV-075-SS-40,"Ball valve 3/4"" BSP, stainless steel 316, PN40, full bore",12.0,pcs,0.9701,semantic
+xlsx_01,Ridgeline Packaging Co.,RP-RFQ-6872,6,NW-11933,UN-075-BR,"Union female-female 3/4"" BSP, brass",12.0,pcs,0.9187,semantic
+xlsx_01,Ridgeline Packaging Co.,RP-RFQ-6872,7,NW-10757,DIN933-M6x40-8.8Z,"Hex bolt DIN 933 M6x40 mm, zinc plated 8.8",150.0,pcs,0.9683,semantic
+xlsx_01,Ridgeline Packaging Co.,RP-RFQ-6872,8,NW-10883,DIN933-M8x50-A4,"Hex bolt DIN 933 M8x50 mm, stainless steel A4 (316)",50.0,pcs,0.97,exact
+xlsx_01,Ridgeline Packaging Co.,RP-RFQ-6872,9,NW-10491,6301-2RS,"Deep groove ball bearing 6301-2RS, 12x37x12 mm, rubber sealed (2RS)",10.0,pcs,0.97,xref
+xlsx_02,Harbor Mechanical Ltd,HM-26-3281,1,NW-11156,DIN975-M6-4.8Z,"Threaded rod DIN 975 M6, 1 m length, zinc plated 4.8",30.0,m,0.97,xref
+xlsx_02,Harbor Mechanical Ltd,HM-26-3281,2,NW-10001,6000,"Deep groove ball bearing 6000, 10x26x8 mm, open",2.0,pcs,0.8805,fuzzy
+xlsx_02,Harbor Mechanical Ltd,HM-26-3281,3,NW-10596,6306-2RS,"Deep groove ball bearing 6306-2RS, 30x72x19 mm, rubber sealed (2RS)",12.0,pcs,0.97,exact
+xlsx_02,Harbor Mechanical Ltd,HM-26-3281,4,NW-10288,6202-ZZ,"Deep groove ball bearing 6202-ZZ, 15x35x11 mm, metal shielded (ZZ)",8.0,pcs,0.9741,semantic
+xlsx_02,Harbor Mechanical Ltd,HM-26-3281,5,NW-11429,CV-100-SS-40,"Check valve (non-return) 1"" BSP, stainless steel 316, PN40",10.0,pcs,0.97,exact
+xlsx_03,Ridgeline Packaging Co.,RP-RFQ-3720,1,NW-11338,BV-050-BR-25,"Ball valve 1/2"" BSP, brass, PN25, full bore",2.0,pcs,0.97,exact
+xlsx_03,Ridgeline Packaging Co.,RP-RFQ-3720,2,NW-10295,6203,"Deep groove ball bearing 6203, 17x40x12 mm, open",10.0,pcs,0.97,xref
+xlsx_03,Ridgeline Packaging Co.,RP-RFQ-3720,3,NW-11436,BV-125-BR-16,"Ball valve 1-1/4"" BSP, brass, PN16, full bore",20.0,pcs,0.97,exact
+xlsx_03,Ridgeline Packaging Co.,RP-RFQ-3720,4,NW-10225,6010-ZZ,"Deep groove ball bearing 6010-ZZ, 50x80x16 mm, metal shielded (ZZ)",10.0,pcs,0.97,exact
+xlsx_03,Ridgeline Packaging Co.,RP-RFQ-3720,5,NW-10729,DIN933-M6x25-8.8Z,"Hex bolt DIN 933 M6x25 mm, zinc plated 8.8",300.0,pcs,0.97,exact
+xlsx_03,Ridgeline Packaging Co.,RP-RFQ-3720,6,NW-11534,CV-200-SS-40,"Check valve (non-return) 2"" BSP, stainless steel 316, PN40",1.0,pcs,0.97,exact
+xlsx_04,Marlow Agricultural Supply,MAS-RFQ-211,1,NW-10589,6306,"Deep groove ball bearing 6306, 30x72x19 mm, open",12.0,pcs,0.97,exact
+xlsx_04,Marlow Agricultural Supply,MAS-RFQ-211,3,NW-10631,6308,"Deep groove ball bearing 6308, 40x90x23 mm, open",4.0,pcs,0.97,exact
+xlsx_04,Marlow Agricultural Supply,MAS-RFQ-211,4,NW-12031,CP-100-BR,"Coupling (socket) female-female 1"" BSP, brass",8.0,pcs,0.97,exact
+xlsx_04,Marlow Agricultural Supply,MAS-RFQ-211,5,NW-11345,BV-050-SS-40,"Ball valve 1/2"" BSP, stainless steel 316, PN40, full bore",10.0,pcs,0.97,exact
+xlsx_05,Marlow Agricultural Supply,MAS-RFQ-712,1,NW-10701,DIN933-M6x16-8.8Z,"Hex bolt DIN 933 M6x16 mm, zinc plated 8.8",1000.0,pcs,0.97,exact
+xlsx_05,Marlow Agricultural Supply,MAS-RFQ-712,2,NW-10057,6002-ZZ,"Deep groove ball bearing 6002-ZZ, 15x32x9 mm, metal shielded (ZZ)",20.0,pcs,0.97,exact
+xlsx_05,Marlow Agricultural Supply,MAS-RFQ-712,3,NW-12059,CP-150-BR,"Coupling (socket) female-female 1-1/2"" BSP, brass",5.0,pcs,0.97,exact
+xlsx_05,Marlow Agricultural Supply,MAS-RFQ-712,5,NW-10015,6000-ZZ,"Deep groove ball bearing 6000-ZZ, 10x26x8 mm, metal shielded (ZZ)",12.0,pcs,0.97,exact
+xlsx_05,Marlow Agricultural Supply,MAS-RFQ-712,6,NW-10981,DIN933-M10x60-8.8Z,"Hex bolt DIN 933 M10x60 mm, zinc plated 8.8",400.0,pcs,0.9531,fuzzy
+xlsx_05,Marlow Agricultural Supply,MAS-RFQ-712,7,NW-10372,6206-ZZ,"Deep groove ball bearing 6206-ZZ, 30x62x16 mm, metal shielded (ZZ)",8.0,pcs,0.9626,semantic
+xlsx_06,Copperfield Dairy Ltd,CD09684,1,NW-11534,CV-200-SS-40,"Check valve (non-return) 2"" BSP, stainless steel 316, PN40",12.0,pcs,0.9234,semantic
+xlsx_06,Copperfield Dairy Ltd,CD09684,2,NW-10848,DIN933-M8x40-A2,"Hex bolt DIN 933 M8x40 mm, stainless steel A2 (304)",700.0,pcs,0.97,exact
+xlsx_06,Copperfield Dairy Ltd,CD09684,3,NW-11485,BV-150-SS-40,"Ball valve 1-1/2"" BSP, stainless steel 316, PN40, full bore",3.0,pcs,0.97,exact
+xlsx_06,Copperfield Dairy Ltd,CD09684,4,NW-10869,DIN933-M8x50-A2,"Hex bolt DIN 933 M8x50 mm, stainless steel A2 (304)",250.0,pcs,0.9251,fuzzy
+xlsx_06,Copperfield Dairy Ltd,CD09684,6,NW-11933,UN-075-BR,"Union female-female 3/4"" BSP, brass",10.0,pcs,0.97,exact
+xlsx_06,Copperfield Dairy Ltd,CD09684,7,NW-11394,CV-075-SS-40,"Check valve (non-return) 3/4"" BSP, stainless steel 316, PN40",10.0,pcs,0.9818,semantic
+xlsx_06,Copperfield Dairy Ltd,CD09684,8,NW-10197,6009-2RS,"Deep groove ball bearing 6009-2RS, 45x75x16 mm, rubber sealed (2RS)",2.0,pcs,0.97,exact
+xlsx_07,Copperfield Dairy Ltd,CD06126,1,NW-10050,6002-2RS,"Deep groove ball bearing 6002-2RS, 15x32x9 mm, rubber sealed (2RS)",20.0,pcs,0.97,exact
+xlsx_07,Copperfield Dairy Ltd,CD06126,2,NW-10330,6204-ZZ,"Deep groove ball bearing 6204-ZZ, 20x47x14 mm, metal shielded (ZZ)",20.0,pcs,0.97,exact
+xlsx_07,Copperfield Dairy Ltd,CD06126,3,NW-11702,TE-075-GI,"Tee female 3/4"" BSP, galvanised steel",50.0,pcs,0.97,exact
+xlsx_07,Copperfield Dairy Ltd,CD06126,6,NW-10267,6201-ZZ,"Deep groove ball bearing 6201-ZZ, 12x32x10 mm, metal shielded (ZZ)",50.0,pcs,0.97,exact
+xlsx_07,Copperfield Dairy Ltd,CD06126,7,NW-11352,CV-050-BR-16,"Check valve (non-return) 1/2"" BSP, brass, PN16",3.0,pcs,0.97,exact
+xlsx_07,Copperfield Dairy Ltd,CD06126,8,NW-10463,6300,"Deep groove ball bearing 6300, 10x35x11 mm, open",2.0,pcs,0.97,exact
+xlsx_07,Copperfield Dairy Ltd,CD06126,9,NW-11695,TE-075-SS,"Tee female 3/4"" BSP, stainless steel 316",8.0,pcs,0.9702,semantic
+xlsx_07,Copperfield Dairy Ltd,CD06126,10,NW-11373,BV-075-BR-25,"Ball valve 3/4"" BSP, brass, PN25, full bore",2.0,pcs,0.97,exact
+xlsx_08,Linden Conveyor Systems,LCS-0411,1,NW-10694,DIN933-M6x16-A2,"Hex bolt DIN 933 M6x16 mm, stainless steel A2 (304)",200.0,pcs,0.9502,semantic
+xlsx_08,Linden Conveyor Systems,LCS-0411,2,NW-10708,DIN933-M6x20-A2,"Hex bolt DIN 933 M6x20 mm, stainless steel A2 (304)",200.0,pcs,0.97,exact
+xlsx_08,Linden Conveyor Systems,LCS-0411,4,NW-10435,6209-ZZ,"Deep groove ball bearing 6209-ZZ, 45x85x19 mm, metal shielded (ZZ)",4.0,pcs,0.97,exact
+xlsx_08,Linden Conveyor Systems,LCS-0411,5,NW-11982,UN-150-SS,"Union female-female 1-1/2"" BSP, stainless steel 316",20.0,pcs,0.9623,semantic
+xlsx_08,Linden Conveyor Systems,LCS-0411,6,NW-11254,DIN934-M12-8Z,"Hex nut DIN 934 M12, zinc plated class 8",1000.0,pcs,0.9558,semantic
+xlsx_08,Linden Conveyor Systems,LCS-0411,7,NW-11478,BV-150-BR-25,"Ball valve 1-1/2"" BSP, brass, PN25, full bore",2.0,pcs,0.97,exact
+xlsx_08,Linden Conveyor Systems,LCS-0411,8,NW-10624,6307-ZZ,"Deep groove ball bearing 6307-ZZ, 35x80x21 mm, metal shielded (ZZ)",4.0,pcs,0.97,exact
+xlsx_08,Linden Conveyor Systems,LCS-0411,9,NW-10435,6209-ZZ,"Deep groove ball bearing 6209-ZZ, 45x85x19 mm, metal shielded (ZZ)",10.0,pcs,0.97,exact

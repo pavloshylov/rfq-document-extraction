@@ -1,0 +1,465 @@
+{
+ "doc_id": "email_03",
+ "type": "email",
+ "file": "docs/email_03.eml",
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-8010",
+  "date": "2026-11-15"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "6302-ZZ",
+    "description": "Ball bearing 6302 shielded ZZ",
+    "qty": 1,
+    "unit": "box of 10",
+    "requested_date": "2026-12-21",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10519",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10519",
+      "mpn": "6302-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10477",
+      "mpn": "6300-ZZ",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10666",
+      "mpn": "6309-ZZ",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10498",
+      "mpn": "6301-ZZ",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10624",
+      "mpn": "6307-ZZ",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6302",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Ball bearing 6207 shielded ZZ",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-12-19",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10393",
+    "confidence": 0.9702,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10393",
+      "mpn": "6207-ZZ",
+      "score": 0.97,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10379",
+      "mpn": "6207",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10246",
+      "mpn": "6200-ZZ",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10267",
+      "mpn": "6201-ZZ",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10288",
+      "mpn": "6202-ZZ",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6207",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "CV-200-BR-26",
+    "description": "Check valve DN50 BR PN16",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-12-24",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11527",
+    "confidence": 0.9144,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11527",
+      "mpn": "CV-200-BR-16",
+      "score": 0.914,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11422",
+      "mpn": "CV-100-BR-16",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11352",
+      "mpn": "CV-050-BR-16",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11492",
+      "mpn": "CV-150-BR-16",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11457",
+      "mpn": "CV-125-BR-16",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "check valve",
+     "size_in": 2.0,
+     "pn": 16,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6003 open",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": "2026-12-14",
+    "notes": "urgent"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10064",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10064",
+      "mpn": "6003",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10526",
+      "mpn": "6303",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10169",
+      "mpn": "6008",
+      "score": 0.238,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10190",
+      "mpn": "6009",
+      "score": 0.238,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10022",
+      "mpn": "6001",
+      "score": 0.238,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6003",
+     "seal": "open"
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex bolt M10x30 A2",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": "2026-12-21",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10911",
+    "confidence": 0.9564,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10911",
+      "mpn": "DIN933-M10x30-A2",
+      "score": 0.956,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10995",
+      "mpn": "DIN933-M12x30-A2",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11002",
+      "mpn": "DIN933-M12x30-8.8Z",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-10918",
+      "mpn": "DIN933-M10x30-8.8Z",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-10736",
+      "mpn": "DIN933-M6x30-A2",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 30,
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "1\" coupling",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": "2026-11-25",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer requested a 1",
+    "candidates": [
+     {
+      "sku": "NW-12031",
+      "mpn": "CP-100-BR",
+      "score": 0.929,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12038",
+      "mpn": "CP-100-SS",
+      "score": 0.92,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12045",
+      "mpn": "CP-125-BR",
+      "score": 0.196,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12059",
+      "mpn": "CP-150-BR",
+      "score": 0.196,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12003",
+      "mpn": "CP-050-BR",
+      "score": 0.195,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "coupling",
+     "size_in": 1.0
+    },
+    "llm_usage": {
+     "in": 373,
+     "out": 33,
+     "sec": 7.25,
+     "tries": 1
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 548,
+  "extract_out": 453,
+  "extract_sec": 1.4,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 373,
+  "rerank_out": 33,
+  "wall_sec": 7.49
+ }
+}

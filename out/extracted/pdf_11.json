@@ -1,0 +1,105 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-2742",
+  "date": "2026-10-05",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Ball valve DN40 brass PN16",
+    "qty": 5,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Bearing 6001 rubber sealed",
+    "qty": 10,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "CV-125-BR-16",
+    "description": "Check valve 1-1/4 inch BR PN16",
+    "qty": 2,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "EL90-125-SS",
+    "description": "Elbow 90° 1-1/4\" stainless",
+    "qty": 20,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "6301",
+    "description": "Spare ball bearing",
+    "qty": 2,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "CP-00-SS",
+    "description": "DN15 SS 316 CPLG",
+    "qty": 10,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "DIN975-M8-4.8Z",
+    "description": "Studding M8 zinc plated 1m",
+    "qty": 30,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Bolt M10 x 50 A2-70",
+    "qty": 500,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "DIN933-M6x16-A2",
+    "description": "M6x16 hex bolt A2",
+    "qty": 9,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Bolt M8 x 35 inox",
+    "qty": 500,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 880,
+  "sec": 5.18,
+  "tries": 1
+ }
+}

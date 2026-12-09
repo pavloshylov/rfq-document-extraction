@@ -1,0 +1,575 @@
+{
+ "doc_id": "scan_06",
+ "type": "scan",
+ "file": "docs/scan_06.pdf",
+ "extraction": {
+  "customer": "Tessin Pump Works GmbH",
+  "rfq_no": "TPW/2026/5521",
+  "date": "2026-11-01"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "TPW-17952",
+    "description": "Tee",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11772",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11772",
+      "mpn": "TE-200-BR",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11737",
+      "mpn": "TE-125-SS",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11758",
+      "mpn": "TE-150-SS",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11674",
+      "mpn": "TE-050-SS",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11695",
+      "mpn": "TE-075-SS",
+      "score": 0.64,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "tee"
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "DIN125 M10 A2",
+    "description": "Flat washer M10 A2-70",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11219",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11226",
+      "mpn": "DIN125-M10-8.8Z",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M10",
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Safety gloves size 9 (pair)",
+    "qty": 1,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.2059,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": "no catalog item fits the line",
+    "candidates": [
+     {
+      "sku": "NW-11555",
+      "mpn": "EL90-050-GI",
+      "score": 0.293,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11639",
+      "mpn": "EL90-150-GI",
+      "score": 0.293,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11660",
+      "mpn": "EL90-200-GI",
+      "score": 0.292,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11576",
+      "mpn": "EL90-075-GI",
+      "score": 0.292,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11618",
+      "mpn": "EL90-125-GI",
+      "score": 0.291,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {}
+   },
+   "qty_base": 1.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "DIN933/M6x30/A2",
+    "description": "Hex bolt",
+    "qty": 500,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10736",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10736",
+      "mpn": "DIN933-M6x30-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11016",
+      "mpn": "DIN933-M12x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "6305-2RS",
+    "description": "Deep groove ball bearing 6305 2RS",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10575",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10575",
+      "mpn": "6305-2RS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10659",
+      "mpn": "6309-2RS",
+      "score": 0.237,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10470",
+      "mpn": "6300-2RS",
+      "score": 0.237,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10638",
+      "mpn": "6308-2RS",
+      "score": 0.237,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10554",
+      "mpn": "6304-2RS",
+      "score": 0.237,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6305",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "TPW-74709",
+    "description": "Nut M6 DIN934",
+    "qty": 1000,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11121",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11121",
+      "mpn": "DIN934-M6-A2",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11128",
+      "mpn": "DIN934-M6-8Z",
+      "score": 0.94,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11289",
+      "mpn": "DIN934-M16-A2",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11296",
+      "mpn": "DIN934-M16-8Z",
+      "score": 0.203,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11163",
+      "mpn": "DIN934-M8-A2",
+      "score": 0.2,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nut",
+     "size": "M6",
+     "std": "934"
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "DIN933-M6x30-8.8",
+    "description": "Screw hex head DIN933 M6x30 ZP 8.8",
+    "qty": 1000,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10743",
+    "confidence": 0.9463,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10743",
+      "mpn": "DIN933-M6x30-8.8Z",
+      "score": 0.946,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10813",
+      "mpn": "DIN933-M8x30-8.8Z",
+      "score": 0.383,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10715",
+      "mpn": "DIN933-M6x20-8.8Z",
+      "score": 0.382,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.382,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10918",
+      "mpn": "DIN933-M10x30-8.8Z",
+      "score": 0.375,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M6",
+     "length": 30,
+     "std": "933",
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Ball valve 1-1/4 inch BR PN16",
+    "qty": 5,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11436",
+    "confidence": 0.9756,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11436",
+      "mpn": "BV-125-BR-16",
+      "score": 0.976,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11471",
+      "mpn": "BV-150-BR-16",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11401",
+      "mpn": "BV-100-BR-16",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11366",
+      "mpn": "BV-075-BR-16",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 1.25,
+     "pn": 16,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 726,
+  "extract_sec": 24.77,
+  "extract_tries": 1,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.19
+ }
+}

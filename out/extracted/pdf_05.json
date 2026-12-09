@@ -1,0 +1,60 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD02294",
+  "date": "2026-10-20",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "EL90-075-BR",
+    "description": "DN20 BR elbow 90°",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "6001-ZZ",
+    "description": "Spare ball bearing",
+    "qty": 4.0,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "TE 050 BR",
+    "description": "Tee 1/2 inch brass",
+    "qty": 5.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6202 rubber sealed",
+    "qty": 6.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex bolt M16x50 zinc plated 8.8",
+    "qty": 250.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 471,
+  "sec": 2.9,
+  "tries": 1
+ }
+}

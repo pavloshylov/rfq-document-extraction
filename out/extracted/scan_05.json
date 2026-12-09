@@ -1,0 +1,105 @@
+{
+ "extraction": {
+  "customer": "Harbor Mechanical Ltd",
+  "rfq_no": "HM-26-8490",
+  "date": "2026-10-11",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "BV-125-SS-40",
+    "description": "Ball valve (as before)",
+    "qty": 4.0,
+    "unit": "each",
+    "requested_date": "2026-11-14",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "2\" coupling",
+    "qty": 20.0,
+    "unit": "each",
+    "requested_date": "2026-11-06",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "DIN933-M8x50-8.8Z",
+    "description": "Hex bolt (as before)",
+    "qty": 50.0,
+    "unit": "each",
+    "requested_date": "2026-11-06",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "CV-125-SS-40",
+    "description": "Non-return valve 1-1/4 inch stainless PN40",
+    "qty": 4.0,
+    "unit": "each",
+    "requested_date": "2026-11-07",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "HM-5911",
+    "description": "1-1/2\" coupling",
+    "qty": 24.0,
+    "unit": "each",
+    "requested_date": "2026-10-30",
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "EL90-125-BR",
+    "description": "Elbow - spare",
+    "qty": 50.0,
+    "unit": "each",
+    "requested_date": "2026-11-12",
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "DIN175-M8-A2",
+    "description": "Studding M8 A2-70 1m",
+    "qty": 5.0,
+    "unit": "m",
+    "requested_date": "2026-10-27",
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "EL90 050 GI",
+    "description": "1/2\" galv. elbow 90\u0000",
+    "qty": 24.0,
+    "unit": "each",
+    "requested_date": "2026-11-10",
+    "notes": "please confirm lead time"
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "HM-6146",
+    "description": "Coupling",
+    "qty": 5.0,
+    "unit": "each",
+    "requested_date": "2026-10-28",
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Ball bearing 6203 metal shielded",
+    "qty": 3.0,
+    "unit": "box of 10",
+    "requested_date": "2026-11-14",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 1342,
+  "out": 997,
+  "sec": 5.39,
+  "tries": 1
+ }
+}

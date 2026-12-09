@@ -1,0 +1,96 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-2875",
+  "date": "2026-10-15",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Washer M16 DIN125 A2",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "TE-100-BR",
+    "description": "Tee 1\" brass",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "DIN934-M10-8Z",
+    "description": "Nut M10 DIN934 zinc plated",
+    "qty": 1,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "CV-125-SSS-40",
+    "description": "Check valve 1-1/4\" stnl PN40",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "alternative brand\nOK"
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "6306-2RS",
+    "description": "Ball bearing - spare",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "DIN933-M8x25-A4",
+    "description": "M8x25 hex bolt stainless A4",
+    "qty": 1000,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "RoHS cert.\nrequired"
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "EL90-150-SSS",
+    "description": "ELB 90\u0000 1-1/2\" SS 316",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "alternative brand\nOK"
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "DIN933-M8x30-A4",
+    "description": "Bolt M8 x 30 stainless A4",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "DIN975-M12-A2",
+    "description": "Threaded rod M12 A2, 1 m",
+    "qty": 20,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 669,
+  "sec": 20.91,
+  "tries": 2
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-9959",
+  "date": "2026-11-08",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "UN 150 SS - Spare union",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "2\" BR tee",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "din125-m6-a2",
+    "description": "Washer",
+    "qty": 6,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Hex nipple 2\" stainless",
+    "qty": 24,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex nipple 1/2 inch brass",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "V-belt SPB 2240",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 384,
+  "sec": 2.25,
+  "tries": 1
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-3720",
+  "date": "2026-11-03",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "BV 050 BR 25",
+    "description": "Spare ball valve",
+    "qty": 2.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "RL4420",
+    "description": "17x40x12 ball bearing",
+    "qty": 10.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "BV/125/BR/16",
+    "description": "Ball valve",
+    "qty": 20.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6010-ZZ",
+    "description": "Ball bearing - spare",
+    "qty": 10.0,
+    "unit": "ea",
+    "requested_date": "2026-11-19",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "DIN933-M6x25-8.8Z",
+    "description": "Hex bolt M6x25 8.8 ZP",
+    "qty": 6.0,
+    "unit": "pack of 50",
+    "requested_date": "2026-12-08",
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "CV-200-SS-40",
+    "description": "Check valve 2\" SS PN40",
+    "qty": 1.0,
+    "unit": "ea",
+    "requested_date": "2026-11-27",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 439,
+  "out": 132,
+  "sec": 8.19,
+  "tries": 1
+ }
+}

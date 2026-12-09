@@ -1,0 +1,818 @@
+{
+ "doc_id": "scan_07",
+ "type": "scan",
+ "file": "docs/scan_07.jpg",
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-6764",
+  "date": "2026-11-17"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "1-1/2\" ball valve PN25",
+    "qty": 5,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11478",
+    "confidence": 0.97,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11478",
+      "mpn": "BV-150-BR-25",
+      "score": 0.97,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11338",
+      "mpn": "BV-050-BR-25",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11443",
+      "mpn": "BV-125-BR-25",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11408",
+      "mpn": "BV-100-BR-25",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11513",
+      "mpn": "BV-200-BR-25",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 1.5,
+     "pn": 25
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "din933-m10x30-8.8z",
+    "description": "Bolt M10 x 30 8.8 ZP",
+    "qty": 500,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10918",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10918",
+      "mpn": "DIN933-M10x30-8.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11002",
+      "mpn": "DIN933-M12x30-8.8Z",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10939",
+      "mpn": "DIN933-M10x40-8.8Z",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10960",
+      "mpn": "DIN933-M10x50-8.8Z",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11072",
+      "mpn": "DIN933-M16x40-8.8Z",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 30,
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Ball bearing 6005 metal shielded",
+    "qty": 8,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10120",
+    "confidence": 0.9598,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10120",
+      "mpn": "6005-ZZ",
+      "score": 0.96,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10106",
+      "mpn": "6005",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10351",
+      "mpn": "6205-ZZ",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10582",
+      "mpn": "6305-ZZ",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10246",
+      "mpn": "6200-ZZ",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6005",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "CP-075-SS",
+    "description": "Coupling 3/4\" SS316",
+    "qty": 12,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-12024",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-12024",
+      "mpn": "CP-075-SS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12017",
+      "mpn": "CP-075-BR",
+      "score": 0.933,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12045",
+      "mpn": "CP-125-BR",
+      "score": 0.198,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12031",
+      "mpn": "CP-100-BR",
+      "score": 0.197,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12003",
+      "mpn": "CP-050-BR",
+      "score": 0.197,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "coupling",
+     "size_in": 0.75
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex bolt M20x80 8.8 zinc plated",
+    "qty": 10,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": null,
+    "confidence": 0.236,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": "no catalog item fits the line",
+    "candidates": [
+     {
+      "sku": "NW-11058",
+      "mpn": "DIN933-M12x80-8.8Z",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11114",
+      "mpn": "DIN933-M16x80-8.8Z",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10715",
+      "mpn": "DIN933-M6x20-8.8Z",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10771",
+      "mpn": "DIN933-M8x20-8.8Z",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M20",
+     "length": 80,
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "6008 2Z",
+    "description": "Ball bearing",
+    "qty": 25,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "urgent"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10183",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10183",
+      "mpn": "6008-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 25.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "62100",
+    "description": "brg 6210 open",
+    "qty": 50,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10442",
+    "confidence": 0.8737,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10442",
+      "mpn": "6210",
+      "score": 0.874,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.328,
+      "how": "fuzzy",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11709",
+      "mpn": "TE-100-BR",
+      "score": 0.167,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11730",
+      "mpn": "TE-125-BR",
+      "score": 0.166,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11751",
+      "mpn": "TE-150-BR",
+      "score": 0.164,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6210",
+     "seal": "open"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Hex bolt M10x30",
+    "qty": 250,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer requested a hex bolt M10x30 without specifying material or grade, making multiple catalog candidates possible.",
+    "candidates": [
+     {
+      "sku": "NW-10911",
+      "mpn": "DIN933-M10x30-A2",
+      "score": 0.956,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10918",
+      "mpn": "DIN933-M10x30-8.8Z",
+      "score": 0.955,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10925",
+      "mpn": "DIN933-M10x30-A4",
+      "score": 0.95,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10995",
+      "mpn": "DIN933-M12x30-A2",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11002",
+      "mpn": "DIN933-M12x30-8.8Z",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 30
+    },
+    "llm_usage": {
+     "in": 450,
+     "out": 48,
+     "sec": 23.5,
+     "tries": 4
+    }
+   },
+   "qty_base": 250.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Bearing 6306 sealed 2RS",
+    "qty": 20,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10596",
+    "confidence": 0.9335,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10596",
+      "mpn": "6306-2RS",
+      "score": 0.934,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10589",
+      "mpn": "6306",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10659",
+      "mpn": "6309-2RS",
+      "score": 0.201,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10575",
+      "mpn": "6305-2RS",
+      "score": 0.201,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10470",
+      "mpn": "6300-2RS",
+      "score": 0.201,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6306",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 10,
+    "customer_part_no": "6308-2SR",
+    "description": "BRG 6308 rubber sealed",
+    "qty": 6,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10638",
+    "confidence": 0.8714,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10638",
+      "mpn": "6308-2RS",
+      "score": 0.871,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10596",
+      "mpn": "6306-2RS",
+      "score": 0.179,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10617",
+      "mpn": "6307-2RS",
+      "score": 0.178,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10176",
+      "mpn": "6008-2RS",
+      "score": 0.178,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10554",
+      "mpn": "6304-2RS",
+      "score": 0.178,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6308",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 11,
+    "customer_part_no": "CP-050-SS",
+    "description": "Coupling 1/2\" SS316",
+    "qty": 50,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-12010",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-12010",
+      "mpn": "CP-050-SS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12003",
+      "mpn": "CP-050-BR",
+      "score": 0.932,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12073",
+      "mpn": "CP-200-BR",
+      "score": 0.201,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12059",
+      "mpn": "CP-150-BR",
+      "score": 0.2,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12031",
+      "mpn": "CP-100-BR",
+      "score": 0.2,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "coupling",
+     "size_in": 0.5
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 1342,
+  "extract_out": 958,
+  "extract_sec": 11.72,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 450,
+  "rerank_out": 48,
+  "wall_sec": 23.74
+ }
+}

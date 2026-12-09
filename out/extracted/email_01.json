@@ -1,0 +1,96 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD06468",
+  "date": "2026-11-22",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "M10x30 hex bolt stainless",
+    "qty": 100.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Ball valve 1-1/4 inch brass PN16",
+    "qty": 2.0,
+    "unit": "pcs",
+    "requested_date": "2026-12-12",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Bolt M16 x 60 stainless A2",
+    "qty": 1000.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "6009-2RS Ball bearing",
+    "qty": 4.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "DIN975-M8-4.8Z Threaded rod",
+    "qty": 30.0,
+    "unit": "m",
+    "requested_date": "2026-12-13",
+    "notes": "spare"
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "BV-050-BR-16",
+    "description": "1/2\" BR ball valve PN16",
+    "qty": 10.0,
+    "unit": "pcs",
+    "requested_date": "2026-12-20",
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "DIN934-M10-A2",
+    "description": "Nut M10 DIN934 stainless A2",
+    "qty": 200.0,
+    "unit": "pcs",
+    "requested_date": "2026-12-23",
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "6003-ZZ",
+    "description": "Deep groove ball bearing 6003 shielded ZZ",
+    "qty": 3.0,
+    "unit": "box of 10",
+    "requested_date": "2026-12-24",
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Bearing 6308",
+    "qty": 12.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   }
+  ]
+ },
+ "usage": {
+  "in": 616,
+  "out": 853,
+  "sec": 4.01,
+  "tries": 1
+ }
+}

@@ -1,0 +1,376 @@
+{
+ "doc_id": "xlsx_02",
+ "type": "xlsx",
+ "file": "docs/xlsx_02.xlsx",
+ "extraction": {
+  "customer": "Harbor Mechanical Ltd",
+  "rfq_no": "HM-26-3281",
+  "date": "2026-11-27"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "HM-4622",
+    "description": "Spare threaded rod",
+    "qty": 30.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11156",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11156",
+      "mpn": "DIN975-M6-4.8Z",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11149",
+      "mpn": "DIN975-M6-A2",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11324",
+      "mpn": "DIN975-M16-4.8Z",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod"
+    }
+   },
+   "qty_base": 30.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "60000",
+    "description": "BRG 6000 open type",
+    "qty": 2.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10001",
+    "confidence": 0.8805,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10001",
+      "mpn": "6000",
+      "score": 0.881,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11296",
+      "mpn": "DIN934-M16-8Z",
+      "score": 0.167,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11128",
+      "mpn": "DIN934-M6-8Z",
+      "score": 0.165,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11093",
+      "mpn": "DIN933-M16x60-A2",
+      "score": 0.164,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11254",
+      "mpn": "DIN934-M12-8Z",
+      "score": 0.164,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6000",
+     "seal": "open"
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Bearing 6306 2RS",
+    "qty": 12.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10596",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10596",
+      "mpn": "6306-2RS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10589",
+      "mpn": "6306",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10575",
+      "mpn": "6305-2RS",
+      "score": 0.191,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10659",
+      "mpn": "6309-2RS",
+      "score": 0.19,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10470",
+      "mpn": "6300-2RS",
+      "score": 0.19,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6306",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "15x35x11 shielded ZZ ball bearing",
+    "qty": 8.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10288",
+    "confidence": 0.9741,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10288",
+      "mpn": "6202-ZZ",
+      "score": 0.974,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10267",
+      "mpn": "6201-ZZ",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10057",
+      "mpn": "6002-ZZ",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10330",
+      "mpn": "6204-ZZ",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10246",
+      "mpn": "6200-ZZ",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "bore": 15,
+     "od": 35,
+     "width": 11,
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "CV-100-SS-40",
+    "description": "Spare check valve",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "please confirm lead time"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11429",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11429",
+      "mpn": "CV-100-SS-40",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11359",
+      "mpn": "CV-050-SS-40",
+      "score": 0.652,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11394",
+      "mpn": "CV-075-SS-40",
+      "score": 0.651,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11464",
+      "mpn": "CV-125-SS-40",
+      "score": 0.651,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11352",
+      "mpn": "CV-050-BR-16",
+      "score": 0.651,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "check valve"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 361,
+  "extract_out": 134,
+  "extract_sec": 9.25,
+  "extract_tries": 1,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.11
+ }
+}

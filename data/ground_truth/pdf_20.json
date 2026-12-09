@@ -1,0 +1,81 @@
+{
+ "doc_id": "pdf_20",
+ "file": "docs/pdf_20.pdf",
+ "type": "pdf",
+ "subtype": "D",
+ "customer": "Marlow Agricultural Supply",
+ "rfq_no": "MAS-RFQ-529",
+ "date": "2026-11-13",
+ "lines": [
+  {
+   "customer_part_no": "CP 125 SS",
+   "description": "Coupling - spare",
+   "qty": 100,
+   "unit": "each",
+   "gt_sku": "NW-12052",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 1,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "DIN933-M10x25-8.8Z",
+   "description": "Bolt M10 x 25 8.8 ZP",
+   "qty": 5,
+   "unit": "box of 100",
+   "gt_sku": "NW-10897",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 2,
+   "notes": null,
+   "requested_date": "2026-12-10",
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "NP-050-GI",
+   "description": "Nipple - spare",
+   "qty": 10,
+   "unit": "each",
+   "gt_sku": "NW-11807",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 3,
+   "notes": null,
+   "requested_date": "2026-12-02",
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "DN15 brass union",
+   "qty": 8,
+   "unit": "each",
+   "gt_sku": "NW-11919",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 4,
+   "notes": null,
+   "requested_date": "2026-12-04",
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "NP050BR",
+   "description": "Nipple (as before)",
+   "qty": 5,
+   "unit": "each",
+   "gt_sku": "NW-11793",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 5,
+   "notes": "for planned shutdown",
+   "requested_date": "2026-12-21",
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "extraction": {
+  "customer": "Tessin Pump Works GmbH",
+  "rfq_no": "TPW/2026/8061",
+  "date": "2026-11-22",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "din934-m8-8z",
+    "description": "Nut M8 DIN934 zinc",
+    "qty": 7.0,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "TPW-42455",
+    "description": "Spare elbow",
+    "qty": 4.0,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "TPW-17952",
+    "description": "Tee (as before)",
+    "qty": 20.0,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "DIN933-M630-A2",
+    "description": "Screw hex head DIN933 M6x30 A2",
+    "qty": 500.0,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "12x32x10 rubber sealed ball bearing",
+    "qty": 4.0,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "6303-2RS",
+    "description": "Ball bearing 6303 sealed 2RS",
+    "qty": 8.0,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 381,
+  "out": 137,
+  "sec": 4.39,
+  "tries": 1
+ }
+}

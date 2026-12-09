@@ -1,0 +1,687 @@
+{
+ "doc_id": "pdf_01",
+ "type": "pdf",
+ "file": "docs/pdf_01.pdf",
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-2875",
+  "date": "2026-10-15"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Washer M16 DIN125 A2",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11303",
+    "confidence": 0.9654,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.965,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11310",
+      "mpn": "DIN125-M16-8.8Z",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M16",
+     "std": "125",
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "TE-100-BR",
+    "description": "Tee 1\" brass",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11709",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11709",
+      "mpn": "TE-100-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11730",
+      "mpn": "TE-125-BR",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11751",
+      "mpn": "TE-150-BR",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11667",
+      "mpn": "TE-050-BR",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11772",
+      "mpn": "TE-200-BR",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "tee",
+     "size_in": 1.0,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "DIN934-M10-8Z",
+    "description": "Nut M10 DIN934 zinc plated",
+    "qty": 1,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11212",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11212",
+      "mpn": "DIN934-M10-8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11296",
+      "mpn": "DIN934-M16-8Z",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11254",
+      "mpn": "DIN934-M12-8Z",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11128",
+      "mpn": "DIN934-M6-8Z",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11170",
+      "mpn": "DIN934-M8-8Z",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nut",
+     "size": "M10",
+     "std": "934",
+     "materials": [
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "CV-125-SSS-40",
+    "description": "Check valve 1-1/4\" stnl PN40",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "alternative brand\nOK"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11464",
+    "confidence": 0.9548,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11464",
+      "mpn": "CV-125-SS-40",
+      "score": 0.955,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11499",
+      "mpn": "CV-150-SS-40",
+      "score": 0.394,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11450",
+      "mpn": "BV-125-SS-40",
+      "score": 0.366,
+      "how": "fuzzy",
+      "conflicts": [
+       "type"
+      ]
+     },
+     {
+      "sku": "NW-11429",
+      "mpn": "CV-100-SS-40",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11359",
+      "mpn": "CV-050-SS-40",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "check valve",
+     "size_in": 1.25,
+     "pn": 40,
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "6306-2RS",
+    "description": "Ball bearing - spare",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10596",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10596",
+      "mpn": "6306-2RS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "DIN933-M8x25-A4",
+    "description": "M8x25 hex bolt stainless A4",
+    "qty": 1000,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "RoHS cert.\nrequired"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10799",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10799",
+      "mpn": "DIN933-M8x25-A4",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10778",
+      "mpn": "DIN933-M8x20-A4",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10883",
+      "mpn": "DIN933-M8x50-A4",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10820",
+      "mpn": "DIN933-M8x30-A4",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10862",
+      "mpn": "DIN933-M8x40-A4",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 25,
+     "materials": [
+      "A4",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "EL90-150-SSS",
+    "description": "ELB 90\u0000 1-1/2\" SS 316",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "alternative brand\nOK"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11632",
+    "confidence": 0.92,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11632",
+      "mpn": "EL90-150-SS",
+      "score": 0.92,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11548",
+      "mpn": "EL90-050-SS",
+      "score": 0.352,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11611",
+      "mpn": "EL90-125-SS",
+      "score": 0.351,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11590",
+      "mpn": "EL90-100-SS",
+      "score": 0.35,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-10778",
+      "mpn": "DIN933-M8x20-A4",
+      "score": 0.188,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 1.5,
+     "materials": [
+      "A4",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "DIN933-M8x30-A4",
+    "description": "Bolt M8 x 30 stainless A4",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10820",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10820",
+      "mpn": "DIN933-M8x30-A4",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10925",
+      "mpn": "DIN933-M10x30-A4",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10862",
+      "mpn": "DIN933-M8x40-A4",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10883",
+      "mpn": "DIN933-M8x50-A4",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10778",
+      "mpn": "DIN933-M8x20-A4",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 30,
+     "materials": [
+      "A4",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": "DIN975-M12-A2",
+    "description": "Threaded rod M12 A2, 1 m",
+    "qty": 20,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11275",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11275",
+      "mpn": "DIN975-M12-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11233",
+      "mpn": "DIN975-M10-A2",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11317",
+      "mpn": "DIN975-M16-A2",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod",
+     "size": "M12",
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "m"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 669,
+  "extract_sec": 20.91,
+  "extract_tries": 2,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 1.31
+ }
+}

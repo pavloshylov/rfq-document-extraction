@@ -1,0 +1,364 @@
+{
+ "doc_id": "scan_10",
+ "type": "scan",
+ "file": "docs/scan_10.pdf",
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-942",
+  "date": "2026-10-30"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "2 inch hex nipple",
+    "qty": 8,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The description specifies a 2 inch hex nipple but does not state the required material, leaving multiple candidates possible.",
+    "candidates": [
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.97,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11912",
+      "mpn": "NP-200-GI",
+      "score": 0.967,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11905",
+      "mpn": "NP-200-SS",
+      "score": 0.966,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 2.0
+    },
+    "llm_usage": {
+     "in": 361,
+     "out": 38,
+     "sec": 15.65,
+     "tries": 3
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "6307",
+    "description": "Bearing 6307 open type",
+    "qty": 50,
+    "unit": "each",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10610",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10610",
+      "mpn": "6307",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10379",
+      "mpn": "6207",
+      "score": 0.192,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.192,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.192,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10589",
+      "mpn": "6306",
+      "score": 0.191,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6307",
+     "seal": "open"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "UN-100-BR",
+    "description": "Union - spare",
+    "qty": 20,
+    "unit": "each",
+    "requested_date": "2026-12-02",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11947",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11947",
+      "mpn": "UN-100-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11968",
+      "mpn": "UN-125-SS",
+      "score": 0.626,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11982",
+      "mpn": "UN-150-SS",
+      "score": 0.624,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11961",
+      "mpn": "UN-125-BR",
+      "score": 0.624,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11940",
+      "mpn": "UN-075-SS",
+      "score": 0.623,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "union"
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "6301",
+    "description": "Bearing 6301 open type",
+    "qty": 10,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10484",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10484",
+      "mpn": "6301",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.195,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.194,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10610",
+      "mpn": "6307",
+      "score": 0.194,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10547",
+      "mpn": "6304",
+      "score": 0.194,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6301",
+     "seal": "open"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "6002",
+    "description": "Ball bearing",
+    "qty": 1,
+    "unit": "box of 10",
+    "requested_date": "2026-11-18",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10043",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10043",
+      "mpn": "6002",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 457,
+  "extract_sec": 8.64,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 361,
+  "rerank_out": 38,
+  "wall_sec": 15.74
+ }
+}

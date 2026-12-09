@@ -1,0 +1,60 @@
+{
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-2177",
+  "date": "2026-10-12",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "RL3478",
+    "description": "Ball bearing",
+    "qty": 25,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Threaded rod M12 zinc plated, 1 m",
+    "qty": 10,
+    "unit": "m",
+    "requested_date": "2026-11-06",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Washer M6 DIN125",
+    "qty": 500,
+    "unit": "nos",
+    "requested_date": "2026-11-07",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Hex nut M24 A2",
+    "qty": 5,
+    "unit": "nos",
+    "requested_date": "2026-10-25",
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "30x62x16 shielded ZZ ball bearing",
+    "qty": 12,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 1342,
+  "out": 474,
+  "sec": 4.77,
+  "tries": 1
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-211",
+  "date": "2026-11-25",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "6306",
+    "description": "Ball bearing (as before)",
+    "qty": 12.0,
+    "unit": "pc",
+    "requested_date": "2027-01-01",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Ball valve DN32 SS316",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "6308",
+    "description": "Ball bearing 6308 open",
+    "qty": 4.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "CP 100 BR",
+    "description": "Spare coupling",
+    "qty": 8.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "BV 050 SS 40",
+    "description": "Ball valve 1/2 inch stainless 40 bar",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "urgent"
+   }
+  ]
+ },
+ "usage": {
+  "in": 409,
+  "out": 132,
+  "sec": 8.44,
+  "tries": 1
+ }
+}

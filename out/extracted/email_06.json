@@ -1,0 +1,96 @@
+{
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-999",
+  "date": "2026-11-16",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Hex bolt M5x20 A2",
+    "qty": 1.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "6009",
+    "description": "Ball bearing 6009 open type",
+    "qty": 2.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "NP/100/SS",
+    "description": "1\" stainless hex nipple",
+    "qty": 10.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6005",
+    "qty": 8.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Screw hex head DIN933 M6x30",
+    "qty": 50.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "6304-ZZ",
+    "description": "Ball bearing",
+    "qty": 4.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "DIN933-M8x25-A2",
+    "description": "Hex bolts",
+    "qty": 500.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "DIN933-M8x30-A2",
+    "description": "Hex bolts",
+    "qty": 500.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Ball valve 3/4\" stainless steel",
+    "qty": 5.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 505,
+  "out": 591,
+  "sec": 4.62,
+  "tries": 1
+ }
+}

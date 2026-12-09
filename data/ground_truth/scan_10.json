@@ -1,0 +1,81 @@
+{
+ "doc_id": "scan_10",
+ "file": "docs/scan_10.pdf",
+ "type": "scan",
+ "subtype": "B",
+ "customer": "Marlow Agricultural Supply",
+ "rfq_no": "MAS-RFQ-942",
+ "date": "2026-10-30",
+ "lines": [
+  {
+   "customer_part_no": "",
+   "description": "2 inch hex nipple",
+   "qty": 8,
+   "unit": "each",
+   "gt_sku": "NW-11912",
+   "difficulty": "ambiguous",
+   "ambiguous": true,
+   "line_no": 1,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "6307",
+   "description": "Bearing 6307 open type",
+   "qty": 50,
+   "unit": "each",
+   "gt_sku": "NW-10610",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 2,
+   "notes": "alternative brand OK",
+   "requested_date": null,
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "UN-100-BR",
+   "description": "Union - spare",
+   "qty": 20,
+   "unit": "each",
+   "gt_sku": "NW-11947",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 3,
+   "notes": null,
+   "requested_date": "2026-12-02",
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "6301",
+   "description": "Bearing 6301 open type",
+   "qty": 10,
+   "unit": "each",
+   "gt_sku": "NW-10484",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 4,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "6002",
+   "description": "Ball bearing",
+   "qty": 1,
+   "unit": "box of 10",
+   "gt_sku": "NW-10043",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 5,
+   "notes": null,
+   "requested_date": "2026-11-18",
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ]
+}

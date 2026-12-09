@@ -1,0 +1,299 @@
+sku,mpn,aliases,description,category,uom
+NW-10001,6000,,"Deep groove ball bearing 6000, 10x26x8 mm, open",bearing,pcs
+NW-10008,6000-2RS,BRG6000RS,"Deep groove ball bearing 6000-2RS, 10x26x8 mm, rubber sealed (2RS)",bearing,pcs
+NW-10015,6000-ZZ,BRG6000Z,"Deep groove ball bearing 6000-ZZ, 10x26x8 mm, metal shielded (ZZ)",bearing,pcs
+NW-10022,6001,,"Deep groove ball bearing 6001, 12x28x8 mm, open",bearing,pcs
+NW-10029,6001-2RS,BRG6001RS,"Deep groove ball bearing 6001-2RS, 12x28x8 mm, rubber sealed (2RS)",bearing,pcs
+NW-10036,6001-ZZ,BRG6001Z,"Deep groove ball bearing 6001-ZZ, 12x28x8 mm, metal shielded (ZZ)",bearing,pcs
+NW-10043,6002,,"Deep groove ball bearing 6002, 15x32x9 mm, open",bearing,pcs
+NW-10050,6002-2RS,BRG6002RS,"Deep groove ball bearing 6002-2RS, 15x32x9 mm, rubber sealed (2RS)",bearing,pcs
+NW-10057,6002-ZZ,BRG6002Z,"Deep groove ball bearing 6002-ZZ, 15x32x9 mm, metal shielded (ZZ)",bearing,pcs
+NW-10064,6003,,"Deep groove ball bearing 6003, 17x35x10 mm, open",bearing,pcs
+NW-10071,6003-2RS,BRG6003RS,"Deep groove ball bearing 6003-2RS, 17x35x10 mm, rubber sealed (2RS)",bearing,pcs
+NW-10078,6003-ZZ,BRG6003Z,"Deep groove ball bearing 6003-ZZ, 17x35x10 mm, metal shielded (ZZ)",bearing,pcs
+NW-10085,6004,,"Deep groove ball bearing 6004, 20x42x12 mm, open",bearing,pcs
+NW-10092,6004-2RS,BRG6004RS,"Deep groove ball bearing 6004-2RS, 20x42x12 mm, rubber sealed (2RS)",bearing,pcs
+NW-10099,6004-ZZ,BRG6004Z,"Deep groove ball bearing 6004-ZZ, 20x42x12 mm, metal shielded (ZZ)",bearing,pcs
+NW-10106,6005,,"Deep groove ball bearing 6005, 25x47x12 mm, open",bearing,pcs
+NW-10113,6005-2RS,BRG6005RS,"Deep groove ball bearing 6005-2RS, 25x47x12 mm, rubber sealed (2RS)",bearing,pcs
+NW-10120,6005-ZZ,BRG6005Z,"Deep groove ball bearing 6005-ZZ, 25x47x12 mm, metal shielded (ZZ)",bearing,pcs
+NW-10127,6006,,"Deep groove ball bearing 6006, 30x55x13 mm, open",bearing,pcs
+NW-10134,6006-2RS,BRG6006RS,"Deep groove ball bearing 6006-2RS, 30x55x13 mm, rubber sealed (2RS)",bearing,pcs
+NW-10141,6006-ZZ,BRG6006Z,"Deep groove ball bearing 6006-ZZ, 30x55x13 mm, metal shielded (ZZ)",bearing,pcs
+NW-10148,6007,,"Deep groove ball bearing 6007, 35x62x14 mm, open",bearing,pcs
+NW-10155,6007-2RS,BRG6007RS,"Deep groove ball bearing 6007-2RS, 35x62x14 mm, rubber sealed (2RS)",bearing,pcs
+NW-10162,6007-ZZ,BRG6007Z,"Deep groove ball bearing 6007-ZZ, 35x62x14 mm, metal shielded (ZZ)",bearing,pcs
+NW-10169,6008,,"Deep groove ball bearing 6008, 40x68x15 mm, open",bearing,pcs
+NW-10176,6008-2RS,BRG6008RS,"Deep groove ball bearing 6008-2RS, 40x68x15 mm, rubber sealed (2RS)",bearing,pcs
+NW-10183,6008-ZZ,BRG6008Z,"Deep groove ball bearing 6008-ZZ, 40x68x15 mm, metal shielded (ZZ)",bearing,pcs
+NW-10190,6009,,"Deep groove ball bearing 6009, 45x75x16 mm, open",bearing,pcs
+NW-10197,6009-2RS,BRG6009RS,"Deep groove ball bearing 6009-2RS, 45x75x16 mm, rubber sealed (2RS)",bearing,pcs
+NW-10204,6009-ZZ,BRG6009Z,"Deep groove ball bearing 6009-ZZ, 45x75x16 mm, metal shielded (ZZ)",bearing,pcs
+NW-10211,6010,,"Deep groove ball bearing 6010, 50x80x16 mm, open",bearing,pcs
+NW-10218,6010-2RS,BRG6010RS,"Deep groove ball bearing 6010-2RS, 50x80x16 mm, rubber sealed (2RS)",bearing,pcs
+NW-10225,6010-ZZ,BRG6010Z,"Deep groove ball bearing 6010-ZZ, 50x80x16 mm, metal shielded (ZZ)",bearing,pcs
+NW-10232,6200,,"Deep groove ball bearing 6200, 10x30x9 mm, open",bearing,pcs
+NW-10239,6200-2RS,BRG6200RS,"Deep groove ball bearing 6200-2RS, 10x30x9 mm, rubber sealed (2RS)",bearing,pcs
+NW-10246,6200-ZZ,BRG6200Z,"Deep groove ball bearing 6200-ZZ, 10x30x9 mm, metal shielded (ZZ)",bearing,pcs
+NW-10253,6201,,"Deep groove ball bearing 6201, 12x32x10 mm, open",bearing,pcs
+NW-10260,6201-2RS,BRG6201RS,"Deep groove ball bearing 6201-2RS, 12x32x10 mm, rubber sealed (2RS)",bearing,pcs
+NW-10267,6201-ZZ,BRG6201Z,"Deep groove ball bearing 6201-ZZ, 12x32x10 mm, metal shielded (ZZ)",bearing,pcs
+NW-10274,6202,,"Deep groove ball bearing 6202, 15x35x11 mm, open",bearing,pcs
+NW-10281,6202-2RS,BRG6202RS,"Deep groove ball bearing 6202-2RS, 15x35x11 mm, rubber sealed (2RS)",bearing,pcs
+NW-10288,6202-ZZ,BRG6202Z,"Deep groove ball bearing 6202-ZZ, 15x35x11 mm, metal shielded (ZZ)",bearing,pcs
+NW-10295,6203,,"Deep groove ball bearing 6203, 17x40x12 mm, open",bearing,pcs
+NW-10302,6203-2RS,BRG6203RS,"Deep groove ball bearing 6203-2RS, 17x40x12 mm, rubber sealed (2RS)",bearing,pcs
+NW-10309,6203-ZZ,BRG6203Z,"Deep groove ball bearing 6203-ZZ, 17x40x12 mm, metal shielded (ZZ)",bearing,pcs
+NW-10316,6204,,"Deep groove ball bearing 6204, 20x47x14 mm, open",bearing,pcs
+NW-10323,6204-2RS,BRG6204RS,"Deep groove ball bearing 6204-2RS, 20x47x14 mm, rubber sealed (2RS)",bearing,pcs
+NW-10330,6204-ZZ,BRG6204Z,"Deep groove ball bearing 6204-ZZ, 20x47x14 mm, metal shielded (ZZ)",bearing,pcs
+NW-10337,6205,,"Deep groove ball bearing 6205, 25x52x15 mm, open",bearing,pcs
+NW-10344,6205-2RS,BRG6205RS,"Deep groove ball bearing 6205-2RS, 25x52x15 mm, rubber sealed (2RS)",bearing,pcs
+NW-10351,6205-ZZ,BRG6205Z,"Deep groove ball bearing 6205-ZZ, 25x52x15 mm, metal shielded (ZZ)",bearing,pcs
+NW-10358,6206,,"Deep groove ball bearing 6206, 30x62x16 mm, open",bearing,pcs
+NW-10365,6206-2RS,BRG6206RS,"Deep groove ball bearing 6206-2RS, 30x62x16 mm, rubber sealed (2RS)",bearing,pcs
+NW-10372,6206-ZZ,BRG6206Z,"Deep groove ball bearing 6206-ZZ, 30x62x16 mm, metal shielded (ZZ)",bearing,pcs
+NW-10379,6207,,"Deep groove ball bearing 6207, 35x72x17 mm, open",bearing,pcs
+NW-10386,6207-2RS,BRG6207RS,"Deep groove ball bearing 6207-2RS, 35x72x17 mm, rubber sealed (2RS)",bearing,pcs
+NW-10393,6207-ZZ,BRG6207Z,"Deep groove ball bearing 6207-ZZ, 35x72x17 mm, metal shielded (ZZ)",bearing,pcs
+NW-10400,6208,,"Deep groove ball bearing 6208, 40x80x18 mm, open",bearing,pcs
+NW-10407,6208-2RS,BRG6208RS,"Deep groove ball bearing 6208-2RS, 40x80x18 mm, rubber sealed (2RS)",bearing,pcs
+NW-10414,6208-ZZ,BRG6208Z,"Deep groove ball bearing 6208-ZZ, 40x80x18 mm, metal shielded (ZZ)",bearing,pcs
+NW-10421,6209,,"Deep groove ball bearing 6209, 45x85x19 mm, open",bearing,pcs
+NW-10428,6209-2RS,BRG6209RS,"Deep groove ball bearing 6209-2RS, 45x85x19 mm, rubber sealed (2RS)",bearing,pcs
+NW-10435,6209-ZZ,BRG6209Z,"Deep groove ball bearing 6209-ZZ, 45x85x19 mm, metal shielded (ZZ)",bearing,pcs
+NW-10442,6210,,"Deep groove ball bearing 6210, 50x90x20 mm, open",bearing,pcs
+NW-10449,6210-2RS,BRG6210RS,"Deep groove ball bearing 6210-2RS, 50x90x20 mm, rubber sealed (2RS)",bearing,pcs
+NW-10456,6210-ZZ,BRG6210Z,"Deep groove ball bearing 6210-ZZ, 50x90x20 mm, metal shielded (ZZ)",bearing,pcs
+NW-10463,6300,,"Deep groove ball bearing 6300, 10x35x11 mm, open",bearing,pcs
+NW-10470,6300-2RS,BRG6300RS,"Deep groove ball bearing 6300-2RS, 10x35x11 mm, rubber sealed (2RS)",bearing,pcs
+NW-10477,6300-ZZ,BRG6300Z,"Deep groove ball bearing 6300-ZZ, 10x35x11 mm, metal shielded (ZZ)",bearing,pcs
+NW-10484,6301,,"Deep groove ball bearing 6301, 12x37x12 mm, open",bearing,pcs
+NW-10491,6301-2RS,BRG6301RS,"Deep groove ball bearing 6301-2RS, 12x37x12 mm, rubber sealed (2RS)",bearing,pcs
+NW-10498,6301-ZZ,BRG6301Z,"Deep groove ball bearing 6301-ZZ, 12x37x12 mm, metal shielded (ZZ)",bearing,pcs
+NW-10505,6302,,"Deep groove ball bearing 6302, 15x42x13 mm, open",bearing,pcs
+NW-10512,6302-2RS,BRG6302RS,"Deep groove ball bearing 6302-2RS, 15x42x13 mm, rubber sealed (2RS)",bearing,pcs
+NW-10519,6302-ZZ,BRG6302Z,"Deep groove ball bearing 6302-ZZ, 15x42x13 mm, metal shielded (ZZ)",bearing,pcs
+NW-10526,6303,,"Deep groove ball bearing 6303, 17x47x14 mm, open",bearing,pcs
+NW-10533,6303-2RS,BRG6303RS,"Deep groove ball bearing 6303-2RS, 17x47x14 mm, rubber sealed (2RS)",bearing,pcs
+NW-10540,6303-ZZ,BRG6303Z,"Deep groove ball bearing 6303-ZZ, 17x47x14 mm, metal shielded (ZZ)",bearing,pcs
+NW-10547,6304,,"Deep groove ball bearing 6304, 20x52x15 mm, open",bearing,pcs
+NW-10554,6304-2RS,BRG6304RS,"Deep groove ball bearing 6304-2RS, 20x52x15 mm, rubber sealed (2RS)",bearing,pcs
+NW-10561,6304-ZZ,BRG6304Z,"Deep groove ball bearing 6304-ZZ, 20x52x15 mm, metal shielded (ZZ)",bearing,pcs
+NW-10568,6305,,"Deep groove ball bearing 6305, 25x62x17 mm, open",bearing,pcs
+NW-10575,6305-2RS,BRG6305RS,"Deep groove ball bearing 6305-2RS, 25x62x17 mm, rubber sealed (2RS)",bearing,pcs
+NW-10582,6305-ZZ,BRG6305Z,"Deep groove ball bearing 6305-ZZ, 25x62x17 mm, metal shielded (ZZ)",bearing,pcs
+NW-10589,6306,,"Deep groove ball bearing 6306, 30x72x19 mm, open",bearing,pcs
+NW-10596,6306-2RS,BRG6306RS,"Deep groove ball bearing 6306-2RS, 30x72x19 mm, rubber sealed (2RS)",bearing,pcs
+NW-10603,6306-ZZ,BRG6306Z,"Deep groove ball bearing 6306-ZZ, 30x72x19 mm, metal shielded (ZZ)",bearing,pcs
+NW-10610,6307,,"Deep groove ball bearing 6307, 35x80x21 mm, open",bearing,pcs
+NW-10617,6307-2RS,BRG6307RS,"Deep groove ball bearing 6307-2RS, 35x80x21 mm, rubber sealed (2RS)",bearing,pcs
+NW-10624,6307-ZZ,BRG6307Z,"Deep groove ball bearing 6307-ZZ, 35x80x21 mm, metal shielded (ZZ)",bearing,pcs
+NW-10631,6308,,"Deep groove ball bearing 6308, 40x90x23 mm, open",bearing,pcs
+NW-10638,6308-2RS,BRG6308RS,"Deep groove ball bearing 6308-2RS, 40x90x23 mm, rubber sealed (2RS)",bearing,pcs
+NW-10645,6308-ZZ,BRG6308Z,"Deep groove ball bearing 6308-ZZ, 40x90x23 mm, metal shielded (ZZ)",bearing,pcs
+NW-10652,6309,,"Deep groove ball bearing 6309, 45x100x25 mm, open",bearing,pcs
+NW-10659,6309-2RS,BRG6309RS,"Deep groove ball bearing 6309-2RS, 45x100x25 mm, rubber sealed (2RS)",bearing,pcs
+NW-10666,6309-ZZ,BRG6309Z,"Deep groove ball bearing 6309-ZZ, 45x100x25 mm, metal shielded (ZZ)",bearing,pcs
+NW-10673,6310,,"Deep groove ball bearing 6310, 50x110x27 mm, open",bearing,pcs
+NW-10680,6310-2RS,BRG6310RS,"Deep groove ball bearing 6310-2RS, 50x110x27 mm, rubber sealed (2RS)",bearing,pcs
+NW-10687,6310-ZZ,BRG6310Z,"Deep groove ball bearing 6310-ZZ, 50x110x27 mm, metal shielded (ZZ)",bearing,pcs
+NW-10694,DIN933-M6x16-A2,,"Hex bolt DIN 933 M6x16 mm, stainless steel A2 (304)",fastener,pcs
+NW-10701,DIN933-M6x16-8.8Z,,"Hex bolt DIN 933 M6x16 mm, zinc plated 8.8",fastener,pcs
+NW-10708,DIN933-M6x20-A2,,"Hex bolt DIN 933 M6x20 mm, stainless steel A2 (304)",fastener,pcs
+NW-10715,DIN933-M6x20-8.8Z,,"Hex bolt DIN 933 M6x20 mm, zinc plated 8.8",fastener,pcs
+NW-10722,DIN933-M6x25-A2,,"Hex bolt DIN 933 M6x25 mm, stainless steel A2 (304)",fastener,pcs
+NW-10729,DIN933-M6x25-8.8Z,,"Hex bolt DIN 933 M6x25 mm, zinc plated 8.8",fastener,pcs
+NW-10736,DIN933-M6x30-A2,,"Hex bolt DIN 933 M6x30 mm, stainless steel A2 (304)",fastener,pcs
+NW-10743,DIN933-M6x30-8.8Z,,"Hex bolt DIN 933 M6x30 mm, zinc plated 8.8",fastener,pcs
+NW-10750,DIN933-M6x40-A2,,"Hex bolt DIN 933 M6x40 mm, stainless steel A2 (304)",fastener,pcs
+NW-10757,DIN933-M6x40-8.8Z,,"Hex bolt DIN 933 M6x40 mm, zinc plated 8.8",fastener,pcs
+NW-10764,DIN933-M8x20-A2,,"Hex bolt DIN 933 M8x20 mm, stainless steel A2 (304)",fastener,pcs
+NW-10771,DIN933-M8x20-8.8Z,,"Hex bolt DIN 933 M8x20 mm, zinc plated 8.8",fastener,pcs
+NW-10778,DIN933-M8x20-A4,,"Hex bolt DIN 933 M8x20 mm, stainless steel A4 (316)",fastener,pcs
+NW-10785,DIN933-M8x25-A2,,"Hex bolt DIN 933 M8x25 mm, stainless steel A2 (304)",fastener,pcs
+NW-10792,DIN933-M8x25-8.8Z,,"Hex bolt DIN 933 M8x25 mm, zinc plated 8.8",fastener,pcs
+NW-10799,DIN933-M8x25-A4,,"Hex bolt DIN 933 M8x25 mm, stainless steel A4 (316)",fastener,pcs
+NW-10806,DIN933-M8x30-A2,,"Hex bolt DIN 933 M8x30 mm, stainless steel A2 (304)",fastener,pcs
+NW-10813,DIN933-M8x30-8.8Z,,"Hex bolt DIN 933 M8x30 mm, zinc plated 8.8",fastener,pcs
+NW-10820,DIN933-M8x30-A4,,"Hex bolt DIN 933 M8x30 mm, stainless steel A4 (316)",fastener,pcs
+NW-10827,DIN933-M8x35-A2,,"Hex bolt DIN 933 M8x35 mm, stainless steel A2 (304)",fastener,pcs
+NW-10834,DIN933-M8x35-8.8Z,,"Hex bolt DIN 933 M8x35 mm, zinc plated 8.8",fastener,pcs
+NW-10841,DIN933-M8x35-A4,,"Hex bolt DIN 933 M8x35 mm, stainless steel A4 (316)",fastener,pcs
+NW-10848,DIN933-M8x40-A2,,"Hex bolt DIN 933 M8x40 mm, stainless steel A2 (304)",fastener,pcs
+NW-10855,DIN933-M8x40-8.8Z,,"Hex bolt DIN 933 M8x40 mm, zinc plated 8.8",fastener,pcs
+NW-10862,DIN933-M8x40-A4,,"Hex bolt DIN 933 M8x40 mm, stainless steel A4 (316)",fastener,pcs
+NW-10869,DIN933-M8x50-A2,,"Hex bolt DIN 933 M8x50 mm, stainless steel A2 (304)",fastener,pcs
+NW-10876,DIN933-M8x50-8.8Z,,"Hex bolt DIN 933 M8x50 mm, zinc plated 8.8",fastener,pcs
+NW-10883,DIN933-M8x50-A4,,"Hex bolt DIN 933 M8x50 mm, stainless steel A4 (316)",fastener,pcs
+NW-10890,DIN933-M10x25-A2,,"Hex bolt DIN 933 M10x25 mm, stainless steel A2 (304)",fastener,pcs
+NW-10897,DIN933-M10x25-8.8Z,,"Hex bolt DIN 933 M10x25 mm, zinc plated 8.8",fastener,pcs
+NW-10904,DIN933-M10x25-A4,,"Hex bolt DIN 933 M10x25 mm, stainless steel A4 (316)",fastener,pcs
+NW-10911,DIN933-M10x30-A2,,"Hex bolt DIN 933 M10x30 mm, stainless steel A2 (304)",fastener,pcs
+NW-10918,DIN933-M10x30-8.8Z,,"Hex bolt DIN 933 M10x30 mm, zinc plated 8.8",fastener,pcs
+NW-10925,DIN933-M10x30-A4,,"Hex bolt DIN 933 M10x30 mm, stainless steel A4 (316)",fastener,pcs
+NW-10932,DIN933-M10x40-A2,,"Hex bolt DIN 933 M10x40 mm, stainless steel A2 (304)",fastener,pcs
+NW-10939,DIN933-M10x40-8.8Z,,"Hex bolt DIN 933 M10x40 mm, zinc plated 8.8",fastener,pcs
+NW-10946,DIN933-M10x40-A4,,"Hex bolt DIN 933 M10x40 mm, stainless steel A4 (316)",fastener,pcs
+NW-10953,DIN933-M10x50-A2,,"Hex bolt DIN 933 M10x50 mm, stainless steel A2 (304)",fastener,pcs
+NW-10960,DIN933-M10x50-8.8Z,,"Hex bolt DIN 933 M10x50 mm, zinc plated 8.8",fastener,pcs
+NW-10967,DIN933-M10x50-A4,,"Hex bolt DIN 933 M10x50 mm, stainless steel A4 (316)",fastener,pcs
+NW-10974,DIN933-M10x60-A2,,"Hex bolt DIN 933 M10x60 mm, stainless steel A2 (304)",fastener,pcs
+NW-10981,DIN933-M10x60-8.8Z,,"Hex bolt DIN 933 M10x60 mm, zinc plated 8.8",fastener,pcs
+NW-10988,DIN933-M10x60-A4,,"Hex bolt DIN 933 M10x60 mm, stainless steel A4 (316)",fastener,pcs
+NW-10995,DIN933-M12x30-A2,,"Hex bolt DIN 933 M12x30 mm, stainless steel A2 (304)",fastener,pcs
+NW-11002,DIN933-M12x30-8.8Z,,"Hex bolt DIN 933 M12x30 mm, zinc plated 8.8",fastener,pcs
+NW-11009,DIN933-M12x40-A2,,"Hex bolt DIN 933 M12x40 mm, stainless steel A2 (304)",fastener,pcs
+NW-11016,DIN933-M12x40-8.8Z,,"Hex bolt DIN 933 M12x40 mm, zinc plated 8.8",fastener,pcs
+NW-11023,DIN933-M12x50-A2,,"Hex bolt DIN 933 M12x50 mm, stainless steel A2 (304)",fastener,pcs
+NW-11030,DIN933-M12x50-8.8Z,,"Hex bolt DIN 933 M12x50 mm, zinc plated 8.8",fastener,pcs
+NW-11037,DIN933-M12x60-A2,,"Hex bolt DIN 933 M12x60 mm, stainless steel A2 (304)",fastener,pcs
+NW-11044,DIN933-M12x60-8.8Z,,"Hex bolt DIN 933 M12x60 mm, zinc plated 8.8",fastener,pcs
+NW-11051,DIN933-M12x80-A2,,"Hex bolt DIN 933 M12x80 mm, stainless steel A2 (304)",fastener,pcs
+NW-11058,DIN933-M12x80-8.8Z,,"Hex bolt DIN 933 M12x80 mm, zinc plated 8.8",fastener,pcs
+NW-11065,DIN933-M16x40-A2,,"Hex bolt DIN 933 M16x40 mm, stainless steel A2 (304)",fastener,pcs
+NW-11072,DIN933-M16x40-8.8Z,,"Hex bolt DIN 933 M16x40 mm, zinc plated 8.8",fastener,pcs
+NW-11079,DIN933-M16x50-A2,,"Hex bolt DIN 933 M16x50 mm, stainless steel A2 (304)",fastener,pcs
+NW-11086,DIN933-M16x50-8.8Z,,"Hex bolt DIN 933 M16x50 mm, zinc plated 8.8",fastener,pcs
+NW-11093,DIN933-M16x60-A2,,"Hex bolt DIN 933 M16x60 mm, stainless steel A2 (304)",fastener,pcs
+NW-11100,DIN933-M16x60-8.8Z,,"Hex bolt DIN 933 M16x60 mm, zinc plated 8.8",fastener,pcs
+NW-11107,DIN933-M16x80-A2,,"Hex bolt DIN 933 M16x80 mm, stainless steel A2 (304)",fastener,pcs
+NW-11114,DIN933-M16x80-8.8Z,,"Hex bolt DIN 933 M16x80 mm, zinc plated 8.8",fastener,pcs
+NW-11121,DIN934-M6-A2,,"Hex nut DIN 934 M6, stainless steel A2 (304)",fastener,pcs
+NW-11128,DIN934-M6-8Z,,"Hex nut DIN 934 M6, zinc plated class 8",fastener,pcs
+NW-11135,DIN125-M6-A2,,"Flat washer DIN 125 for M6, stainless steel A2 (304)",fastener,pcs
+NW-11142,DIN125-M6-8.8Z,,"Flat washer DIN 125 for M6, zinc plated 8.8",fastener,pcs
+NW-11149,DIN975-M6-A2,,"Threaded rod DIN 975 M6, 1 m length, stainless steel A2 (304)",fastener,m
+NW-11156,DIN975-M6-4.8Z,,"Threaded rod DIN 975 M6, 1 m length, zinc plated 4.8",fastener,m
+NW-11163,DIN934-M8-A2,,"Hex nut DIN 934 M8, stainless steel A2 (304)",fastener,pcs
+NW-11170,DIN934-M8-8Z,,"Hex nut DIN 934 M8, zinc plated class 8",fastener,pcs
+NW-11177,DIN125-M8-A2,,"Flat washer DIN 125 for M8, stainless steel A2 (304)",fastener,pcs
+NW-11184,DIN125-M8-8.8Z,,"Flat washer DIN 125 for M8, zinc plated 8.8",fastener,pcs
+NW-11191,DIN975-M8-A2,,"Threaded rod DIN 975 M8, 1 m length, stainless steel A2 (304)",fastener,m
+NW-11198,DIN975-M8-4.8Z,,"Threaded rod DIN 975 M8, 1 m length, zinc plated 4.8",fastener,m
+NW-11205,DIN934-M10-A2,,"Hex nut DIN 934 M10, stainless steel A2 (304)",fastener,pcs
+NW-11212,DIN934-M10-8Z,,"Hex nut DIN 934 M10, zinc plated class 8",fastener,pcs
+NW-11219,DIN125-M10-A2,,"Flat washer DIN 125 for M10, stainless steel A2 (304)",fastener,pcs
+NW-11226,DIN125-M10-8.8Z,,"Flat washer DIN 125 for M10, zinc plated 8.8",fastener,pcs
+NW-11233,DIN975-M10-A2,,"Threaded rod DIN 975 M10, 1 m length, stainless steel A2 (304)",fastener,m
+NW-11240,DIN975-M10-4.8Z,,"Threaded rod DIN 975 M10, 1 m length, zinc plated 4.8",fastener,m
+NW-11247,DIN934-M12-A2,,"Hex nut DIN 934 M12, stainless steel A2 (304)",fastener,pcs
+NW-11254,DIN934-M12-8Z,,"Hex nut DIN 934 M12, zinc plated class 8",fastener,pcs
+NW-11261,DIN125-M12-A2,,"Flat washer DIN 125 for M12, stainless steel A2 (304)",fastener,pcs
+NW-11268,DIN125-M12-8.8Z,,"Flat washer DIN 125 for M12, zinc plated 8.8",fastener,pcs
+NW-11275,DIN975-M12-A2,,"Threaded rod DIN 975 M12, 1 m length, stainless steel A2 (304)",fastener,m
+NW-11282,DIN975-M12-4.8Z,,"Threaded rod DIN 975 M12, 1 m length, zinc plated 4.8",fastener,m
+NW-11289,DIN934-M16-A2,,"Hex nut DIN 934 M16, stainless steel A2 (304)",fastener,pcs
+NW-11296,DIN934-M16-8Z,,"Hex nut DIN 934 M16, zinc plated class 8",fastener,pcs
+NW-11303,DIN125-M16-A2,,"Flat washer DIN 125 for M16, stainless steel A2 (304)",fastener,pcs
+NW-11310,DIN125-M16-8.8Z,,"Flat washer DIN 125 for M16, zinc plated 8.8",fastener,pcs
+NW-11317,DIN975-M16-A2,,"Threaded rod DIN 975 M16, 1 m length, stainless steel A2 (304)",fastener,m
+NW-11324,DIN975-M16-4.8Z,,"Threaded rod DIN 975 M16, 1 m length, zinc plated 4.8",fastener,m
+NW-11331,BV-050-BR-16,,"Ball valve 1/2"" BSP, brass, PN16, full bore",valve,pcs
+NW-11338,BV-050-BR-25,,"Ball valve 1/2"" BSP, brass, PN25, full bore",valve,pcs
+NW-11345,BV-050-SS-40,,"Ball valve 1/2"" BSP, stainless steel 316, PN40, full bore",valve,pcs
+NW-11352,CV-050-BR-16,,"Check valve (non-return) 1/2"" BSP, brass, PN16",valve,pcs
+NW-11359,CV-050-SS-40,,"Check valve (non-return) 1/2"" BSP, stainless steel 316, PN40",valve,pcs
+NW-11366,BV-075-BR-16,,"Ball valve 3/4"" BSP, brass, PN16, full bore",valve,pcs
+NW-11373,BV-075-BR-25,,"Ball valve 3/4"" BSP, brass, PN25, full bore",valve,pcs
+NW-11380,BV-075-SS-40,,"Ball valve 3/4"" BSP, stainless steel 316, PN40, full bore",valve,pcs
+NW-11387,CV-075-BR-16,,"Check valve (non-return) 3/4"" BSP, brass, PN16",valve,pcs
+NW-11394,CV-075-SS-40,,"Check valve (non-return) 3/4"" BSP, stainless steel 316, PN40",valve,pcs
+NW-11401,BV-100-BR-16,,"Ball valve 1"" BSP, brass, PN16, full bore",valve,pcs
+NW-11408,BV-100-BR-25,,"Ball valve 1"" BSP, brass, PN25, full bore",valve,pcs
+NW-11415,BV-100-SS-40,,"Ball valve 1"" BSP, stainless steel 316, PN40, full bore",valve,pcs
+NW-11422,CV-100-BR-16,,"Check valve (non-return) 1"" BSP, brass, PN16",valve,pcs
+NW-11429,CV-100-SS-40,,"Check valve (non-return) 1"" BSP, stainless steel 316, PN40",valve,pcs
+NW-11436,BV-125-BR-16,,"Ball valve 1-1/4"" BSP, brass, PN16, full bore",valve,pcs
+NW-11443,BV-125-BR-25,,"Ball valve 1-1/4"" BSP, brass, PN25, full bore",valve,pcs
+NW-11450,BV-125-SS-40,,"Ball valve 1-1/4"" BSP, stainless steel 316, PN40, full bore",valve,pcs
+NW-11457,CV-125-BR-16,,"Check valve (non-return) 1-1/4"" BSP, brass, PN16",valve,pcs
+NW-11464,CV-125-SS-40,,"Check valve (non-return) 1-1/4"" BSP, stainless steel 316, PN40",valve,pcs
+NW-11471,BV-150-BR-16,,"Ball valve 1-1/2"" BSP, brass, PN16, full bore",valve,pcs
+NW-11478,BV-150-BR-25,,"Ball valve 1-1/2"" BSP, brass, PN25, full bore",valve,pcs
+NW-11485,BV-150-SS-40,,"Ball valve 1-1/2"" BSP, stainless steel 316, PN40, full bore",valve,pcs
+NW-11492,CV-150-BR-16,,"Check valve (non-return) 1-1/2"" BSP, brass, PN16",valve,pcs
+NW-11499,CV-150-SS-40,,"Check valve (non-return) 1-1/2"" BSP, stainless steel 316, PN40",valve,pcs
+NW-11506,BV-200-BR-16,,"Ball valve 2"" BSP, brass, PN16, full bore",valve,pcs
+NW-11513,BV-200-BR-25,,"Ball valve 2"" BSP, brass, PN25, full bore",valve,pcs
+NW-11520,BV-200-SS-40,,"Ball valve 2"" BSP, stainless steel 316, PN40, full bore",valve,pcs
+NW-11527,CV-200-BR-16,,"Check valve (non-return) 2"" BSP, brass, PN16",valve,pcs
+NW-11534,CV-200-SS-40,,"Check valve (non-return) 2"" BSP, stainless steel 316, PN40",valve,pcs
+NW-11541,EL90-050-BR,,"Elbow 90 deg female-female 1/2"" BSP, brass",fitting,pcs
+NW-11548,EL90-050-SS,,"Elbow 90 deg female-female 1/2"" BSP, stainless steel 316",fitting,pcs
+NW-11555,EL90-050-GI,,"Elbow 90 deg female-female 1/2"" BSP, galvanised steel",fitting,pcs
+NW-11562,EL90-075-BR,,"Elbow 90 deg female-female 3/4"" BSP, brass",fitting,pcs
+NW-11569,EL90-075-SS,,"Elbow 90 deg female-female 3/4"" BSP, stainless steel 316",fitting,pcs
+NW-11576,EL90-075-GI,,"Elbow 90 deg female-female 3/4"" BSP, galvanised steel",fitting,pcs
+NW-11583,EL90-100-BR,,"Elbow 90 deg female-female 1"" BSP, brass",fitting,pcs
+NW-11590,EL90-100-SS,,"Elbow 90 deg female-female 1"" BSP, stainless steel 316",fitting,pcs
+NW-11597,EL90-100-GI,,"Elbow 90 deg female-female 1"" BSP, galvanised steel",fitting,pcs
+NW-11604,EL90-125-BR,,"Elbow 90 deg female-female 1-1/4"" BSP, brass",fitting,pcs
+NW-11611,EL90-125-SS,,"Elbow 90 deg female-female 1-1/4"" BSP, stainless steel 316",fitting,pcs
+NW-11618,EL90-125-GI,,"Elbow 90 deg female-female 1-1/4"" BSP, galvanised steel",fitting,pcs
+NW-11625,EL90-150-BR,,"Elbow 90 deg female-female 1-1/2"" BSP, brass",fitting,pcs
+NW-11632,EL90-150-SS,,"Elbow 90 deg female-female 1-1/2"" BSP, stainless steel 316",fitting,pcs
+NW-11639,EL90-150-GI,,"Elbow 90 deg female-female 1-1/2"" BSP, galvanised steel",fitting,pcs
+NW-11646,EL90-200-BR,,"Elbow 90 deg female-female 2"" BSP, brass",fitting,pcs
+NW-11653,EL90-200-SS,,"Elbow 90 deg female-female 2"" BSP, stainless steel 316",fitting,pcs
+NW-11660,EL90-200-GI,,"Elbow 90 deg female-female 2"" BSP, galvanised steel",fitting,pcs
+NW-11667,TE-050-BR,,"Tee female 1/2"" BSP, brass",fitting,pcs
+NW-11674,TE-050-SS,,"Tee female 1/2"" BSP, stainless steel 316",fitting,pcs
+NW-11681,TE-050-GI,,"Tee female 1/2"" BSP, galvanised steel",fitting,pcs
+NW-11688,TE-075-BR,,"Tee female 3/4"" BSP, brass",fitting,pcs
+NW-11695,TE-075-SS,,"Tee female 3/4"" BSP, stainless steel 316",fitting,pcs
+NW-11702,TE-075-GI,,"Tee female 3/4"" BSP, galvanised steel",fitting,pcs
+NW-11709,TE-100-BR,,"Tee female 1"" BSP, brass",fitting,pcs
+NW-11716,TE-100-SS,,"Tee female 1"" BSP, stainless steel 316",fitting,pcs
+NW-11723,TE-100-GI,,"Tee female 1"" BSP, galvanised steel",fitting,pcs
+NW-11730,TE-125-BR,,"Tee female 1-1/4"" BSP, brass",fitting,pcs
+NW-11737,TE-125-SS,,"Tee female 1-1/4"" BSP, stainless steel 316",fitting,pcs
+NW-11744,TE-125-GI,,"Tee female 1-1/4"" BSP, galvanised steel",fitting,pcs
+NW-11751,TE-150-BR,,"Tee female 1-1/2"" BSP, brass",fitting,pcs
+NW-11758,TE-150-SS,,"Tee female 1-1/2"" BSP, stainless steel 316",fitting,pcs
+NW-11765,TE-150-GI,,"Tee female 1-1/2"" BSP, galvanised steel",fitting,pcs
+NW-11772,TE-200-BR,,"Tee female 2"" BSP, brass",fitting,pcs
+NW-11779,TE-200-SS,,"Tee female 2"" BSP, stainless steel 316",fitting,pcs
+NW-11786,TE-200-GI,,"Tee female 2"" BSP, galvanised steel",fitting,pcs
+NW-11793,NP-050-BR,,"Hex nipple male-male 1/2"" BSP, brass",fitting,pcs
+NW-11800,NP-050-SS,,"Hex nipple male-male 1/2"" BSP, stainless steel 316",fitting,pcs
+NW-11807,NP-050-GI,,"Hex nipple male-male 1/2"" BSP, galvanised steel",fitting,pcs
+NW-11814,NP-075-BR,,"Hex nipple male-male 3/4"" BSP, brass",fitting,pcs
+NW-11821,NP-075-SS,,"Hex nipple male-male 3/4"" BSP, stainless steel 316",fitting,pcs
+NW-11828,NP-075-GI,,"Hex nipple male-male 3/4"" BSP, galvanised steel",fitting,pcs
+NW-11835,NP-100-BR,,"Hex nipple male-male 1"" BSP, brass",fitting,pcs
+NW-11842,NP-100-SS,,"Hex nipple male-male 1"" BSP, stainless steel 316",fitting,pcs
+NW-11849,NP-100-GI,,"Hex nipple male-male 1"" BSP, galvanised steel",fitting,pcs
+NW-11856,NP-125-BR,,"Hex nipple male-male 1-1/4"" BSP, brass",fitting,pcs
+NW-11863,NP-125-SS,,"Hex nipple male-male 1-1/4"" BSP, stainless steel 316",fitting,pcs
+NW-11870,NP-125-GI,,"Hex nipple male-male 1-1/4"" BSP, galvanised steel",fitting,pcs
+NW-11877,NP-150-BR,,"Hex nipple male-male 1-1/2"" BSP, brass",fitting,pcs
+NW-11884,NP-150-SS,,"Hex nipple male-male 1-1/2"" BSP, stainless steel 316",fitting,pcs
+NW-11891,NP-150-GI,,"Hex nipple male-male 1-1/2"" BSP, galvanised steel",fitting,pcs
+NW-11898,NP-200-BR,,"Hex nipple male-male 2"" BSP, brass",fitting,pcs
+NW-11905,NP-200-SS,,"Hex nipple male-male 2"" BSP, stainless steel 316",fitting,pcs
+NW-11912,NP-200-GI,,"Hex nipple male-male 2"" BSP, galvanised steel",fitting,pcs
+NW-11919,UN-050-BR,,"Union female-female 1/2"" BSP, brass",fitting,pcs
+NW-11926,UN-050-SS,,"Union female-female 1/2"" BSP, stainless steel 316",fitting,pcs
+NW-11933,UN-075-BR,,"Union female-female 3/4"" BSP, brass",fitting,pcs
+NW-11940,UN-075-SS,,"Union female-female 3/4"" BSP, stainless steel 316",fitting,pcs
+NW-11947,UN-100-BR,,"Union female-female 1"" BSP, brass",fitting,pcs
+NW-11954,UN-100-SS,,"Union female-female 1"" BSP, stainless steel 316",fitting,pcs
+NW-11961,UN-125-BR,,"Union female-female 1-1/4"" BSP, brass",fitting,pcs
+NW-11968,UN-125-SS,,"Union female-female 1-1/4"" BSP, stainless steel 316",fitting,pcs
+NW-11975,UN-150-BR,,"Union female-female 1-1/2"" BSP, brass",fitting,pcs
+NW-11982,UN-150-SS,,"Union female-female 1-1/2"" BSP, stainless steel 316",fitting,pcs
+NW-11989,UN-200-BR,,"Union female-female 2"" BSP, brass",fitting,pcs
+NW-11996,UN-200-SS,,"Union female-female 2"" BSP, stainless steel 316",fitting,pcs
+NW-12003,CP-050-BR,,"Coupling (socket) female-female 1/2"" BSP, brass",fitting,pcs
+NW-12010,CP-050-SS,,"Coupling (socket) female-female 1/2"" BSP, stainless steel 316",fitting,pcs
+NW-12017,CP-075-BR,,"Coupling (socket) female-female 3/4"" BSP, brass",fitting,pcs
+NW-12024,CP-075-SS,,"Coupling (socket) female-female 3/4"" BSP, stainless steel 316",fitting,pcs
+NW-12031,CP-100-BR,,"Coupling (socket) female-female 1"" BSP, brass",fitting,pcs
+NW-12038,CP-100-SS,,"Coupling (socket) female-female 1"" BSP, stainless steel 316",fitting,pcs
+NW-12045,CP-125-BR,,"Coupling (socket) female-female 1-1/4"" BSP, brass",fitting,pcs
+NW-12052,CP-125-SS,,"Coupling (socket) female-female 1-1/4"" BSP, stainless steel 316",fitting,pcs
+NW-12059,CP-150-BR,,"Coupling (socket) female-female 1-1/2"" BSP, brass",fitting,pcs
+NW-12066,CP-150-SS,,"Coupling (socket) female-female 1-1/2"" BSP, stainless steel 316",fitting,pcs
+NW-12073,CP-200-BR,,"Coupling (socket) female-female 2"" BSP, brass",fitting,pcs
+NW-12080,CP-200-SS,,"Coupling (socket) female-female 2"" BSP, stainless steel 316",fitting,pcs

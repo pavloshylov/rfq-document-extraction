@@ -1,0 +1,96 @@
+{
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-5987",
+  "date": "2026-11-19",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "CV-050-BR-16",
+    "description": "Check valve",
+    "qty": 2.0,
+    "unit": "each",
+    "requested_date": "2026-12-26",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "TE 150 BR",
+    "description": "Tee DN40 BR",
+    "qty": 8.0,
+    "unit": "each",
+    "requested_date": "2026-12-27",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "6000-2RS",
+    "description": "Bearing 6000 2RS",
+    "qty": 8.0,
+    "unit": "each",
+    "requested_date": "2026-12-20",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "DIN125-M12-A2",
+    "description": "Flat washer M12 A2-70",
+    "qty": 1.0,
+    "unit": "box of 100",
+    "requested_date": "2026-12-27",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Bearing 6008",
+    "qty": 10.0,
+    "unit": "each",
+    "requested_date": "2026-12-25",
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "6007-2RS",
+    "description": "Ball bearing - spare",
+    "qty": 4.0,
+    "unit": "each",
+    "requested_date": "2026-12-24",
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "10x26x8 ball bearing",
+    "qty": 10.0,
+    "unit": "each",
+    "requested_date": "2026-12-10",
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "DIN933-M10x25-A2",
+    "description": "Hex bolt",
+    "qty": 200.0,
+    "unit": "each",
+    "requested_date": "2026-12-15",
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "62052RS",
+    "description": "Ball bearing (as before)",
+    "qty": 8.0,
+    "unit": "each",
+    "requested_date": "2026-12-22",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 875,
+  "sec": 11.9,
+  "tries": 1
+ }
+}

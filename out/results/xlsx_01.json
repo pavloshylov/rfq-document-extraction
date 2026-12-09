@@ -1,0 +1,677 @@
+{
+ "doc_id": "xlsx_01",
+ "type": "xlsx",
+ "file": "docs/xlsx_01.xlsx",
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-6872",
+  "date": "2026-10-10"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "6303",
+    "description": "Ball bearing - spare",
+    "qty": 6.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10526",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10526",
+      "mpn": "6303",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6010",
+    "qty": 2.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The RFQ line specifies an open deep groove ball bearing 6010 without seals or shields, but multiple variants (open, 2RS, ZZ) are available in the catalog without a specific seal type requested.",
+    "candidates": [
+     {
+      "sku": "NW-10211",
+      "mpn": "6010",
+      "score": 0.981,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10218",
+      "mpn": "6010-2RS",
+      "score": 0.972,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10225",
+      "mpn": "6010-ZZ",
+      "score": 0.968,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10673",
+      "mpn": "6310",
+      "score": 0.234,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10442",
+      "mpn": "6210",
+      "score": 0.234,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6010"
+    },
+    "llm_usage": {
+     "in": 419,
+     "out": 69,
+     "sec": 5.92,
+     "tries": 1
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "TEE-200-GI",
+    "description": "2 inch GI tee",
+    "qty": 20.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11786",
+    "confidence": 0.9173,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11786",
+      "mpn": "TE-200-GI",
+      "score": 0.917,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11681",
+      "mpn": "TE-050-GI",
+      "score": 0.347,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11723",
+      "mpn": "TE-100-GI",
+      "score": 0.338,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11779",
+      "mpn": "TE-200-SS",
+      "score": 0.199,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11674",
+      "mpn": "TE-050-SS",
+      "score": 0.196,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "tee",
+     "size_in": 2.0,
+     "materials": [
+      "GALV"
+     ]
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Non-return valve 1 inch brass PN16",
+    "qty": 5.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11422",
+    "confidence": 0.9654,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11422",
+      "mpn": "CV-100-BR-16",
+      "score": 0.965,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11457",
+      "mpn": "CV-125-BR-16",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11492",
+      "mpn": "CV-150-BR-16",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11352",
+      "mpn": "CV-050-BR-16",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11387",
+      "mpn": "CV-075-BR-16",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "check valve",
+     "size_in": 1.0,
+     "pn": 16,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "3/4\" ball valve PN40",
+    "qty": 12.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11380",
+    "confidence": 0.9701,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11380",
+      "mpn": "BV-075-SS-40",
+      "score": 0.97,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11450",
+      "mpn": "BV-125-SS-40",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11485",
+      "mpn": "BV-150-SS-40",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11366",
+      "mpn": "BV-075-BR-16",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "pn"
+      ]
+     },
+     {
+      "sku": "NW-11345",
+      "mpn": "BV-050-SS-40",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 0.75,
+     "pn": 40
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "DN20 brass union",
+    "qty": 12.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11933",
+    "confidence": 0.9187,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11933",
+      "mpn": "UN-075-BR",
+      "score": 0.919,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11947",
+      "mpn": "UN-100-BR",
+      "score": 0.195,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11961",
+      "mpn": "UN-125-BR",
+      "score": 0.195,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11975",
+      "mpn": "UN-150-BR",
+      "score": 0.194,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11919",
+      "mpn": "UN-050-BR",
+      "score": 0.194,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "union",
+     "size_in": 0.75,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "M6x40 hex bolt 8.8 zinc",
+    "qty": 3.0,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10757",
+    "confidence": 0.9683,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.968,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10715",
+      "mpn": "DIN933-M6x20-8.8Z",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10855",
+      "mpn": "DIN933-M8x40-8.8Z",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10743",
+      "mpn": "DIN933-M6x30-8.8Z",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10701",
+      "mpn": "DIN933-M6x16-8.8Z",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M6",
+     "length": 40,
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 150.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "DIN933-M8x50-A4",
+    "description": "Hex bolt M8x50 A4",
+    "qty": 50.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10883",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10883",
+      "mpn": "DIN933-M8x50-A4",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10820",
+      "mpn": "DIN933-M8x30-A4",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10862",
+      "mpn": "DIN933-M8x40-A4",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10778",
+      "mpn": "DIN933-M8x20-A4",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10799",
+      "mpn": "DIN933-M8x25-A4",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 50,
+     "materials": [
+      "A4"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": "RL7457",
+    "description": "12x37x12 ball bearing",
+    "qty": 10.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10491",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10491",
+      "mpn": "6301-2RS",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10484",
+      "mpn": "6301",
+      "score": 0.966,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10498",
+      "mpn": "6301-ZZ",
+      "score": 0.957,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10379",
+      "mpn": "6207",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "bore": 12,
+     "od": 37,
+     "width": 12
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 481,
+  "extract_out": 134,
+  "extract_sec": 7.63,
+  "extract_tries": 2,
+  "rerank_calls": 1,
+  "rerank_in": 419,
+  "rerank_out": 69,
+  "wall_sec": 7.01
+ }
+}

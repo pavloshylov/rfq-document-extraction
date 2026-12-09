@@ -1,0 +1,114 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD07703",
+  "date": "2026-10-08",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "T-100-GI",
+    "description": "DN25 GI tee",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6405-2RS",
+    "qty": 5,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "DIN933-M8x25-A2",
+    "description": "Hex bolt M8x25 A2-70",
+    "qty": 4,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6405-2RS",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "DIN125-M6-8.8Z",
+    "description": "Washer M6 DIN125 8.8 ZP",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Coupling 1\" stainless",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "6007ZZ",
+    "description": "Bearing 6007 shielded ZZ",
+    "qty": 5,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "CP-220-SS",
+    "description": "CPLG DN50 SS",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Hex bolt M10x60 8.8 zinc",
+    "qty": 9,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": "6202 2Z",
+    "description": "Ball bearing - spare",
+    "qty": 5,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 11,
+    "customer_part_no": "6207-2RS",
+    "description": "Ball bearing - spare",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 964,
+  "sec": 3.66,
+  "tries": 1
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-1966",
+  "date": "2026-10-08",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "RL4122",
+    "description": "Screw hex head DIN933 M8",
+    "qty": 50.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "6306",
+    "description": "Deep groove ball bearing 6306 open",
+    "qty": 6.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "6205-ZZ",
+    "description": "Ball bearing",
+    "qty": 50.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "DN20 brass ball valve PN25",
+    "qty": 1.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "DIN393-M12x80-A2",
+    "description": "M12x80 hex bolt A2-70",
+    "qty": 4.0,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "DIN933-M10x255-8.8\nZ",
+    "description": "hex blt M10x25 zp 8.8",
+    "qty": 4.0,
+    "unit": "box of 100",
+    "requested_date": "2026-11-13",
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "RL2801",
+    "description": "Ball bearing (as before)",
+    "qty": 6.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-13",
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "RL3478",
+    "description": "Ball bearing",
+    "qty": 8.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "RL6571",
+    "description": "Tee 1-1/4\"",
+    "qty": 8.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Ball bearing 6004 open type",
+    "qty": 25.0,
+    "unit": "pcs",
+    "requested_date": "2026-10-31",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 714,
+  "sec": 73.54,
+  "tries": 6
+ }
+}

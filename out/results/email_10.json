@@ -1,0 +1,379 @@
+{
+ "doc_id": "email_10",
+ "type": "email",
+ "file": "docs/email_10.eml",
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-7234",
+  "date": "2026-11-19"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "6208-2RS",
+    "description": "Spare ball bearing",
+    "qty": 4,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10407",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10407",
+      "mpn": "6208-2RS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "45x75x16 2RS",
+    "description": "ball bearing",
+    "qty": 50,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10197",
+    "confidence": 0.9469,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10197",
+      "mpn": "6009-2RS",
+      "score": 0.947,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "seal",
+       "bore",
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "seal",
+       "bore",
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "seal",
+       "bore",
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "seal",
+       "od",
+       "width"
+      ]
+     }
+    ],
+    "parsed": {
+     "bore": 45,
+     "od": 75,
+     "width": 16,
+     "seal": "2RS",
+     "type": "bearing"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "6203-ZZ",
+    "description": "Ball bearing (as before)",
+    "qty": 6,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10309",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10309",
+      "mpn": "6203-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10211",
+      "mpn": "6010",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10043",
+      "mpn": "6002",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "6006ZZ",
+    "description": "Ball bearing 6006 metal shielded",
+    "qty": 20,
+    "unit": "ea",
+    "requested_date": "2026-12-19",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10141",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10141",
+      "mpn": "6006-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10372",
+      "mpn": "6206-ZZ",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10603",
+      "mpn": "6306-ZZ",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10120",
+      "mpn": "6005-ZZ",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10351",
+      "mpn": "6205-ZZ",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6006",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "UN-20-BR",
+    "description": "Union 2\" BRS",
+    "qty": 10,
+    "unit": "ea",
+    "requested_date": "2026-12-16",
+    "notes": "urgent"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11989",
+    "confidence": 0.9251,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11989",
+      "mpn": "UN-200-BR",
+      "score": 0.925,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11996",
+      "mpn": "UN-200-SS",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11919",
+      "mpn": "UN-050-BR",
+      "score": 0.2,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11975",
+      "mpn": "UN-150-BR",
+      "score": 0.198,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11926",
+      "mpn": "UN-050-SS",
+      "score": 0.197,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "union",
+     "size_in": 2.0,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 470,
+  "extract_out": 358,
+  "extract_sec": 8.85,
+  "extract_tries": 1,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.17
+ }
+}

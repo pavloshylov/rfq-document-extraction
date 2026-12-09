@@ -1,0 +1,513 @@
+{
+ "doc_id": "scan_14",
+ "type": "scan",
+ "file": "docs/scan_14.pdf",
+ "extraction": {
+  "customer": "Tessin Pump Works GmbH",
+  "rfq_no": "TPW/2026/4392",
+  "date": "2026-11-15"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "TPW-85752",
+    "description": "Bolt M12",
+    "qty": 250,
+    "unit": "nos",
+    "requested_date": "2026-12-07",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11030",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11023",
+      "mpn": "DIN933-M12x50-A2",
+      "score": 0.919,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11051",
+      "mpn": "DIN933-M12x80-A2",
+      "score": 0.918,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11009",
+      "mpn": "DIN933-M12x40-A2",
+      "score": 0.918,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11037",
+      "mpn": "DIN933-M12x60-A2",
+      "score": 0.918,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M12"
+    }
+   },
+   "qty_base": 250.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Bolt M8 x 40 stainless steel",
+    "qty": 1000,
+    "unit": "nos",
+    "requested_date": "2026-12-09",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer requested a stainless steel M8 x 40 bolt without specifying the stainless steel grade, and since both A2 and A4 grades are available in the catalog, neither can be exclusively selected.",
+    "candidates": [
+     {
+      "sku": "NW-10848",
+      "mpn": "DIN933-M8x40-A2",
+      "score": 0.953,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10862",
+      "mpn": "DIN933-M8x40-A4",
+      "score": 0.948,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10750",
+      "mpn": "DIN933-M6x40-A2",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10932",
+      "mpn": "DIN933-M10x40-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11065",
+      "mpn": "DIN933-M16x40-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 40,
+     "materials": [
+      "STAINLESS"
+     ]
+    },
+    "llm_usage": {
+     "in": 448,
+     "out": 65,
+     "sec": 15.12,
+     "tries": 1
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "TPW-97641",
+    "description": "Ball bearing - spare",
+    "qty": 25,
+    "unit": "nos",
+    "requested_date": "2026-12-03",
+    "notes": "partial delivery OK"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10589",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10589",
+      "mpn": "6306",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 25.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "NP-200-GI",
+    "description": "Hex nipple 2\" galv.",
+    "qty": 50,
+    "unit": "nos",
+    "requested_date": "2026-12-23",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11912",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11912",
+      "mpn": "NP-200-GI",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11807",
+      "mpn": "NP-050-GI",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 2.0,
+     "materials": [
+      "GALV"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "DIN934 M10 A2",
+    "description": "Hex nut",
+    "qty": 6,
+    "unit": "box of 100",
+    "requested_date": "2026-12-12",
+    "notes": "partial delivery OK"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11205",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11205",
+      "mpn": "DIN934-M10-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11121",
+      "mpn": "DIN934-M6-A2",
+      "score": 0.66,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11163",
+      "mpn": "DIN934-M8-A2",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11289",
+      "mpn": "DIN934-M16-A2",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11247",
+      "mpn": "DIN934-M12-A2",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "nut"
+    }
+   },
+   "qty_base": 600.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Bolt M6 x 30 zinc plated 8.8",
+    "qty": 100,
+    "unit": "nos",
+    "requested_date": "2026-12-20",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10743",
+    "confidence": 0.9674,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10743",
+      "mpn": "DIN933-M6x30-8.8Z",
+      "score": 0.967,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10701",
+      "mpn": "DIN933-M6x16-8.8Z",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10715",
+      "mpn": "DIN933-M6x20-8.8Z",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11002",
+      "mpn": "DIN933-M12x30-8.8Z",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M6",
+     "length": 30,
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6207 ZZ",
+    "qty": 6,
+    "unit": "nos",
+    "requested_date": "2026-12-01",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10393",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10393",
+      "mpn": "6207-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10379",
+      "mpn": "6207",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10435",
+      "mpn": "6209-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10351",
+      "mpn": "6205-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10624",
+      "mpn": "6307-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6207",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 542,
+  "extract_sec": 11.92,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 448,
+  "rerank_out": 65,
+  "wall_sec": 15.31
+ }
+}

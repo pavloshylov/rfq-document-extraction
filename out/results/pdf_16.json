@@ -1,0 +1,373 @@
+{
+ "doc_id": "pdf_16",
+ "type": "pdf",
+ "file": "docs/pdf_16.pdf",
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD07097",
+  "date": "2026-11-21"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "6302 ZZ",
+    "description": "Ball bearing",
+    "qty": 20.0,
+    "unit": "pc",
+    "requested_date": "2026-12-24",
+    "notes": "as before"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10519",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10519",
+      "mpn": "6302-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "DIN933M16X60A2",
+    "description": "Hex bolt M16x60 A2",
+    "qty": 50.0,
+    "unit": "pc",
+    "requested_date": "2026-12-08",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11093",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11093",
+      "mpn": "DIN933-M16x60-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11037",
+      "mpn": "DIN933-M12x60-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10974",
+      "mpn": "DIN933-M10x60-A2",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11079",
+      "mpn": "DIN933-M16x50-A2",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11107",
+      "mpn": "DIN933-M16x80-A2",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M16",
+     "length": 60,
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Studding M10 stainless 1m",
+    "qty": 5.0,
+    "unit": "m",
+    "requested_date": "2026-12-05",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11233",
+    "confidence": 0.9157,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11233",
+      "mpn": "DIN975-M10-A2",
+      "score": 0.916,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11275",
+      "mpn": "DIN975-M12-A2",
+      "score": 0.186,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11317",
+      "mpn": "DIN975-M16-A2",
+      "score": 0.186,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10953",
+      "mpn": "DIN933-M10x50-A2",
+      "score": 0.185,
+      "how": "semantic",
+      "conflicts": [
+       "type"
+      ]
+     },
+     {
+      "sku": "NW-11079",
+      "mpn": "DIN933-M16x50-A2",
+      "score": 0.185,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod",
+     "size": "M10",
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "6308-ZZ",
+    "description": "Ball bearing",
+    "qty": 4.0,
+    "unit": "pc",
+    "requested_date": "2026-12-16",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10645",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10645",
+      "mpn": "6308-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex bolt M12x80 zinc plated 8.8",
+    "qty": 1000.0,
+    "unit": "pc",
+    "requested_date": "2026-12-19",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11058",
+    "confidence": 0.9814,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11058",
+      "mpn": "DIN933-M12x80-8.8Z",
+      "score": 0.981,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11114",
+      "mpn": "DIN933-M16x80-8.8Z",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11016",
+      "mpn": "DIN933-M12x40-8.8Z",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M12",
+     "length": 80,
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 509,
+  "extract_sec": 10.17,
+  "extract_tries": 1,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.56
+ }
+}

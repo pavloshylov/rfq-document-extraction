@@ -1,0 +1,516 @@
+{
+ "doc_id": "pdf_02",
+ "type": "pdf",
+ "file": "docs/pdf_02.pdf",
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-740",
+  "date": "2026-10-22"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "DIN152-M16-A2",
+    "description": "Washer M16 DIN125 stainless A2",
+    "qty": 500.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11303",
+    "confidence": 0.939,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.939,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.394,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.389,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.389,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11317",
+      "mpn": "DIN975-M16-A2",
+      "score": 0.354,
+      "how": "fuzzy",
+      "conflicts": [
+       "type",
+       "std"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M16",
+     "std": "125",
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "DIN933-M6x16-8.8Z",
+    "description": "M6x16 hex bolt zinc plated 8.8",
+    "qty": 1.0,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10701",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10701",
+      "mpn": "DIN933-M6x16-8.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10715",
+      "mpn": "DIN933-M6x20-8.8Z",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10743",
+      "mpn": "DIN933-M6x30-8.8Z",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11100",
+      "mpn": "DIN933-M16x60-8.8Z",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M6",
+     "length": 16,
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 250.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "CV100SS40",
+    "description": "Check valve - spare",
+    "qty": 12.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11429",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11429",
+      "mpn": "CV-100-SS-40",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11457",
+      "mpn": "CV-125-BR-16",
+      "score": 0.654,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11422",
+      "mpn": "CV-100-BR-16",
+      "score": 0.654,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11492",
+      "mpn": "CV-150-BR-16",
+      "score": 0.654,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11352",
+      "mpn": "CV-050-BR-16",
+      "score": 0.653,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "check valve"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "6307",
+    "description": "Deep groove ball bearing 6307 open",
+    "qty": 12.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10610",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10610",
+      "mpn": "6307",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10484",
+      "mpn": "6301",
+      "score": 0.24,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.24,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10589",
+      "mpn": "6306",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10631",
+      "mpn": "6308",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6307",
+     "seal": "open"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "DIN933-M6x16-8.8Z",
+    "description": "Hex bolt",
+    "qty": 100.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10701",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10701",
+      "mpn": "DIN933-M6x16-8.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11016",
+      "mpn": "DIN933-M12x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Tapered roller bearing 32008",
+    "qty": 4.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "None of the catalog candidates match the requested tapered roller bearing 32008 as they are all deep groove ball bearings.",
+    "candidates": [
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.641,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    },
+    "llm_usage": {
+     "in": 430,
+     "out": 50,
+     "sec": 4.45,
+     "tries": 1
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "Flat washer M12",
+    "qty": 200.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The RFQ specifies an M12 flat washer, but does not state the material or finish, leaving multiple candidates possible.",
+    "candidates": [
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.961,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11268",
+      "mpn": "DIN125-M12-8.8Z",
+      "score": 0.949,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11226",
+      "mpn": "DIN125-M10-8.8Z",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M12"
+    },
+    "llm_usage": {
+     "in": 416,
+     "out": 49,
+     "sec": 21.66,
+     "tries": 3
+    }
+   },
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 500,
+  "extract_sec": 4.41,
+  "extract_tries": 1,
+  "rerank_calls": 2,
+  "rerank_in": 846,
+  "rerank_out": 99,
+  "wall_sec": 26.65
+ }
+}

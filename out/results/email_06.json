@@ -1,0 +1,660 @@
+{
+ "doc_id": "email_06",
+ "type": "email",
+ "file": "docs/email_06.eml",
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-999",
+  "date": "2026-11-16"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Hex bolt M5x20 A2",
+    "qty": 1.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": null,
+    "confidence": 0.2116,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": "no catalog item fits the line",
+    "candidates": [
+     {
+      "sku": "NW-10708",
+      "mpn": "DIN933-M6x20-A2",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10764",
+      "mpn": "DIN933-M8x20-A2",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11037",
+      "mpn": "DIN933-M12x60-A2",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11023",
+      "mpn": "DIN933-M12x50-A2",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10750",
+      "mpn": "DIN933-M6x40-A2",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M5",
+     "length": 20,
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 1.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "6009",
+    "description": "Ball bearing 6009 open type",
+    "qty": 2.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10190",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10190",
+      "mpn": "6009",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10631",
+      "mpn": "6308",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6009",
+     "seal": "open"
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "NP/100/SS",
+    "description": "1\" stainless hex nipple",
+    "qty": 10.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11842",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11842",
+      "mpn": "NP-100-SS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11863",
+      "mpn": "NP-125-SS",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11884",
+      "mpn": "NP-150-SS",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11800",
+      "mpn": "NP-050-SS",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11856",
+      "mpn": "NP-125-BR",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 1.0,
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6005",
+    "qty": 8.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": "NW-10106",
+    "confidence": 0.8,
+    "method": "llm_rerank",
+    "llm_used": true,
+    "reason": "The RFQ line specifies a deep groove ball bearing 6005 without any seal or shield requirements, which uniquely matches the open bearing NW-10106.",
+    "candidates": [
+     {
+      "sku": "NW-10106",
+      "mpn": "6005",
+      "score": 0.982,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10113",
+      "mpn": "6005-2RS",
+      "score": 0.973,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10120",
+      "mpn": "6005-ZZ",
+      "score": 0.969,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10568",
+      "mpn": "6305",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10337",
+      "mpn": "6205",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6005"
+    },
+    "llm_usage": {
+     "in": 416,
+     "out": 67,
+     "sec": 0.95,
+     "tries": 1
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Screw hex head DIN933 M6x30",
+    "qty": 50.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The description specifies DIN933 M6x30 but does not specify material or property class, leaving multiple stainless steel and zinc plated candidates possible.",
+    "candidates": [
+     {
+      "sku": "NW-10736",
+      "mpn": "DIN933-M6x30-A2",
+      "score": 0.936,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10743",
+      "mpn": "DIN933-M6x30-8.8Z",
+      "score": 0.935,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10806",
+      "mpn": "DIN933-M8x30-A2",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10813",
+      "mpn": "DIN933-M8x30-8.8Z",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10694",
+      "mpn": "DIN933-M6x16-A2",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M6",
+     "length": 30,
+     "std": "933"
+    },
+    "llm_usage": {
+     "in": 443,
+     "out": 55,
+     "sec": 1.23,
+     "tries": 1
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "6304-ZZ",
+    "description": "Ball bearing",
+    "qty": 4.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10561",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10561",
+      "mpn": "6304-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "DIN933-M8x25-A2",
+    "description": "Hex bolts",
+    "qty": 500.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10785",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10785",
+      "mpn": "DIN933-M8x25-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10715",
+      "mpn": "DIN933-M6x20-8.8Z",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "DIN933-M8x30-A2",
+    "description": "Hex bolts",
+    "qty": 500.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10806",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10806",
+      "mpn": "DIN933-M8x30-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10715",
+      "mpn": "DIN933-M6x20-8.8Z",
+      "score": 0.664,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Ball valve 3/4\" stainless steel",
+    "qty": 5.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11380",
+    "confidence": 0.9705,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11380",
+      "mpn": "BV-075-SS-40",
+      "score": 0.971,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11450",
+      "mpn": "BV-125-SS-40",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11485",
+      "mpn": "BV-150-SS-40",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11366",
+      "mpn": "BV-075-BR-16",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11345",
+      "mpn": "BV-050-SS-40",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 0.75,
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 505,
+  "extract_out": 591,
+  "extract_sec": 4.62,
+  "extract_tries": 1,
+  "rerank_calls": 2,
+  "rerank_in": 859,
+  "rerank_out": 122,
+  "wall_sec": 2.46
+ }
+}

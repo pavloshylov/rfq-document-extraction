@@ -1,0 +1,60 @@
+{
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-529",
+  "date": "2026-11-13",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "CP 125 SS",
+    "description": "Coupling - spare",
+    "qty": 100.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "DIN933-M10x25-8.8Z",
+    "description": "Bolt M10 x 25 8.8 ZP",
+    "qty": 5.0,
+    "unit": "box of 100",
+    "requested_date": "2026-12-10",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "NP-050-GI",
+    "description": "Nipple - spare",
+    "qty": 10.0,
+    "unit": "each",
+    "requested_date": "2026-12-02",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "DN15 brass union",
+    "qty": 8.0,
+    "unit": "each",
+    "requested_date": "2026-12-04",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "NP050BR",
+    "description": "Nipple (as before)",
+    "qty": 5.0,
+    "unit": "each",
+    "requested_date": "2026-12-21",
+    "notes": "for planned shutdown"
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 400,
+  "sec": 6.2,
+  "tries": 1
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "doc_id": "pdf_05",
+ "file": "docs/pdf_05.pdf",
+ "type": "pdf",
+ "subtype": "A",
+ "customer": "Copperfield Dairy Ltd",
+ "rfq_no": "CD02294",
+ "date": "2026-10-20",
+ "lines": [
+  {
+   "customer_part_no": "EL90-075-BR",
+   "description": "DN20 BR elbow 90°",
+   "qty": 10,
+   "unit": "pc",
+   "gt_sku": "NW-11562",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 1,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "6001-ZZ",
+   "description": "Spare ball bearing",
+   "qty": 4,
+   "unit": "box of 10",
+   "gt_sku": "NW-10036",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 2,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 40.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "TE 050 BR",
+   "description": "Tee 1/2 inch brass",
+   "qty": 5,
+   "unit": "pc",
+   "gt_sku": "NW-11667",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 3,
+   "notes": "need 3.1 certificate",
+   "requested_date": null,
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "Deep groove ball bearing 6202 rubber sealed",
+   "qty": 6,
+   "unit": "pc",
+   "gt_sku": "NW-10281",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 4,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "Hex bolt M16x50 zinc plated 8.8",
+   "qty": 250,
+   "unit": "pc",
+   "gt_sku": "NW-11086",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 5,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 250.0,
+   "unit_base": "pcs"
+  }
+ ]
+}

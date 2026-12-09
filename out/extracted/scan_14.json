@@ -1,0 +1,78 @@
+{
+ "extraction": {
+  "customer": "Tessin Pump Works GmbH",
+  "rfq_no": "TPW/2026/4392",
+  "date": "2026-11-15",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "TPW-85752",
+    "description": "Bolt M12",
+    "qty": 250,
+    "unit": "nos",
+    "requested_date": "2026-12-07",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Bolt M8 x 40 stainless steel",
+    "qty": 1000,
+    "unit": "nos",
+    "requested_date": "2026-12-09",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "TPW-97641",
+    "description": "Ball bearing - spare",
+    "qty": 25,
+    "unit": "nos",
+    "requested_date": "2026-12-03",
+    "notes": "partial delivery OK"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "NP-200-GI",
+    "description": "Hex nipple 2\" galv.",
+    "qty": 50,
+    "unit": "nos",
+    "requested_date": "2026-12-23",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "DIN934 M10 A2",
+    "description": "Hex nut",
+    "qty": 6,
+    "unit": "box of 100",
+    "requested_date": "2026-12-12",
+    "notes": "partial delivery OK"
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Bolt M6 x 30 zinc plated 8.8",
+    "qty": 100,
+    "unit": "nos",
+    "requested_date": "2026-12-20",
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6207 ZZ",
+    "qty": 6,
+    "unit": "nos",
+    "requested_date": "2026-12-01",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 542,
+  "sec": 11.92,
+  "tries": 1
+ }
+}

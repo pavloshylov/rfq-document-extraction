@@ -1,0 +1,114 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-5553",
+  "date": "2026-11-06",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "CP-100-S",
+    "description": "Coupling 1 inch SS",
+    "qty": 4.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "te-150-br",
+    "description": "Tee (as before)",
+    "qty": 100.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "CV 200 SS 40",
+    "description": "Spare check valve",
+    "qty": 4.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Cable gland PG16",
+    "qty": 2.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Ball bearing 6202 rubber sealed",
+    "qty": 2.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "DIN975-M8-A2",
+    "description": "Spare threaded rod",
+    "qty": 10.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "6010",
+    "description": "Ball bearing 6010 open type",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6300 sealed 2RS",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "EL90-705-BR",
+    "description": "elb 90° 3/4\" brs",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "for planned shutdown"
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Studding M10  1m",
+    "qty": 5.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 11,
+    "customer_part_no": null,
+    "description": "Ball valve 1/2\" BR",
+    "qty": 6.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 478,
+  "out": 133,
+  "sec": 0.99,
+  "tries": 1
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "doc_id": "pdf_16",
+ "file": "docs/pdf_16.pdf",
+ "type": "pdf",
+ "subtype": "D",
+ "customer": "Copperfield Dairy Ltd",
+ "rfq_no": "CD07097",
+ "date": "2026-11-21",
+ "lines": [
+  {
+   "customer_part_no": "6302 ZZ",
+   "description": "Ball bearing (as before)",
+   "qty": 20,
+   "unit": "pc",
+   "gt_sku": "NW-10519",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 1,
+   "notes": null,
+   "requested_date": "2026-12-24",
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "DIN933M16X60A2",
+   "description": "Hex bolt M16x60 A2",
+   "qty": 50,
+   "unit": "pc",
+   "gt_sku": "NW-11093",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 2,
+   "notes": null,
+   "requested_date": "2026-12-08",
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "Studding M10 stainless 1m",
+   "qty": 5,
+   "unit": "m",
+   "gt_sku": "NW-11233",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 3,
+   "notes": null,
+   "requested_date": "2026-12-05",
+   "qty_base": 5.0,
+   "unit_base": "m"
+  },
+  {
+   "customer_part_no": "6308-ZZ",
+   "description": "Ball bearing",
+   "qty": 4,
+   "unit": "pc",
+   "gt_sku": "NW-10645",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 4,
+   "notes": null,
+   "requested_date": "2026-12-16",
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "Hex bolt M12x80 zinc plated 8.8",
+   "qty": 1000,
+   "unit": "pc",
+   "gt_sku": "NW-11058",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 5,
+   "notes": null,
+   "requested_date": "2026-12-19",
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  }
+ ]
+}

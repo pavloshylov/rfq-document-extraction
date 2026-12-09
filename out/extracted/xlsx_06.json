@@ -1,0 +1,87 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD09684",
+  "date": "2026-11-20",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Check valve DN50 inox 40 bar",
+    "qty": 12.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "DIN933-M8x40-A2",
+    "description": "Bolt M8 x 40 stainless A2",
+    "qty": 7.0,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "BV-150-SS-40",
+    "description": "Ball valve - spare",
+    "qty": 3.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "DIN933-M8x05-A2",
+    "description": "Screw hex head DIN933 M8x50 stnl A2",
+    "qty": 250.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "40x68x15 ball bearing",
+    "qty": 12.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "un-075-br",
+    "description": "Union",
+    "qty": 10.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "Check valve 3/4\" stainless 316 PN40",
+    "qty": 10.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "6009-2RS",
+    "description": "Ball bearing - spare",
+    "qty": 2.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 492,
+  "out": 131,
+  "sec": 5.89,
+  "tries": 1
+ }
+}

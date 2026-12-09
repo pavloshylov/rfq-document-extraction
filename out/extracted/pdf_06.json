@@ -1,0 +1,96 @@
+{
+ "extraction": {
+  "customer": "Harbor Mechanical Ltd",
+  "rfq_no": "HM-26-4738",
+  "date": "2026-10-06",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Non-return valve 3/4 inch SS316 PN40",
+    "qty": 20,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "CV-150-BR-16",
+    "description": "Non-return valve DN40 brass PN16",
+    "qty": 6,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6008 ZZ",
+    "qty": 6,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "B-150-SS-40",
+    "description": "1-1/2\" SS316 BLL VLV PN40",
+    "qty": 4,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "1/2\" BR coupling",
+    "qty": 100,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "HM-4078",
+    "description": "30x55x13 ball bearing",
+    "qty": 5,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "Safety gloves size 9 (pair)",
+    "qty": 20,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "20x52x15 shielded ZZ ball bearing",
+    "qty": 2,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": "for planned shutdown"
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Studding M10 1m",
+    "qty": 60,
+    "unit": "ft",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 794,
+  "sec": 12.25,
+  "tries": 1
+ }
+}

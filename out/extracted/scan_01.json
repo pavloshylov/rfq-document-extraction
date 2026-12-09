@@ -1,0 +1,60 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-9348",
+  "date": "2026-11-18",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "DIN933-M8x5-A2",
+    "description": "Hex bolt M8x50 A2",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Hex bolt M8x40 stainless A4",
+    "qty": 5,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "6210-ZZZ",
+    "description": "BRG 6210 metal shielded",
+    "qty": 25,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6204",
+    "description": "Ball bearing 6204 open type",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": "2026-12-09",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "EL90-200-BR",
+    "description": "2 inch BR elbow 90°",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   }
+  ]
+ },
+ "usage": {
+  "in": 1342,
+  "out": 492,
+  "sec": 6.68,
+  "tries": 1
+ }
+}

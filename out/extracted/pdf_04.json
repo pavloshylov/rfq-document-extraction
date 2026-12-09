@@ -1,0 +1,60 @@
+{
+ "extraction": {
+  "customer": "Harbor Mechanical Ltd",
+  "rfq_no": "HM-26-3774",
+  "date": "2026-11-02",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "DIN975-M8-4.8Z",
+    "description": "Threaded rod M8 4.8 zinc",
+    "qty": 30,
+    "unit": "m",
+    "requested_date": "2026-12-03",
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "V-belt SPB 2240",
+    "description": null,
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "HM-1976",
+    "description": "Hex bolt",
+    "qty": 200,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6007-zz",
+    "description": "Bearing 6007 shielded ZZ",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "CP-125-SSS",
+    "description": "1-1/4\" SS316 CPLG",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 371,
+  "sec": 8.74,
+  "tries": 1
+ }
+}

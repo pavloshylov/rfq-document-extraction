@@ -1,0 +1,829 @@
+{
+ "doc_id": "pdf_07",
+ "type": "pdf",
+ "file": "docs/pdf_07.pdf",
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD07703",
+  "date": "2026-10-08"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "T-100-GI",
+    "description": "DN25 GI tee",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11723",
+    "confidence": 0.9024,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11723",
+      "mpn": "TE-100-GI",
+      "score": 0.902,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11737",
+      "mpn": "TE-125-SS",
+      "score": 0.189,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11758",
+      "mpn": "TE-150-SS",
+      "score": 0.189,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11674",
+      "mpn": "TE-050-SS",
+      "score": 0.188,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11695",
+      "mpn": "TE-075-SS",
+      "score": 0.188,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "tee",
+     "size_in": 1.0,
+     "materials": [
+      "GALV"
+     ]
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6405-2RS",
+    "qty": 5,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The requested bearing 6405-2RS does not match any of the available catalog candidates, which are for different part numbers.",
+    "candidates": [
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.985,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10428",
+      "mpn": "6209-2RS",
+      "score": 0.983,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.983,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10407",
+      "mpn": "6208-2RS",
+      "score": 0.983,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10113",
+      "mpn": "6005-2RS",
+      "score": 0.983,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "seal": "2RS"
+    },
+    "llm_usage": {
+     "in": 454,
+     "out": 52,
+     "sec": 16.59,
+     "tries": 4
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "DIN933-M8x25-A2",
+    "description": "Hex bolt M8x25 A2-70",
+    "qty": 4,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10785",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10785",
+      "mpn": "DIN933-M8x25-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10729",
+      "mpn": "DIN933-M6x25-8.8Z",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-10792",
+      "mpn": "DIN933-M8x25-8.8Z",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-10701",
+      "mpn": "DIN933-M6x16-8.8Z",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 25,
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6405-2RS",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The requested bearing 6405-2RS is not present in the provided catalog candidates.",
+    "candidates": [
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.985,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10428",
+      "mpn": "6209-2RS",
+      "score": 0.983,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.983,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10407",
+      "mpn": "6208-2RS",
+      "score": 0.983,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10113",
+      "mpn": "6005-2RS",
+      "score": 0.983,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "seal": "2RS"
+    },
+    "llm_usage": {
+     "in": 454,
+     "out": 44,
+     "sec": 28.47,
+     "tries": 4
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "DIN125-M6-8.8Z",
+    "description": "Washer M6 DIN125 8.8 ZP",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11142",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11142",
+      "mpn": "DIN125-M6-8.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11184",
+      "mpn": "DIN125-M8-8.8Z",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11310",
+      "mpn": "DIN125-M16-8.8Z",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11226",
+      "mpn": "DIN125-M10-8.8Z",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M6",
+     "std": "125",
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Coupling 1\" stainless",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-12038",
+    "confidence": 0.9503,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-12038",
+      "mpn": "CP-100-SS",
+      "score": 0.95,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12052",
+      "mpn": "CP-125-SS",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12066",
+      "mpn": "CP-150-SS",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12010",
+      "mpn": "CP-050-SS",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12024",
+      "mpn": "CP-075-SS",
+      "score": 0.208,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "coupling",
+     "size_in": 1.0,
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "6007ZZ",
+    "description": "Bearing 6007 shielded ZZ",
+    "qty": 5,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10162",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10162",
+      "mpn": "6007-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10624",
+      "mpn": "6307-ZZ",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10393",
+      "mpn": "6207-ZZ",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10036",
+      "mpn": "6001-ZZ",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10057",
+      "mpn": "6002-ZZ",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6007",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "CP-220-SS",
+    "description": "CPLG DN50 SS",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-12080",
+    "confidence": 0.8965,
+    "method": "llm_rerank",
+    "llm_used": true,
+    "reason": "Candidate NW-12080 matches the part number CP-200-SS and the exact specifications of a DN50 (2 inch) stainless steel coupling.",
+    "candidates": [
+     {
+      "sku": "NW-12080",
+      "mpn": "CP-200-SS",
+      "score": 0.843,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11408",
+      "mpn": "BV-100-BR-25",
+      "score": 0.158,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11513",
+      "mpn": "BV-200-BR-25",
+      "score": 0.156,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11338",
+      "mpn": "BV-050-BR-25",
+      "score": 0.156,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11415",
+      "mpn": "BV-100-SS-40",
+      "score": 0.155,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "coupling",
+     "size_in": 2.0,
+     "materials": [
+      "STAINLESS"
+     ]
+    },
+    "llm_usage": {
+     "in": 396,
+     "out": 67,
+     "sec": 0.7,
+     "tries": 1
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Hex bolt M10x60 8.8 zinc",
+    "qty": 9,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10981",
+    "confidence": 0.9738,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10981",
+      "mpn": "DIN933-M10x60-8.8Z",
+      "score": 0.974,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11100",
+      "mpn": "DIN933-M16x60-8.8Z",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11114",
+      "mpn": "DIN933-M16x80-8.8Z",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11086",
+      "mpn": "DIN933-M16x50-8.8Z",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 60,
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 450.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 10,
+    "customer_part_no": "6202 2Z",
+    "description": "Ball bearing - spare",
+    "qty": 5,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10288",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10288",
+      "mpn": "6202-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 11,
+    "customer_part_no": "6207-2RS",
+    "description": "Ball bearing - spare",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10386",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10386",
+      "mpn": "6207-2RS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.658,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 964,
+  "extract_sec": 3.66,
+  "extract_tries": 1,
+  "rerank_calls": 3,
+  "rerank_in": 1304,
+  "rerank_out": 163,
+  "wall_sec": 46.25
+ }
+}

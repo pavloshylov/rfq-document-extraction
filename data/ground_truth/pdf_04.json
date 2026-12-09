@@ -1,0 +1,81 @@
+{
+ "doc_id": "pdf_04",
+ "file": "docs/pdf_04.pdf",
+ "type": "pdf",
+ "subtype": "D",
+ "customer": "Harbor Mechanical Ltd",
+ "rfq_no": "HM-26-3774",
+ "date": "2026-11-02",
+ "lines": [
+  {
+   "customer_part_no": "DIN975-M8-4.8Z",
+   "description": "Threaded rod M8 4.8 zinc, 1 m",
+   "qty": 30,
+   "unit": "m",
+   "gt_sku": "NW-11198",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 1,
+   "notes": "ship with order 4471",
+   "requested_date": "2026-12-03",
+   "qty_base": 30.0,
+   "unit_base": "m"
+  },
+  {
+   "customer_part_no": "",
+   "description": "V-belt SPB 2240",
+   "qty": 10,
+   "unit": "pcs",
+   "gt_sku": null,
+   "difficulty": "not_in_catalog",
+   "ambiguous": false,
+   "line_no": 2,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "HM-1976",
+   "description": "Hex bolt",
+   "qty": 200,
+   "unit": "pcs",
+   "gt_sku": "NW-10862",
+   "difficulty": "xref",
+   "ambiguous": false,
+   "line_no": 3,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "6007-zz",
+   "description": "Bearing 6007 shielded ZZ",
+   "qty": 12,
+   "unit": "pcs",
+   "gt_sku": "NW-10162",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 4,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "CP-125-SSS",
+   "description": "1-1/4\" SS316 CPLG",
+   "qty": 4,
+   "unit": "pcs",
+   "gt_sku": "NW-12052",
+   "difficulty": "typo_abbrev",
+   "ambiguous": false,
+   "line_no": 5,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  }
+ ]
+}

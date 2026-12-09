@@ -1,0 +1,114 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD05537",
+  "date": "2026-10-27",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "CV-125-SS-40",
+    "description": "Check valve 1-1/4\" stainless 40 bar",
+    "qty": 5,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "DIN933-M6x25-A2",
+    "description": "M6x25 hex bolt A2",
+    "qty": 8,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "NP-125-SS",
+    "description": "Hex nipple DN32 stainless",
+    "qty": 10,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": "urgent"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "DIN975-M12-A2",
+    "description": "Threaded rod M12 A2, 1 m",
+    "qty": 30,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "DIN125 M16 8.8Z",
+    "description": "Flat washer M16 8.8 ZP",
+    "qty": 6,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "1\" BR elbow 90°",
+    "qty": 10,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "6205-2RS",
+    "description": "Deep groove ball bearing 6205 sealed 2RS",
+    "qty": 25,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "DIN934-M8-A2",
+    "description": "Hex nut - spare",
+    "qty": 100,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6303 rubber sealed",
+    "qty": 2,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Needle roller bearing NA4905",
+    "qty": 2,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 11,
+    "customer_part_no": null,
+    "description": "Screw hex head DIN933 M12x50 A2-70",
+    "qty": 100,
+    "unit": "nos",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 992,
+  "sec": 11.66,
+  "tries": 1
+ }
+}

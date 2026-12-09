@@ -1,0 +1,790 @@
+{
+ "doc_id": "csv_04",
+ "type": "csv",
+ "file": "docs/csv_04.csv",
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-5553",
+  "date": "2026-11-06"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "CP-100-S",
+    "description": "Coupling 1 inch SS",
+    "qty": 4.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-12038",
+    "confidence": 0.9171,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-12038",
+      "mpn": "CP-100-SS",
+      "score": 0.917,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12031",
+      "mpn": "CP-100-BR",
+      "score": 0.198,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-12045",
+      "mpn": "CP-125-BR",
+      "score": 0.197,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-12059",
+      "mpn": "CP-150-BR",
+      "score": 0.196,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-12003",
+      "mpn": "CP-050-BR",
+      "score": 0.196,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "coupling",
+     "size_in": 1.0,
+     "materials": [
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "te-150-br",
+    "description": "Tee (as before)",
+    "qty": 100.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11751",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11751",
+      "mpn": "TE-150-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11758",
+      "mpn": "TE-150-SS",
+      "score": 0.639,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11737",
+      "mpn": "TE-125-SS",
+      "score": 0.639,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11674",
+      "mpn": "TE-050-SS",
+      "score": 0.637,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11730",
+      "mpn": "TE-125-BR",
+      "score": 0.636,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "tee"
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "CV 200 SS 40",
+    "description": "Spare check valve",
+    "qty": 4.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11534",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11534",
+      "mpn": "CV-200-SS-40",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11359",
+      "mpn": "CV-050-SS-40",
+      "score": 0.652,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11429",
+      "mpn": "CV-100-SS-40",
+      "score": 0.651,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11394",
+      "mpn": "CV-075-SS-40",
+      "score": 0.651,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11464",
+      "mpn": "CV-125-SS-40",
+      "score": 0.651,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "check valve"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Cable gland PG16",
+    "qty": 2.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.2091,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": "no catalog item fits the line",
+    "candidates": [
+     {
+      "sku": "NW-11849",
+      "mpn": "NP-100-GI",
+      "score": 0.298,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11912",
+      "mpn": "NP-200-GI",
+      "score": 0.298,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11807",
+      "mpn": "NP-050-GI",
+      "score": 0.297,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11870",
+      "mpn": "NP-125-GI",
+      "score": 0.297,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11828",
+      "mpn": "NP-075-GI",
+      "score": 0.297,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {}
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Ball bearing 6202 rubber sealed",
+    "qty": 2.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10281",
+    "confidence": 0.9649,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10281",
+      "mpn": "6202-2RS",
+      "score": 0.965,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10386",
+      "mpn": "6207-2RS",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10260",
+      "mpn": "6201-2RS",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6202",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "DIN975-M8-A2",
+    "description": "Spare threaded rod",
+    "qty": 10.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11191",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11191",
+      "mpn": "DIN975-M8-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11149",
+      "mpn": "DIN975-M6-A2",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11324",
+      "mpn": "DIN975-M16-4.8Z",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "6010",
+    "description": "Ball bearing 6010 open type",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10211",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10211",
+      "mpn": "6010",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10442",
+      "mpn": "6210",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10673",
+      "mpn": "6310",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6010",
+     "seal": "open"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6300 sealed 2RS",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10470",
+    "confidence": 0.9858,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10470",
+      "mpn": "6300-2RS",
+      "score": 0.986,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.45,
+      "how": "exact",
+      "conflicts": [
+       "seal"
+      ]
+     },
+     {
+      "sku": "NW-10659",
+      "mpn": "6309-2RS",
+      "score": 0.24,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10554",
+      "mpn": "6304-2RS",
+      "score": 0.238,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10575",
+      "mpn": "6305-2RS",
+      "score": 0.238,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6300",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": "EL90-705-BR",
+    "description": "elb 90° 3/4\" brs",
+    "qty": 10.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "for planned shutdown"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11562",
+    "confidence": 0.8906,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11562",
+      "mpn": "EL90-075-BR",
+      "score": 0.891,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11541",
+      "mpn": "EL90-050-BR",
+      "score": 0.355,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11604",
+      "mpn": "EL90-125-BR",
+      "score": 0.179,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11576",
+      "mpn": "EL90-075-GI",
+      "score": 0.179,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11625",
+      "mpn": "EL90-150-BR",
+      "score": 0.177,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 0.75,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Studding M10  1m",
+    "qty": 5.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer requested a 1m M10 studding without specifying material or grade, making multiple threaded rod candidates possible.",
+    "candidates": [
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.886,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11233",
+      "mpn": "DIN975-M10-A2",
+      "score": 0.886,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10960",
+      "mpn": "DIN933-M10x50-8.8Z",
+      "score": 0.165,
+      "how": "semantic",
+      "conflicts": [
+       "type"
+      ]
+     },
+     {
+      "sku": "NW-11086",
+      "mpn": "DIN933-M16x50-8.8Z",
+      "score": 0.165,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10967",
+      "mpn": "DIN933-M10x50-A4",
+      "score": 0.164,
+      "how": "semantic",
+      "conflicts": [
+       "type"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod",
+     "size": "M10"
+    },
+    "llm_usage": {
+     "in": 447,
+     "out": 49,
+     "sec": 1.14,
+     "tries": 1
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 11,
+    "customer_part_no": null,
+    "description": "Ball valve 1/2\" BR",
+    "qty": 6.0,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The RFQ specifies a 1/2\" brass ball valve but does not state the pressure rating (PN16 or PN25), leaving multiple valid candidates.",
+    "candidates": [
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.968,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11338",
+      "mpn": "BV-050-BR-25",
+      "score": 0.967,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11471",
+      "mpn": "BV-150-BR-16",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11478",
+      "mpn": "BV-150-BR-25",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11436",
+      "mpn": "BV-125-BR-16",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 0.5,
+     "materials": [
+      "BRASS"
+     ]
+    },
+    "llm_usage": {
+     "in": 403,
+     "out": 58,
+     "sec": 7.83,
+     "tries": 1
+    }
+   },
+   "qty_base": 6.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 478,
+  "extract_out": 133,
+  "extract_sec": 0.99,
+  "extract_tries": 1,
+  "rerank_calls": 2,
+  "rerank_in": 850,
+  "rerank_out": 107,
+  "wall_sec": 9.33
+ }
+}

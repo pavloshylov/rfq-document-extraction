@@ -1,0 +1,69 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-8010",
+  "date": "2026-11-15",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "6302-ZZ",
+    "description": "Ball bearing 6302 shielded ZZ",
+    "qty": 1,
+    "unit": "box of 10",
+    "requested_date": "2026-12-21",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Ball bearing 6207 shielded ZZ",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-12-19",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "CV-200-BR-26",
+    "description": "Check valve DN50 BR PN16",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-12-24",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6003 open",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": "2026-12-14",
+    "notes": "urgent"
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex bolt M10x30 A2",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": "2026-12-21",
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "1\" coupling",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": "2026-11-25",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 548,
+  "out": 453,
+  "sec": 1.4,
+  "tries": 1
+ }
+}

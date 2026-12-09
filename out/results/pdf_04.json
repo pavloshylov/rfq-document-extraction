@@ -1,0 +1,373 @@
+{
+ "doc_id": "pdf_04",
+ "type": "pdf",
+ "file": "docs/pdf_04.pdf",
+ "extraction": {
+  "customer": "Harbor Mechanical Ltd",
+  "rfq_no": "HM-26-3774",
+  "date": "2026-11-02"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "DIN975-M8-4.8Z",
+    "description": "Threaded rod M8 4.8 zinc",
+    "qty": 30,
+    "unit": "m",
+    "requested_date": "2026-12-03",
+    "notes": "ship with order 4471"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11198",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11198",
+      "mpn": "DIN975-M8-4.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11156",
+      "mpn": "DIN975-M6-4.8Z",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11324",
+      "mpn": "DIN975-M16-4.8Z",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod",
+     "size": "M8",
+     "materials": [
+      "4.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 30.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "V-belt SPB 2240",
+    "description": null,
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.2171,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The catalog does not contain a V-belt matching the requested part number SPB 2240.",
+    "candidates": [
+     {
+      "sku": "NW-11401",
+      "mpn": "BV-100-BR-16",
+      "score": 0.309,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.308,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11471",
+      "mpn": "BV-150-BR-16",
+      "score": 0.307,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11436",
+      "mpn": "BV-125-BR-16",
+      "score": 0.307,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11506",
+      "mpn": "BV-200-BR-16",
+      "score": 0.307,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {},
+    "llm_usage": {
+     "in": 398,
+     "out": 46,
+     "sec": 3.29,
+     "tries": 2
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "HM-1976",
+    "description": "Hex bolt",
+    "qty": 200,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10862",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10862",
+      "mpn": "DIN933-M8x40-A4",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11016",
+      "mpn": "DIN933-M12x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "6007-zz",
+    "description": "Bearing 6007 shielded ZZ",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10162",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10162",
+      "mpn": "6007-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10624",
+      "mpn": "6307-ZZ",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10393",
+      "mpn": "6207-ZZ",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10036",
+      "mpn": "6001-ZZ",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10057",
+      "mpn": "6002-ZZ",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6007",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "CP-125-SSS",
+    "description": "1-1/4\" SS316 CPLG",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer part number CP-125-SSS and description SS316 CPLG indicate stainless steel 316, but none of the candidates match the exact part number or material suffix.",
+    "candidates": [
+     {
+      "sku": "NW-12052",
+      "mpn": "CP-125-SS",
+      "score": 0.905,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12045",
+      "mpn": "CP-125-BR",
+      "score": 0.894,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11863",
+      "mpn": "NP-125-SS",
+      "score": 0.332,
+      "how": "fuzzy",
+      "conflicts": [
+       "type"
+      ]
+     },
+     {
+      "sku": "NW-12066",
+      "mpn": "CP-150-SS",
+      "score": 0.331,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11443",
+      "mpn": "BV-125-BR-25",
+      "score": 0.183,
+      "how": "semantic",
+      "conflicts": [
+       "type"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "coupling",
+     "size_in": 1.25
+    },
+    "llm_usage": {
+     "in": 409,
+     "out": 66,
+     "sec": 1.71,
+     "tries": 1
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 371,
+  "extract_sec": 8.74,
+  "extract_tries": 1,
+  "rerank_calls": 2,
+  "rerank_in": 807,
+  "rerank_out": 112,
+  "wall_sec": 5.29
+ }
+}

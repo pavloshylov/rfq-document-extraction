@@ -1,0 +1,639 @@
+{
+ "doc_id": "pdf_12",
+ "type": "pdf",
+ "file": "docs/pdf_12.pdf",
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-8380",
+  "date": "2026-11-11"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "UN-2000-BR",
+    "description": "DN50 brs union",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": "2026-11-25",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11989",
+    "confidence": 0.9027,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11989",
+      "mpn": "UN-200-BR",
+      "score": 0.903,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11947",
+      "mpn": "UN-100-BR",
+      "score": 0.333,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11919",
+      "mpn": "UN-050-BR",
+      "score": 0.33,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.319,
+      "how": "fuzzy",
+      "conflicts": [
+       "type"
+      ]
+     },
+     {
+      "sku": "NW-11982",
+      "mpn": "UN-150-SS",
+      "score": 0.172,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "union",
+     "size_in": 2.0,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "EL90-150-BR",
+    "description": "Elbow",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-11-29",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11625",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11625",
+      "mpn": "EL90-150-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11618",
+      "mpn": "EL90-125-GI",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11555",
+      "mpn": "EL90-050-GI",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11576",
+      "mpn": "EL90-075-GI",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11611",
+      "mpn": "EL90-125-SS",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "elbow"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "1-1/2 inch ball valve 25 bar",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": "2026-12-07",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11478",
+    "confidence": 0.951,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11478",
+      "mpn": "BV-150-BR-25",
+      "score": 0.951,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11338",
+      "mpn": "BV-050-BR-25",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11443",
+      "mpn": "BV-125-BR-25",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11408",
+      "mpn": "BV-100-BR-25",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11471",
+      "mpn": "BV-150-BR-16",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "pn"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 1.5,
+     "pn": 25
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "6303",
+    "description": "Ball bearings",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": "2026-11-27",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10526",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10526",
+      "mpn": "6303",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "6002-ZZ",
+    "description": "Ball bearings",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": "2026-11-27",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10057",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10057",
+      "mpn": "6002-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.67,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.669,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "bearing"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "NPP-150-GI",
+    "description": "1-1/2\" GI hex nipple",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": "2026-12-11",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11891",
+    "confidence": 0.9466,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11891",
+      "mpn": "NP-150-GI",
+      "score": 0.947,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11807",
+      "mpn": "NP-050-GI",
+      "score": 0.385,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11849",
+      "mpn": "NP-100-GI",
+      "score": 0.384,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11870",
+      "mpn": "NP-125-GI",
+      "score": 0.384,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 1.5,
+     "materials": [
+      "GALV"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "6003-ZZ",
+    "description": "Ball bearing 6003 shielded ZZ",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": "2026-11-28",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10078",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10078",
+      "mpn": "6003-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10057",
+      "mpn": "6002-ZZ",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10540",
+      "mpn": "6303-ZZ",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10141",
+      "mpn": "6006-ZZ",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10036",
+      "mpn": "6001-ZZ",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6003",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "UN-125-BR",
+    "description": "Union",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": "2026-11-26",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11961",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11961",
+      "mpn": "UN-125-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11947",
+      "mpn": "UN-100-BR",
+      "score": 0.635,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11975",
+      "mpn": "UN-150-BR",
+      "score": 0.631,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11919",
+      "mpn": "UN-050-BR",
+      "score": 0.631,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11989",
+      "mpn": "UN-200-BR",
+      "score": 0.63,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "union"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Threaded rod M16 zinc plated, 1 m",
+    "qty": 30,
+    "unit": "m",
+    "requested_date": "2026-12-15",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11324",
+    "confidence": 0.9819,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11324",
+      "mpn": "DIN975-M16-4.8Z",
+      "score": 0.982,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.233,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11156",
+      "mpn": "DIN975-M6-4.8Z",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11198",
+      "mpn": "DIN975-M8-4.8Z",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod",
+     "size": "M16",
+     "materials": [
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 30.0,
+   "unit_base": "m"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 843,
+  "extract_sec": 5.79,
+  "extract_tries": 2,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.75
+ }
+}

@@ -1,0 +1,759 @@
+{
+ "doc_id": "csv_07",
+ "type": "csv",
+ "file": "docs/csv_07.csv",
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-6846",
+  "date": "2026-10-23"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Coupling 1-1/4\"",
+    "qty": 12.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer requested a 1-1/4\" coupling without specifying the material, leaving multiple plausible candidates in brass and stainless steel.",
+    "candidates": [
+     {
+      "sku": "NW-12045",
+      "mpn": "CP-125-BR",
+      "score": 0.933,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12052",
+      "mpn": "CP-125-SS",
+      "score": 0.923,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12031",
+      "mpn": "CP-100-BR",
+      "score": 0.2,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12059",
+      "mpn": "CP-150-BR",
+      "score": 0.198,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-12017",
+      "mpn": "CP-075-BR",
+      "score": 0.198,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "coupling",
+     "size_in": 1.25
+    },
+    "llm_usage": {
+     "in": 382,
+     "out": 51,
+     "sec": 7.44,
+     "tries": 1
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "DIN975M124.8Z",
+    "description": "Threaded rod (as before)",
+    "qty": 15.0,
+    "unit": "ft",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11282",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.661,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11324",
+      "mpn": "DIN975-M16-4.8Z",
+      "score": 0.66,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11198",
+      "mpn": "DIN975-M8-4.8Z",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11156",
+      "mpn": "DIN975-M6-4.8Z",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod"
+    }
+   },
+   "qty_base": 4.572,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "17x40x12 ZZ ball bearing",
+    "qty": 10.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10309",
+    "confidence": 0.9722,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10309",
+      "mpn": "6203-ZZ",
+      "score": 0.972,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10393",
+      "mpn": "6207-ZZ",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10330",
+      "mpn": "6204-ZZ",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10540",
+      "mpn": "6303-ZZ",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10267",
+      "mpn": "6201-ZZ",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "bore": 17,
+     "od": 40,
+     "width": 12,
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "DIN933-M8x23-8.8Z",
+    "description": "Screw hex head DIN933 M8x20 ZP 8.8",
+    "qty": 1000.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": "need 3.1 certificate"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10771",
+    "confidence": 0.9262,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10771",
+      "mpn": "DIN933-M8x20-8.8Z",
+      "score": 0.926,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10813",
+      "mpn": "DIN933-M8x30-8.8Z",
+      "score": 0.387,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10834",
+      "mpn": "DIN933-M8x35-8.8Z",
+      "score": 0.387,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10792",
+      "mpn": "DIN933-M8x25-8.8Z",
+      "score": 0.387,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10715",
+      "mpn": "DIN933-M6x20-8.8Z",
+      "score": 0.373,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 20,
+     "std": "933",
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Gear oil ISO VG 220, 20 l drum",
+    "qty": 1.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.217,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "None of the catalog candidates match gear oil ISO VG 220, as all available products are stainless steel hex nuts.",
+    "candidates": [
+     {
+      "sku": "NW-11205",
+      "mpn": "DIN934-M10-A2",
+      "score": 0.309,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11163",
+      "mpn": "DIN934-M8-A2",
+      "score": 0.308,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11247",
+      "mpn": "DIN934-M12-A2",
+      "score": 0.308,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11289",
+      "mpn": "DIN934-M16-A2",
+      "score": 0.307,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11121",
+      "mpn": "DIN934-M6-A2",
+      "score": 0.306,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {},
+    "llm_usage": {
+     "in": 420,
+     "out": 49,
+     "sec": 8.13,
+     "tries": 1
+    }
+   },
+   "qty_base": 1.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "M10x30 hex bolt A4",
+    "qty": 200.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10925",
+    "confidence": 0.9594,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10925",
+      "mpn": "DIN933-M10x30-A4",
+      "score": 0.959,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10967",
+      "mpn": "DIN933-M10x50-A4",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10946",
+      "mpn": "DIN933-M10x40-A4",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10988",
+      "mpn": "DIN933-M10x60-A4",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10820",
+      "mpn": "DIN933-M8x30-A4",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 30,
+     "materials": [
+      "A4"
+     ]
+    }
+   },
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "DINN934-M16-A2",
+    "description": "Nut M16 DIN934 stainless A2",
+    "qty": 50.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11289",
+    "confidence": 0.959,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11289",
+      "mpn": "DIN934-M16-A2",
+      "score": 0.959,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11121",
+      "mpn": "DIN934-M6-A2",
+      "score": 0.401,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11247",
+      "mpn": "DIN934-M12-A2",
+      "score": 0.396,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11205",
+      "mpn": "DIN934-M10-A2",
+      "score": 0.396,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11163",
+      "mpn": "DIN934-M8-A2",
+      "score": 0.377,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nut",
+     "size": "M16",
+     "std": "934",
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Elbow 90° 2 inch",
+    "qty": 100.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The RFQ specifies a 2 inch 90-degree elbow without stating the material, matching multiple brass, galvanized steel, and stainless steel candidates.",
+    "candidates": [
+     {
+      "sku": "NW-11646",
+      "mpn": "EL90-200-BR",
+      "score": 0.935,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11660",
+      "mpn": "EL90-200-GI",
+      "score": 0.933,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11653",
+      "mpn": "EL90-200-SS",
+      "score": 0.932,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11541",
+      "mpn": "EL90-050-BR",
+      "score": 0.201,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11555",
+      "mpn": "EL90-050-GI",
+      "score": 0.201,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 2.0
+    },
+    "llm_usage": {
+     "in": 391,
+     "out": 55,
+     "sec": 8.14,
+     "tries": 1
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": "TE-120-GI",
+    "description": "1\" galv. tee",
+    "qty": 5.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11723",
+    "confidence": 0.8911,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11723",
+      "mpn": "TE-100-GI",
+      "score": 0.891,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11744",
+      "mpn": "TE-125-GI",
+      "score": 0.377,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11765",
+      "mpn": "TE-150-GI",
+      "score": 0.377,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11786",
+      "mpn": "TE-200-GI",
+      "score": 0.366,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11737",
+      "mpn": "TE-125-SS",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "tee",
+     "size_in": 1.0,
+     "materials": [
+      "GALV"
+     ]
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "Hex bolt M8x20 stainless A2",
+    "qty": 100.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10764",
+    "confidence": 0.9708,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10764",
+      "mpn": "DIN933-M8x20-A2",
+      "score": 0.971,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10708",
+      "mpn": "DIN933-M6x20-A2",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10848",
+      "mpn": "DIN933-M8x40-A2",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10869",
+      "mpn": "DIN933-M8x50-A2",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10785",
+      "mpn": "DIN933-M8x25-A2",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 20,
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 475,
+  "extract_out": 134,
+  "extract_sec": 16.19,
+  "extract_tries": 2,
+  "rerank_calls": 3,
+  "rerank_in": 1193,
+  "rerank_out": 155,
+  "wall_sec": 24.19
+ }
+}

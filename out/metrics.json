@@ -1,0 +1,627 @@
+{
+ "threshold": 0.85,
+ "extraction": {
+  "pdf": {
+   "docs": 20,
+   "gt_lines": 163,
+   "extracted_lines": 163,
+   "tp": 163,
+   "precision": 100.0,
+   "recall": 100.0,
+   "part_exact": 99.4,
+   "qty_exact": 100.0,
+   "unit_exact": 100.0,
+   "qty_unit_base_exact": 100.0,
+   "req_date_exact": 100.0,
+   "customer_ok": 100.0,
+   "rfq_no_ok": 100.0,
+   "date_ok": 100.0
+  },
+  "scan": {
+   "docs": 15,
+   "gt_lines": 120,
+   "extracted_lines": 120,
+   "tp": 120,
+   "precision": 100.0,
+   "recall": 100.0,
+   "part_exact": 100.0,
+   "qty_exact": 100.0,
+   "unit_exact": 100.0,
+   "qty_unit_base_exact": 100.0,
+   "req_date_exact": 100.0,
+   "customer_ok": 93.3,
+   "rfq_no_ok": 100.0,
+   "date_ok": 100.0
+  },
+  "xlsx": {
+   "docs": 8,
+   "gt_lines": 59,
+   "extracted_lines": 59,
+   "tp": 59,
+   "precision": 100.0,
+   "recall": 100.0,
+   "part_exact": 100.0,
+   "qty_exact": 100.0,
+   "unit_exact": 100.0,
+   "qty_unit_base_exact": 100.0,
+   "req_date_exact": 100.0,
+   "customer_ok": 100.0,
+   "rfq_no_ok": 100.0,
+   "date_ok": 100.0
+  },
+  "csv": {
+   "docs": 7,
+   "gt_lines": 57,
+   "extracted_lines": 57,
+   "tp": 57,
+   "precision": 100.0,
+   "recall": 100.0,
+   "part_exact": 100.0,
+   "qty_exact": 100.0,
+   "unit_exact": 100.0,
+   "qty_unit_base_exact": 100.0,
+   "req_date_exact": 100.0,
+   "customer_ok": 100.0,
+   "rfq_no_ok": 100.0,
+   "date_ok": 100.0
+  },
+  "email": {
+   "docs": 10,
+   "gt_lines": 87,
+   "extracted_lines": 87,
+   "tp": 87,
+   "precision": 100.0,
+   "recall": 100.0,
+   "part_exact": 98.9,
+   "qty_exact": 100.0,
+   "unit_exact": 98.9,
+   "qty_unit_base_exact": 98.9,
+   "req_date_exact": 100.0,
+   "customer_ok": 100.0,
+   "rfq_no_ok": 100.0,
+   "date_ok": 100.0
+  },
+  "all": {
+   "docs": 60,
+   "gt_lines": 486,
+   "extracted_lines": 486,
+   "tp": 486,
+   "precision": 100.0,
+   "recall": 100.0,
+   "part_exact": 99.6,
+   "qty_exact": 100.0,
+   "unit_exact": 99.8,
+   "qty_unit_base_exact": 99.8,
+   "req_date_exact": 100.0,
+   "customer_ok": 98.3,
+   "rfq_no_ok": 100.0,
+   "date_ok": 100.0
+  }
+ },
+ "matching": {
+  "exact": {
+   "lines": 139,
+   "top1_correct": 139,
+   "top1_pct": 100.0,
+   "sent_to_review_pct": 0.0
+  },
+  "format": {
+   "lines": 73,
+   "top1_correct": 73,
+   "top1_pct": 100.0,
+   "sent_to_review_pct": 0.0
+  },
+  "xref": {
+   "lines": 52,
+   "top1_correct": 48,
+   "top1_pct": 92.3,
+   "sent_to_review_pct": 7.7
+  },
+  "typo_abbrev": {
+   "lines": 56,
+   "top1_correct": 55,
+   "top1_pct": 98.2,
+   "sent_to_review_pct": 7.1
+  },
+  "desc_only": {
+   "lines": 98,
+   "top1_correct": 98,
+   "top1_pct": 100.0,
+   "sent_to_review_pct": 1.0
+  },
+  "not_in_catalog": {
+   "lines": 30,
+   "top1_correct": 30,
+   "top1_pct": 100.0,
+   "sent_to_review_pct": 100.0
+  },
+  "ambiguous": {
+   "lines": 38,
+   "top1_correct": null,
+   "top1_pct": null,
+   "sent_to_review_pct": 100.0
+  },
+  "all": {
+   "lines": 448,
+   "top1_correct": 443,
+   "top1_pct": 98.9,
+   "sent_to_review_pct": 8.7
+  }
+ },
+ "routing": {
+  "lines": 486,
+  "with_validation": {
+   "auto": 409,
+   "auto_pct": 84.2,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 77
+  },
+  "without_validation": {
+   "auto": 410,
+   "auto_pct": 84.4,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 76
+  },
+  "error_causes_with_validation": {},
+  "error_causes_without_validation": {}
+ },
+ "sweep": [
+  {
+   "t": 0.5,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.52,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.54,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.56,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.58,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.6,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.62,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.64,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.66,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.68,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.7,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.72,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.74,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.76,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.78,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.8,
+   "auto": 418,
+   "auto_pct": 86.0,
+   "errors": 6,
+   "error_pct": 1.4,
+   "review": 68
+  },
+  {
+   "t": 0.82,
+   "auto": 409,
+   "auto_pct": 84.2,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 77
+  },
+  {
+   "t": 0.84,
+   "auto": 409,
+   "auto_pct": 84.2,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 77
+  },
+  {
+   "t": 0.86,
+   "auto": 408,
+   "auto_pct": 84.0,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 78
+  },
+  {
+   "t": 0.88,
+   "auto": 402,
+   "auto_pct": 82.7,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 84
+  },
+  {
+   "t": 0.9,
+   "auto": 391,
+   "auto_pct": 80.5,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 95
+  },
+  {
+   "t": 0.92,
+   "auto": 377,
+   "auto_pct": 77.6,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 109
+  },
+  {
+   "t": 0.94,
+   "auto": 358,
+   "auto_pct": 73.7,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 128
+  },
+  {
+   "t": 0.96,
+   "auto": 321,
+   "auto_pct": 66.0,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 165
+  },
+  {
+   "t": 0.98,
+   "auto": 14,
+   "auto_pct": 2.9,
+   "errors": 0,
+   "error_pct": 0.0,
+   "review": 472
+  },
+  {
+   "t": 1.0,
+   "auto": 0,
+   "auto_pct": 0.0,
+   "errors": 0,
+   "error_pct": null,
+   "review": 486
+  }
+ ],
+ "validation": {
+  "extraction_error_lines": 3,
+  "of_which_flagged": 1,
+  "flagged_lines": 2,
+  "flagged_but_correct": 1,
+  "flag_counts": {
+   "unit_unknown": 1,
+   "part_not_in_source": 1
+  },
+  "doc_alerts": {},
+  "row_count_alert_docs": 0,
+  "docs_with_lost_lines": 0
+ },
+ "cost_time": {
+  "pdf": {
+   "docs": 20,
+   "tokens_in": 23637,
+   "tokens_out": 14732,
+   "usd_list_price": 0.0439,
+   "usd_per_doc": 0.0022,
+   "extract_sec_median": 6.0,
+   "extract_sec_mean": 10.6,
+   "retried_docs": 3,
+   "rerank_calls": 19
+  },
+  "scan": {
+   "docs": 15,
+   "tokens_in": 24228,
+   "tokens_out": 11313,
+   "usd_list_price": 0.0356,
+   "usd_per_doc": 0.00237,
+   "extract_sec_median": 6.8,
+   "extract_sec_mean": 16.7,
+   "retried_docs": 1,
+   "rerank_calls": 19
+  },
+  "xlsx": {
+   "docs": 8,
+   "tokens_in": 5769,
+   "tokens_out": 1341,
+   "usd_list_price": 0.0051,
+   "usd_per_doc": 0.00064,
+   "extract_sec_median": 7.8,
+   "extract_sec_mean": 7.5,
+   "retried_docs": 1,
+   "rerank_calls": 5
+  },
+  "csv": {
+   "docs": 7,
+   "tokens_in": 7551,
+   "tokens_out": 1554,
+   "usd_list_price": 0.0062,
+   "usd_per_doc": 0.00088,
+   "extract_sec_median": 4.4,
+   "extract_sec_mean": 5.4,
+   "retried_docs": 2,
+   "rerank_calls": 11
+  },
+  "email": {
+   "docs": 10,
+   "tokens_in": 8580,
+   "tokens_out": 6624,
+   "usd_list_price": 0.0191,
+   "usd_per_doc": 0.00191,
+   "extract_sec_median": 6.1,
+   "extract_sec_mean": 12.7,
+   "retried_docs": 1,
+   "rerank_calls": 7
+  },
+  "all": {
+   "docs": 60,
+   "tokens_in": 69765,
+   "tokens_out": 35564,
+   "usd_list_price": 0.1098,
+   "usd_per_doc": 0.00183,
+   "extract_sec_median": 6.9,
+   "extract_sec_mean": 11.4,
+   "retried_docs": 8,
+   "rerank_calls": 61
+  }
+ },
+ "catalog_note": {
+  "lines_total": 486
+ },
+ "examples": {
+  "extraction": [
+   {
+    "doc": "email_02",
+    "part": null,
+    "desc": "Hydraulic hose 1/2\" 2SN",
+    "qty": 10,
+    "unit": "m coil",
+    "expected_part": "",
+    "expected_qty": 10,
+    "expected_unit": "m",
+    "flags": [
+     "unit_unknown"
+    ]
+   },
+   {
+    "doc": "email_10",
+    "part": "45x75x16 2RS",
+    "desc": "ball bearing",
+    "qty": 50,
+    "unit": "ea",
+    "expected_part": "",
+    "expected_qty": 50,
+    "expected_unit": "ea",
+    "flags": []
+   },
+   {
+    "doc": "pdf_04",
+    "part": "V-belt SPB 2240",
+    "desc": null,
+    "qty": 10,
+    "unit": "pcs",
+    "expected_part": "",
+    "expected_qty": 10,
+    "expected_unit": "pcs",
+    "flags": []
+   }
+  ],
+  "matching": [
+   {
+    "doc": "pdf_04",
+    "part": "CP-125-SSS",
+    "desc": "1-1/4\" SS316 CPLG",
+    "qty": 4,
+    "unit": "pcs",
+    "difficulty": "typo_abbrev",
+    "predicted": null,
+    "expected_sku": "NW-12052",
+    "confidence": 0.3,
+    "routed": "review",
+    "llm_reason": "The customer part number CP-125-SSS and description SS316 CPLG indicate stainless steel 316, but none of the candidates match the exact part number or material suffix."
+   },
+   {
+    "doc": "scan_11",
+    "part": "RL7457",
+    "desc": "12x37x12 ball bearing",
+    "qty": 4,
+    "unit": "box of 10",
+    "difficulty": "xref",
+    "predicted": null,
+    "expected_sku": "NW-10491",
+    "confidence": 0.3,
+    "routed": "review",
+    "llm_reason": "The customer requested a 12x37x12 ball bearing without specifying the seal or shield type, leaving multiple candidates possible."
+   },
+   {
+    "doc": "scan_11",
+    "part": "RL7428",
+    "desc": "Ball valve 1-1/4 inch",
+    "qty": 20,
+    "unit": "pcs",
+    "difficulty": "xref",
+    "predicted": null,
+    "expected_sku": "NW-11436",
+    "confidence": 0.3,
+    "routed": "review",
+    "llm_reason": "The customer requested a 1-1/4 inch ball valve without specifying material or pressure class, leaving multiple candidates possible."
+   },
+   {
+    "doc": "scan_11",
+    "part": "RL7536",
+    "desc": "Spare hex bolt",
+    "qty": 1000,
+    "unit": "pcs",
+    "difficulty": "xref",
+    "predicted": null,
+    "expected_sku": "NW-10995",
+    "confidence": 0.3,
+    "routed": "review",
+    "llm_reason": "The customer part description only mentions a spare hex bolt without specifying size, length, or material, leaving multiple candidates possible."
+   },
+   {
+    "doc": "scan_11",
+    "part": "RL4122",
+    "desc": "Screw hex head DIN933 M8",
+    "qty": 250,
+    "unit": "pcs",
+    "difficulty": "xref",
+    "predicted": null,
+    "expected_sku": "NW-10827",
+    "confidence": 0.3,
+    "routed": "review",
+    "llm_reason": "The RFQ specifies a hex head screw DIN 933 M8 but does not provide the length, leaving multiple catalog candidates possible."
+   }
+  ],
+  "auto_errors": [],
+  "lost_lines": []
+ },
+ "fault_injection": {
+  "qty_changed": {
+   "text_layer": [
+    42,
+    43
+   ],
+   "scan": [
+    0,
+    15
+   ]
+  },
+  "qty_zero": {
+   "text_layer": [
+    43,
+    43
+   ],
+   "scan": [
+    15,
+    15
+   ]
+  },
+  "unit_garbled": {
+   "text_layer": [
+    43,
+    43
+   ],
+   "scan": [
+    15,
+    15
+   ]
+  },
+  "part_char_changed": {
+   "text_layer": [
+    24,
+    24
+   ],
+   "scan": [
+    0,
+    10
+   ]
+  },
+  "line_dropped": {
+   "text_layer": [
+    18,
+    43
+   ],
+   "scan": [
+    0,
+    15
+   ]
+  }
+ },
+ "n_ex_extraction_errors": 3,
+ "n_lost_lines": 0,
+ "n_matching_errors": 5
+}

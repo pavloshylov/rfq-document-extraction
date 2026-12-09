@@ -1,0 +1,397 @@
+{
+ "doc_id": "scan_01",
+ "type": "scan",
+ "file": "docs/scan_01.jpg",
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-9348",
+  "date": "2026-11-18"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "DIN933-M8x5-A2",
+    "description": "Hex bolt M8x50 A2",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10869",
+    "confidence": 0.9524,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10869",
+      "mpn": "DIN933-M8x50-A2",
+      "score": 0.952,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10785",
+      "mpn": "DIN933-M8x25-A2",
+      "score": 0.405,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10827",
+      "mpn": "DIN933-M8x35-A2",
+      "score": 0.404,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10806",
+      "mpn": "DIN933-M8x30-A2",
+      "score": 0.389,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10764",
+      "mpn": "DIN933-M8x20-A2",
+      "score": 0.389,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 50,
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Hex bolt M8x40 stainless A4",
+    "qty": 5,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10862",
+    "confidence": 0.9748,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10862",
+      "mpn": "DIN933-M8x40-A4",
+      "score": 0.975,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10883",
+      "mpn": "DIN933-M8x50-A4",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10820",
+      "mpn": "DIN933-M8x30-A4",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10778",
+      "mpn": "DIN933-M8x20-A4",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10841",
+      "mpn": "DIN933-M8x35-A4",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 40,
+     "materials": [
+      "A4",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "6210-ZZZ",
+    "description": "BRG 6210 metal shielded",
+    "qty": 25,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10456",
+    "confidence": 0.895,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10456",
+      "mpn": "6210-ZZ",
+      "score": 0.895,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11037",
+      "mpn": "DIN933-M12x60-A2",
+      "score": 0.18,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10988",
+      "mpn": "DIN933-M10x60-A4",
+      "score": 0.179,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10974",
+      "mpn": "DIN933-M10x60-A2",
+      "score": 0.179,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11051",
+      "mpn": "DIN933-M12x80-A2",
+      "score": 0.179,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6210",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 25.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "6204",
+    "description": "Ball bearing 6204 open type",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": "2026-12-09",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10316",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10316",
+      "mpn": "6204",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10253",
+      "mpn": "6201",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10547",
+      "mpn": "6304",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10337",
+      "mpn": "6205",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6204",
+     "seal": "open"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "EL90-200-BR",
+    "description": "2 inch BR elbow 90°",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11646",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11646",
+      "mpn": "EL90-200-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11653",
+      "mpn": "EL90-200-SS",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11660",
+      "mpn": "EL90-200-GI",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11548",
+      "mpn": "EL90-050-SS",
+      "score": 0.204,
+      "how": "semantic",
+      "conflicts": [
+       "size_in",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11541",
+      "mpn": "EL90-050-BR",
+      "score": 0.204,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 2.0,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 1342,
+  "extract_out": 492,
+  "extract_sec": 6.68,
+  "extract_tries": 1,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.1
+ }
+}

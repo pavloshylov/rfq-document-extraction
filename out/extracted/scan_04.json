@@ -1,0 +1,78 @@
+{
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-795",
+  "date": "2026-11-13",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "EL90-125-GI",
+    "description": "1-1/4 inch galvanised elbow 90°",
+    "qty": 24,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "EL90-050-GI",
+    "description": "Elbow",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "DIN933-M16x40-A2",
+    "description": "Spare hex bolt",
+    "qty": 250,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "DIN933-MM6x30-A2",
+    "description": "Bolt M6 x 30 S/S A2",
+    "qty": 500,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Ball bearing 6302",
+    "qty": 25,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "DIN933-M8x30-8.8Z",
+    "description": "Hex bolt (as before)",
+    "qty": 6,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "6307-ZZ",
+    "description": "Bearing 6307 ZZ",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "for planned shutdown"
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 508,
+  "sec": 6.81,
+  "tries": 1
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "date": "2026-12-08",
+ "docs": 60,
+ "workers": 3,
+ "wall_seconds": 459.8,
+ "llm_retries": 53,
+ "retry_wait_seconds": 475.3,
+ "approved": 409,
+ "review": 77
+}

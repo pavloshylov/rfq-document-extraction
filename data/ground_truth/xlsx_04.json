@@ -1,0 +1,81 @@
+{
+ "doc_id": "xlsx_04",
+ "file": "docs/xlsx_04.xlsx",
+ "type": "xlsx",
+ "subtype": "de",
+ "customer": "Marlow Agricultural Supply",
+ "rfq_no": "MAS-RFQ-211",
+ "date": "2026-11-25",
+ "lines": [
+  {
+   "customer_part_no": "6306",
+   "description": "Ball bearing (as before)",
+   "qty": 12,
+   "unit": "pc",
+   "gt_sku": "NW-10589",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 1,
+   "notes": null,
+   "requested_date": "2027-01-01",
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "Ball valve DN32 SS316",
+   "qty": 10,
+   "unit": "pc",
+   "gt_sku": "NW-11450",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 2,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "6308",
+   "description": "Ball bearing 6308 open",
+   "qty": 4,
+   "unit": "pc",
+   "gt_sku": "NW-10631",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 3,
+   "notes": "need 3.1 certificate",
+   "requested_date": null,
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "CP 100 BR",
+   "description": "Spare coupling",
+   "qty": 8,
+   "unit": "pc",
+   "gt_sku": "NW-12031",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 4,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "BV 050 SS 40",
+   "description": "Ball valve 1/2 inch stainless 40 bar",
+   "qty": 10,
+   "unit": "pc",
+   "gt_sku": "NW-11345",
+   "difficulty": "format",
+   "ambiguous": false,
+   "line_no": 5,
+   "notes": "urgent",
+   "requested_date": null,
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ]
+}

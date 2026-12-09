@@ -1,0 +1,647 @@
+{
+ "doc_id": "csv_05",
+ "type": "csv",
+ "file": "docs/csv_05.csv",
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-262",
+  "date": "2026-10-08"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "DIN934-M12-8Z",
+    "description": "Nut M12 DIN934 zinc",
+    "qty": 200.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11254",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11254",
+      "mpn": "DIN934-M12-8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11212",
+      "mpn": "DIN934-M10-8Z",
+      "score": 0.208,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11296",
+      "mpn": "DIN934-M16-8Z",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11247",
+      "mpn": "DIN934-M12-A2",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11128",
+      "mpn": "DIN934-M6-8Z",
+      "score": 0.204,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nut",
+     "size": "M12",
+     "std": "934",
+     "materials": [
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "DIN125-M8-A2",
+    "description": "Washer",
+    "qty": 50.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11177",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11177",
+      "mpn": "DIN125-M8-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.644,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.644,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.641,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "washer"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "din975-m6-4.8z",
+    "description": "Threaded rod (as before)",
+    "qty": 10.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11156",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11156",
+      "mpn": "DIN975-M6-4.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.661,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11324",
+      "mpn": "DIN975-M16-4.8Z",
+      "score": 0.66,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11198",
+      "mpn": "DIN975-M8-4.8Z",
+      "score": 0.659,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "din125-m6-a2",
+    "description": "Washer - spare",
+    "qty": 5.0,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11135",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.648,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.646,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11177",
+      "mpn": "DIN125-M8-A2",
+      "score": 0.645,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.644,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "washer"
+    }
+   },
+   "qty_base": 1250.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex bolt M8x20 A2",
+    "qty": 6.0,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10764",
+    "confidence": 0.9482,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10764",
+      "mpn": "DIN933-M8x20-A2",
+      "score": 0.948,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10715",
+      "mpn": "DIN933-M6x20-8.8Z",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-10771",
+      "mpn": "DIN933-M8x20-8.8Z",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-11058",
+      "mpn": "DIN933-M12x80-8.8Z",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 20,
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 300.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "EL90-120-BR",
+    "description": "elb 90° 1\" BR",
+    "qty": 12.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11583",
+    "confidence": 0.8805,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11583",
+      "mpn": "EL90-100-BR",
+      "score": 0.88,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11625",
+      "mpn": "EL90-150-BR",
+      "score": 0.346,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11604",
+      "mpn": "EL90-125-BR",
+      "score": 0.346,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11646",
+      "mpn": "EL90-200-BR",
+      "score": 0.343,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11597",
+      "mpn": "EL90-100-GI",
+      "score": 0.168,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 1.0,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "EL93-125-SS",
+    "description": "1-1/4 inch SS316 ELB 90°",
+    "qty": 20.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": "NW-11611",
+    "confidence": 0.8,
+    "method": "llm_rerank",
+    "llm_used": true,
+    "reason": "The candidate NW-11611 matches the requested 1-1/4 inch size, 90-degree elbow configuration, and SS316 stainless steel material perfectly.",
+    "candidates": [
+     {
+      "sku": "NW-11604",
+      "mpn": "EL90-125-BR",
+      "score": 0.899,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11618",
+      "mpn": "EL90-125-GI",
+      "score": 0.896,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11611",
+      "mpn": "EL90-125-SS",
+      "score": 0.886,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10988",
+      "mpn": "DIN933-M10x60-A4",
+      "score": 0.182,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-10974",
+      "mpn": "DIN933-M10x60-A2",
+      "score": 0.181,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 1.25
+    },
+    "llm_usage": {
+     "in": 440,
+     "out": 70,
+     "sec": 7.85,
+     "tries": 1
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "DIN975-M8-A2",
+    "description": "Threaded rod",
+    "qty": 10.0,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11191",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11191",
+      "mpn": "DIN975-M8-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.668,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.667,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11324",
+      "mpn": "DIN975-M16-4.8Z",
+      "score": 0.666,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11156",
+      "mpn": "DIN975-M6-4.8Z",
+      "score": 0.665,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": "6203-2RS",
+    "description": "Bearing 6203 2RS",
+    "qty": 25.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10302",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10302",
+      "mpn": "6203-2RS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.194,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10428",
+      "mpn": "6209-2RS",
+      "score": 0.194,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.194,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10386",
+      "mpn": "6207-2RS",
+      "score": 0.194,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6203",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 25.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 444,
+  "extract_out": 130,
+  "extract_sec": 0.91,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 440,
+  "rerank_out": 70,
+  "wall_sec": 8.01
+ }
+}

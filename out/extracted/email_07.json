@@ -1,0 +1,114 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD09194",
+  "date": "2026-10-07",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "NP-100-GI",
+    "description": "1\" galvanised hex nipple",
+    "qty": 4,
+    "unit": "each",
+    "requested_date": "2026-10-21",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Flat washer M3 A2",
+    "qty": 5,
+    "unit": "each",
+    "requested_date": "2026-11-07",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Hex bolt M5x20 A2",
+    "qty": 10,
+    "unit": "each",
+    "requested_date": "2026-10-31",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Ball valve 3/4 inch BR PN25",
+    "qty": 1,
+    "unit": "each",
+    "requested_date": "2026-10-18",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "6401",
+    "description": "BRG 6301 open",
+    "qty": 2,
+    "unit": "box of 10",
+    "requested_date": "2026-10-27",
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "CV-125-SS-40",
+    "description": "Check valve - spare",
+    "qty": 1,
+    "unit": "each",
+    "requested_date": "2026-11-03",
+    "notes": "partial delivery OK"
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "NP-075-SS",
+    "description": "Nipple (as before)",
+    "qty": 8,
+    "unit": "each",
+    "requested_date": "2026-11-01",
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "DN25 tee",
+    "qty": 50,
+    "unit": "each",
+    "requested_date": "2026-10-26",
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "6206",
+    "description": "Ball bearing 6206 open type",
+    "qty": 4,
+    "unit": "each",
+    "requested_date": "2026-11-07",
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": "DIN933/M12x30/8.8Z",
+    "description": "M12x30 hex bolt 8.8 ZP",
+    "qty": 50,
+    "unit": "each",
+    "requested_date": "2026-11-13",
+    "notes": null
+   },
+   {
+    "line_no": 11,
+    "customer_part_no": "EL90 050 GI",
+    "description": "Elbow",
+    "qty": 10,
+    "unit": "each",
+    "requested_date": "2026-11-12",
+    "notes": "need 3.1 certificate"
+   }
+  ]
+ },
+ "usage": {
+  "in": 726,
+  "out": 819,
+  "sec": 74.78,
+  "tries": 6
+ }
+}

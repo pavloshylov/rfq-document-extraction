@@ -1,0 +1,69 @@
+{
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-401",
+  "date": "2026-11-07",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Deep groove ball bearing 6010 metal shielded",
+    "qty": 50,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Tee 3/4\" GI",
+    "qty": 12,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "637",
+    "description": "BRG 6307 open type",
+    "qty": 4,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6206",
+    "description": "Ball bearing (as before)",
+    "qty": 8,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "DIN033-M6x30-8.8Z",
+    "description": "Bolt M6 x 30 ZP 8.8",
+    "qty": 9,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "CP 100 SS",
+    "description": "Coupling",
+    "qty": 100,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 1342,
+  "out": 531,
+  "sec": 3.37,
+  "tries": 1
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "extraction": {
+  "customer": "Tessin Pump Works GmbH",
+  "rfq_no": "TPW/2026/9852",
+  "date": "2026-10-19",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "UN-170-BR",
+    "description": "Union DN40 brass",
+    "qty": 5,
+    "unit": "pcs",
+    "requested_date": "2026-11-21",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "6006-2RS",
+    "description": "Ball bearing",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "607-2RS",
+    "description": "Deep groove ball bearing 6307 sealed 2RS",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-11-16",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6300 2RS1",
+    "description": "Ball bearing 6300 sealed 2RS",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "TPW-32026",
+    "description": "Spare ball bearing",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": "2026-11-05",
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "CV 100 SS 40",
+    "description": "Check valve 1 inch SS PN40",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": "2026-11-17",
+    "notes": "for planned shutdown"
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 461,
+  "sec": 7.91,
+  "tries": 1
+ }
+}

@@ -1,0 +1,692 @@
+{
+ "doc_id": "email_01",
+ "type": "email",
+ "file": "docs/email_01.eml",
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD06468",
+  "date": "2026-11-22"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "M10x30 hex bolt stainless",
+    "qty": 100.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer requested a stainless steel M10x30 hex bolt without specifying the grade (A2 or A4), and both NW-10911 and NW-10925 remain possible matches.",
+    "candidates": [
+     {
+      "sku": "NW-10911",
+      "mpn": "DIN933-M10x30-A2",
+      "score": 0.971,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10925",
+      "mpn": "DIN933-M10x30-A4",
+      "score": 0.964,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10995",
+      "mpn": "DIN933-M12x30-A2",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10736",
+      "mpn": "DIN933-M6x30-A2",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11079",
+      "mpn": "DIN933-M16x50-A2",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 30,
+     "materials": [
+      "STAINLESS"
+     ]
+    },
+    "llm_usage": {
+     "in": 450,
+     "out": 70,
+     "sec": 10.09,
+     "tries": 1
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Ball valve 1-1/4 inch brass PN16",
+    "qty": 2.0,
+    "unit": "pcs",
+    "requested_date": "2026-12-12",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11436",
+    "confidence": 0.982,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11436",
+      "mpn": "BV-125-BR-16",
+      "score": 0.982,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11471",
+      "mpn": "BV-150-BR-16",
+      "score": 0.236,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.235,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11401",
+      "mpn": "BV-100-BR-16",
+      "score": 0.234,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11366",
+      "mpn": "BV-075-BR-16",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 1.25,
+     "pn": 16,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Bolt M16 x 60 stainless A2",
+    "qty": 1000.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11093",
+    "confidence": 0.9574,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11093",
+      "mpn": "DIN933-M16x60-A2",
+      "score": 0.957,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11037",
+      "mpn": "DIN933-M12x60-A2",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11079",
+      "mpn": "DIN933-M16x50-A2",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10974",
+      "mpn": "DIN933-M10x60-A2",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11065",
+      "mpn": "DIN933-M16x40-A2",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M16",
+     "length": 60,
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "6009-2RS Ball bearing",
+    "qty": 4.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10197",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10197",
+      "mpn": "6009-2RS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10659",
+      "mpn": "6309-2RS",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10470",
+      "mpn": "6300-2RS",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10428",
+      "mpn": "6209-2RS",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6009",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "DIN975-M8-4.8Z Threaded rod",
+    "qty": 30.0,
+    "unit": "m",
+    "requested_date": "2026-12-13",
+    "notes": "spare"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11198",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11198",
+      "mpn": "DIN975-M8-4.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11191",
+      "mpn": "DIN975-M8-A2",
+      "score": 0.964,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11282",
+      "mpn": "DIN975-M12-4.8Z",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11240",
+      "mpn": "DIN975-M10-4.8Z",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11156",
+      "mpn": "DIN975-M6-4.8Z",
+      "score": 0.223,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "threaded rod",
+     "size": "M8",
+     "std": "975"
+    }
+   },
+   "qty_base": 30.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "BV-050-BR-16",
+    "description": "1/2\" BR ball valve PN16",
+    "qty": 10.0,
+    "unit": "pcs",
+    "requested_date": "2026-12-20",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11331",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11471",
+      "mpn": "BV-150-BR-16",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11506",
+      "mpn": "BV-200-BR-16",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11436",
+      "mpn": "BV-125-BR-16",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11401",
+      "mpn": "BV-100-BR-16",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 0.5,
+     "pn": 16,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "DIN934-M10-A2",
+    "description": "Nut M10 DIN934 stainless A2",
+    "qty": 200.0,
+    "unit": "pcs",
+    "requested_date": "2026-12-23",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11205",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11205",
+      "mpn": "DIN934-M10-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11247",
+      "mpn": "DIN934-M12-A2",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11289",
+      "mpn": "DIN934-M16-A2",
+      "score": 0.224,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11121",
+      "mpn": "DIN934-M6-A2",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11163",
+      "mpn": "DIN934-M8-A2",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nut",
+     "size": "M10",
+     "std": "934",
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 200.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "6003-ZZ",
+    "description": "Deep groove ball bearing 6003 shielded ZZ",
+    "qty": 3.0,
+    "unit": "box of 10",
+    "requested_date": "2026-12-24",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10078",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10078",
+      "mpn": "6003-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10204",
+      "mpn": "6009-ZZ",
+      "score": 0.24,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10540",
+      "mpn": "6303-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10141",
+      "mpn": "6006-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10036",
+      "mpn": "6001-ZZ",
+      "score": 0.239,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6003",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 30.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Bearing 6308",
+    "qty": 12.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The RFQ description 'Bearing 6308' does not specify seal type, while the catalog offers open, shielded, and sealed variants, leaving multiple candidates possible.",
+    "candidates": [
+     {
+      "sku": "NW-10631",
+      "mpn": "6308",
+      "score": 0.905,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10645",
+      "mpn": "6308-ZZ",
+      "score": 0.901,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10638",
+      "mpn": "6308-2RS",
+      "score": 0.895,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10400",
+      "mpn": "6208",
+      "score": 0.18,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.18,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6308"
+    },
+    "llm_usage": {
+     "in": 413,
+     "out": 59,
+     "sec": 1.01,
+     "tries": 1
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 616,
+  "extract_out": 853,
+  "extract_sec": 4.01,
+  "extract_tries": 1,
+  "rerank_calls": 2,
+  "rerank_in": 863,
+  "rerank_out": 129,
+  "wall_sec": 11.66
+ }
+}

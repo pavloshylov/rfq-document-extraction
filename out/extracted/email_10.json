@@ -1,0 +1,60 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-7234",
+  "date": "2026-11-19",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "6208-2RS",
+    "description": "Spare ball bearing",
+    "qty": 4,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "45x75x16 2RS",
+    "description": "ball bearing",
+    "qty": 50,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "6203-ZZ",
+    "description": "Ball bearing (as before)",
+    "qty": 6,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6006ZZ",
+    "description": "Ball bearing 6006 metal shielded",
+    "qty": 20,
+    "unit": "ea",
+    "requested_date": "2026-12-19",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "UN-20-BR",
+    "description": "Union 2\" BRS",
+    "qty": 10,
+    "unit": "ea",
+    "requested_date": "2026-12-16",
+    "notes": "urgent"
+   }
+  ]
+ },
+ "usage": {
+  "in": 470,
+  "out": 358,
+  "sec": 8.85,
+  "tries": 1
+ }
+}

@@ -1,0 +1,504 @@
+{
+ "doc_id": "scan_04",
+ "type": "scan",
+ "file": "docs/scan_04.pdf",
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-795",
+  "date": "2026-11-13"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "EL90-125-GI",
+    "description": "1-1/4 inch galvanised elbow 90°",
+    "qty": 24,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11618",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11618",
+      "mpn": "EL90-125-GI",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11639",
+      "mpn": "EL90-150-GI",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11555",
+      "mpn": "EL90-050-GI",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11576",
+      "mpn": "EL90-075-GI",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11597",
+      "mpn": "EL90-100-GI",
+      "score": 0.213,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 1.25,
+     "materials": [
+      "GALV"
+     ]
+    }
+   },
+   "qty_base": 24.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "EL90-050-GI",
+    "description": "Elbow",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11555",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11555",
+      "mpn": "EL90-050-GI",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11618",
+      "mpn": "EL90-125-GI",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11576",
+      "mpn": "EL90-075-GI",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11611",
+      "mpn": "EL90-125-SS",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11639",
+      "mpn": "EL90-150-GI",
+      "score": 0.633,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "elbow"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "DIN933-M16x40-A2",
+    "description": "Spare hex bolt",
+    "qty": 250,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11065",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11065",
+      "mpn": "DIN933-M16x40-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10736",
+      "mpn": "DIN933-M6x30-A2",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10694",
+      "mpn": "DIN933-M6x16-A2",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10708",
+      "mpn": "DIN933-M6x20-A2",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11037",
+      "mpn": "DIN933-M12x60-A2",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 250.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "DIN933-MM6x30-A2",
+    "description": "Bolt M6 x 30 S/S A2",
+    "qty": 500,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10736",
+    "confidence": 0.9466,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10736",
+      "mpn": "DIN933-M6x30-A2",
+      "score": 0.947,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10750",
+      "mpn": "DIN933-M6x40-A2",
+      "score": 0.381,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10708",
+      "mpn": "DIN933-M6x20-A2",
+      "score": 0.38,
+      "how": "fuzzy",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10806",
+      "mpn": "DIN933-M8x30-A2",
+      "score": 0.38,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-10995",
+      "mpn": "DIN933-M12x30-A2",
+      "score": 0.377,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M6",
+     "length": 30,
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Ball bearing 6302",
+    "qty": 25,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer requested a basic ball bearing 6302 without specifying the seal type, leaving multiple matching candidates open.",
+    "candidates": [
+     {
+      "sku": "NW-10505",
+      "mpn": "6302",
+      "score": 0.956,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10512",
+      "mpn": "6302-2RS",
+      "score": 0.951,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10519",
+      "mpn": "6302-ZZ",
+      "score": 0.948,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10652",
+      "mpn": "6309",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6302"
+    },
+    "llm_usage": {
+     "in": 415,
+     "out": 48,
+     "sec": 16.77,
+     "tries": 3
+    }
+   },
+   "qty_base": 25.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "DIN933-M8x30-8.8Z",
+    "description": "Hex bolt (as before)",
+    "qty": 6,
+    "unit": "pack of 50",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10813",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10813",
+      "mpn": "DIN933-M8x30-8.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.655,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11016",
+      "mpn": "DIN933-M12x40-8.8Z",
+      "score": 0.654,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.654,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11002",
+      "mpn": "DIN933-M12x30-8.8Z",
+      "score": 0.654,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 300.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "6307-ZZ",
+    "description": "Bearing 6307 ZZ",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "for planned shutdown"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10624",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10624",
+      "mpn": "6307-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10666",
+      "mpn": "6309-ZZ",
+      "score": 0.203,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10477",
+      "mpn": "6300-ZZ",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10561",
+      "mpn": "6304-ZZ",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10603",
+      "mpn": "6306-ZZ",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6307",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 508,
+  "extract_sec": 6.81,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 415,
+  "rerank_out": 48,
+  "wall_sec": 16.9
+ }
+}

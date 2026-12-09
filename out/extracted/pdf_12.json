@@ -1,0 +1,96 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-8380",
+  "date": "2026-11-11",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "UN-2000-BR",
+    "description": "DN50 brs union",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": "2026-11-25",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "EL90-150-BR",
+    "description": "Elbow",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-11-29",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "1-1/2 inch ball valve 25 bar",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": "2026-12-07",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6303",
+    "description": "Ball bearings",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": "2026-11-27",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "6002-ZZ",
+    "description": "Ball bearings",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": "2026-11-27",
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "NPP-150-GI",
+    "description": "1-1/2\" GI hex nipple",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": "2026-12-11",
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "6003-ZZ",
+    "description": "Ball bearing 6003 shielded ZZ",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": "2026-11-28",
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "UN-125-BR",
+    "description": "Union",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": "2026-11-26",
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Threaded rod M16 zinc plated, 1 m",
+    "qty": 30,
+    "unit": "m",
+    "requested_date": "2026-12-15",
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 843,
+  "sec": 5.79,
+  "tries": 2
+ }
+}

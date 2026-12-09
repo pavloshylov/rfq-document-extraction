@@ -1,0 +1,600 @@
+{
+ "doc_id": "scan_12",
+ "type": "scan",
+ "file": "docs/scan_12.pdf",
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD00493",
+  "date": "2026-10-13"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "6301-ZZ",
+    "description": "Bearing 6301 shielded ZZ",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-11-21",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10498",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10498",
+      "mpn": "6301-ZZ",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10477",
+      "mpn": "6300-ZZ",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10624",
+      "mpn": "6307-ZZ",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10666",
+      "mpn": "6309-ZZ",
+      "score": 0.209,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10561",
+      "mpn": "6304-ZZ",
+      "score": 0.208,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6301",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Hex bolt M8x25 inox",
+    "qty": 4,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": "NW-10785",
+    "confidence": 0.8,
+    "method": "llm_rerank",
+    "llm_used": true,
+    "reason": "The description specifies an M8x25 hex bolt in inox (stainless steel), which matches the A2 stainless steel material and dimensions of NW-10785.",
+    "candidates": [
+     {
+      "sku": "NW-10785",
+      "mpn": "DIN933-M8x25-A2",
+      "score": 0.947,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10799",
+      "mpn": "DIN933-M8x25-A4",
+      "score": 0.944,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10792",
+      "mpn": "DIN933-M8x25-8.8Z",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-10729",
+      "mpn": "DIN933-M6x25-8.8Z",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "material"
+      ]
+     },
+     {
+      "sku": "NW-10771",
+      "mpn": "DIN933-M8x20-8.8Z",
+      "score": 0.214,
+      "how": "semantic",
+      "conflicts": [
+       "length",
+       "material"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 25,
+     "materials": [
+      "STAINLESS"
+     ]
+    },
+    "llm_usage": {
+     "in": 438,
+     "out": 67,
+     "sec": 0.72,
+     "tries": 1
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "6005-2RS",
+    "description": "Bearing 6005 sealed 2RS",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": "2026-10-23",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10113",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10113",
+      "mpn": "6005-2RS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10575",
+      "mpn": "6305-2RS",
+      "score": 0.204,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.203,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10659",
+      "mpn": "6309-2RS",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10470",
+      "mpn": "6300-2RS",
+      "score": 0.202,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6005",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "TE-125-SS",
+    "description": "Tee",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11737",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11737",
+      "mpn": "TE-125-SS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11758",
+      "mpn": "TE-150-SS",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11674",
+      "mpn": "TE-050-SS",
+      "score": 0.642,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11695",
+      "mpn": "TE-075-SS",
+      "score": 0.64,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11716",
+      "mpn": "TE-100-SS",
+      "score": 0.64,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "tee"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Screw hex head DIN933 M8x50 8.8 ZP",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10876",
+    "confidence": 0.9399,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10876",
+      "mpn": "DIN933-M8x50-8.8Z",
+      "score": 0.94,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10771",
+      "mpn": "DIN933-M8x20-8.8Z",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10813",
+      "mpn": "DIN933-M8x30-8.8Z",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10855",
+      "mpn": "DIN933-M8x40-8.8Z",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 50,
+     "std": "933",
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "EL90-080-BR",
+    "description": "ELB 90 1/2\" brass",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": "2026-11-04",
+    "notes": "ship with order 4471"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11541",
+    "confidence": 0.9008,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11541",
+      "mpn": "EL90-050-BR",
+      "score": 0.901,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11646",
+      "mpn": "EL90-200-BR",
+      "score": 0.373,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11583",
+      "mpn": "EL90-100-BR",
+      "score": 0.371,
+      "how": "fuzzy",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11625",
+      "mpn": "EL90-150-BR",
+      "score": 0.195,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11919",
+      "mpn": "UN-050-BR",
+      "score": 0.193,
+      "how": "semantic",
+      "conflicts": [
+       "type"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "elbow",
+     "size_in": 0.5,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "UN 150 BR",
+    "description": "Union (as before)",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": "2026-11-05",
+    "notes": "for planned shutdown"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11975",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11975",
+      "mpn": "UN-150-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11947",
+      "mpn": "UN-100-BR",
+      "score": 0.628,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11961",
+      "mpn": "UN-125-BR",
+      "score": 0.626,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11919",
+      "mpn": "UN-050-BR",
+      "score": 0.625,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11989",
+      "mpn": "UN-200-BR",
+      "score": 0.624,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "union"
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "6002-ZZZ",
+    "description": "BRG 6002 metal shielded",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10057",
+    "confidence": 0.8975,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10057",
+      "mpn": "6002-ZZ",
+      "score": 0.897,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11037",
+      "mpn": "DIN933-M12x60-A2",
+      "score": 0.181,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11023",
+      "mpn": "DIN933-M12x50-A2",
+      "score": 0.179,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.179,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-11051",
+      "mpn": "DIN933-M12x80-A2",
+      "score": 0.179,
+      "how": "semantic",
+      "conflicts": [
+       "type",
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6002",
+     "seal": "ZZ"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 757,
+  "extract_sec": 3.05,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 438,
+  "rerank_out": 67,
+  "wall_sec": 0.95
+ }
+}

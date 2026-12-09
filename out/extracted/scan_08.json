@@ -1,0 +1,96 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-0546",
+  "date": "2026-11-11",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "DIN933-M16x80-A2",
+    "description": "Spare hex bolt",
+    "qty": 1000,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "BV 125 BR 16",
+    "description": "Ball valve (as before)",
+    "qty": 3,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "6307-ZZ",
+    "description": "Ball bearing",
+    "qty": 3,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "DIN934-M8-A2",
+    "description": "Nut M8 DIN934 stainless A2",
+    "qty": 500,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "6006-2RS",
+    "description": "Ball bearing - spare",
+    "qty": 4,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "1/2\" stainless elbow 90°",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "6306-ZZ",
+    "description": "Bearing 6306 ZZ",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "6025",
+    "description": "BRG 6205 open type",
+    "qty": 6,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": "EL90/075/BR",
+    "description": "DN20 brass elbow 90°",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 487,
+  "sec": 7.13,
+  "tries": 1
+ }
+}

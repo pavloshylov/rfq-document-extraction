@@ -1,0 +1,87 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD00493",
+  "date": "2026-10-13",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "6301-ZZ",
+    "description": "Bearing 6301 shielded ZZ",
+    "qty": 4,
+    "unit": "pcs",
+    "requested_date": "2026-11-21",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Hex bolt M8x25 inox",
+    "qty": 4,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "6005-2RS",
+    "description": "Bearing 6005 sealed 2RS",
+    "qty": 10,
+    "unit": "pcs",
+    "requested_date": "2026-10-23",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "TE-125-SS",
+    "description": "Tee",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Screw hex head DIN933 M8x50 8.8 ZP",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "EL90-080-BR",
+    "description": "ELB 90 1/2\" brass",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": "2026-11-04",
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "UN 150 BR",
+    "description": "Union (as before)",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": "2026-11-05",
+    "notes": "for planned shutdown"
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "6002-ZZZ",
+    "description": "BRG 6002 metal shielded",
+    "qty": 12,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 782,
+  "out": 757,
+  "sec": 3.05,
+  "tries": 1
+ }
+}

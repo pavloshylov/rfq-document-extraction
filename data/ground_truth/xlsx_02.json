@@ -1,0 +1,81 @@
+{
+ "doc_id": "xlsx_02",
+ "file": "docs/xlsx_02.xlsx",
+ "type": "xlsx",
+ "subtype": "mfr",
+ "customer": "Harbor Mechanical Ltd",
+ "rfq_no": "HM-26-3281",
+ "date": "2026-11-27",
+ "lines": [
+  {
+   "customer_part_no": "HM-4622",
+   "description": "Spare threaded rod",
+   "qty": 30,
+   "unit": "m",
+   "gt_sku": "NW-11156",
+   "difficulty": "xref",
+   "ambiguous": false,
+   "line_no": 1,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 30.0,
+   "unit_base": "m"
+  },
+  {
+   "customer_part_no": "60000",
+   "description": "BRG 6000 open type",
+   "qty": 2,
+   "unit": "pc",
+   "gt_sku": "NW-10001",
+   "difficulty": "typo_abbrev",
+   "ambiguous": false,
+   "line_no": 2,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "Bearing 6306 2RS",
+   "qty": 12,
+   "unit": "pc",
+   "gt_sku": "NW-10596",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 3,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "",
+   "description": "15x35x11 shielded ZZ ball bearing",
+   "qty": 8,
+   "unit": "pc",
+   "gt_sku": "NW-10288",
+   "difficulty": "desc_only",
+   "ambiguous": false,
+   "line_no": 4,
+   "notes": null,
+   "requested_date": null,
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "customer_part_no": "CV-100-SS-40",
+   "description": "Spare check valve",
+   "qty": 10,
+   "unit": "pc",
+   "gt_sku": "NW-11429",
+   "difficulty": "exact",
+   "ambiguous": false,
+   "line_no": 5,
+   "notes": "please confirm lead time",
+   "requested_date": null,
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  }
+ ]
+}

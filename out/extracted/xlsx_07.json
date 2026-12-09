@@ -1,0 +1,105 @@
+{
+ "extraction": {
+  "customer": "Copperfield Dairy Ltd",
+  "rfq_no": "CD06126",
+  "date": "2026-10-29",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "6002 2RS1",
+    "description": "Ball bearing (as before)",
+    "qty": 20.0,
+    "unit": "ea",
+    "requested_date": "2026-12-07",
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "6204-ZZ",
+    "description": "Ball bearing 6204 ZZ",
+    "qty": 20.0,
+    "unit": "ea",
+    "requested_date": "2026-11-17",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "TE-075-GI",
+    "description": "Tee 3/4\" galv.",
+    "qty": 50.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Hex bolt M5x20 A2",
+    "qty": 5.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "M16x60 hex bolt",
+    "qty": 4.0,
+    "unit": "pack of 50",
+    "requested_date": "2026-11-17",
+    "notes": "urgent"
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "6201-ZZ",
+    "description": "Ball bearing",
+    "qty": 50.0,
+    "unit": "ea",
+    "requested_date": "2026-11-24",
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "CV-050-BR-16",
+    "description": "Non-return valve DN15 BR PN16",
+    "qty": 3.0,
+    "unit": "ea",
+    "requested_date": "2026-11-16",
+    "notes": "need 3.1 certificate"
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "6300",
+    "description": "Ball bearing 6300 open",
+    "qty": 2.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Tee 3/4\" stainless 316",
+    "qty": 8.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": "BV-075-BR-25",
+    "description": "Ball valve - spare",
+    "qty": 2.0,
+    "unit": "ea",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 550,
+  "out": 131,
+  "sec": 7.05,
+  "tries": 1
+ }
+}

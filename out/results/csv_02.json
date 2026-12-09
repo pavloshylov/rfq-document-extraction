@@ -1,0 +1,662 @@
+{
+ "doc_id": "csv_02",
+ "type": "csv",
+ "file": "docs/csv_02.csv",
+ "extraction": {
+  "customer": "Harbor Mechanical Ltd",
+  "rfq_no": "HM-26-3790",
+  "date": "2026-11-03"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "HM-2028",
+    "description": "10x30x9 ball bearing",
+    "qty": 50.0,
+    "unit": "ea",
+    "requested_date": "2026-12-05",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10246",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10246",
+      "mpn": "6200-ZZ",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10232",
+      "mpn": "6200",
+      "score": 0.963,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10239",
+      "mpn": "6200-2RS",
+      "score": 0.958,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10463",
+      "mpn": "6300",
+      "score": 0.222,
+      "how": "semantic",
+      "conflicts": [
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10211",
+      "mpn": "6010",
+      "score": 0.221,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "bore": 10,
+     "od": 30,
+     "width": 9
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "Flat washer M3 A2",
+    "qty": 2.0,
+    "unit": "ea",
+    "requested_date": "2026-12-10",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": null,
+    "confidence": 0.2101,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": "no catalog item fits the line",
+    "candidates": [
+     {
+      "sku": "NW-11261",
+      "mpn": "DIN125-M12-A2",
+      "score": 0.21,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11303",
+      "mpn": "DIN125-M16-A2",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11135",
+      "mpn": "DIN125-M6-A2",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11177",
+      "mpn": "DIN125-M8-A2",
+      "score": 0.207,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11219",
+      "mpn": "DIN125-M10-A2",
+      "score": 0.206,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M3",
+     "materials": [
+      "A2"
+     ]
+    }
+   },
+   "qty_base": 2.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "din933-m12x40-a2",
+    "description": "Bolt M12 x 40 stainless A2",
+    "qty": 2.0,
+    "unit": "pack of 50",
+    "requested_date": "2026-12-07",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11009",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11009",
+      "mpn": "DIN933-M12x40-A2",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10932",
+      "mpn": "DIN933-M10x40-A2",
+      "score": 0.217,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11065",
+      "mpn": "DIN933-M16x40-A2",
+      "score": 0.216,
+      "how": "semantic",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11023",
+      "mpn": "DIN933-M12x50-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10995",
+      "mpn": "DIN933-M12x30-A2",
+      "score": 0.215,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M12",
+     "length": 40,
+     "materials": [
+      "A2",
+      "STAINLESS"
+     ]
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Hex bolt M8x35",
+    "qty": 50.0,
+    "unit": "ea",
+    "requested_date": "2026-12-10",
+    "notes": "RoHS cert. required"
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The customer requested a hex bolt M8x35 without specifying the material, leaving multiple plausible candidates such as zinc plated, A2, and A4 stainless steel.",
+    "candidates": [
+     {
+      "sku": "NW-10834",
+      "mpn": "DIN933-M8x35-8.8Z",
+      "score": 0.958,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10827",
+      "mpn": "DIN933-M8x35-A2",
+      "score": 0.954,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10841",
+      "mpn": "DIN933-M8x35-A4",
+      "score": 0.951,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10813",
+      "mpn": "DIN933-M8x30-8.8Z",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10743",
+      "mpn": "DIN933-M6x30-8.8Z",
+      "score": 0.219,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "length": 35
+    },
+    "llm_usage": {
+     "in": 437,
+     "out": 58,
+     "sec": 10.66,
+     "tries": 1
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Pressure gauge 0-16 bar 63 mm",
+    "qty": 4.0,
+    "unit": "ea",
+    "requested_date": "2026-12-13",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The catalog contains only ball valves, whereas the RFQ requests a pressure gauge.",
+    "candidates": [
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.63,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11401",
+      "mpn": "BV-100-BR-16",
+      "score": 0.63,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11436",
+      "mpn": "BV-125-BR-16",
+      "score": 0.63,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11471",
+      "mpn": "BV-150-BR-16",
+      "score": 0.63,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11506",
+      "mpn": "BV-200-BR-16",
+      "score": 0.629,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "pn": 16
+    },
+    "llm_usage": {
+     "in": 400,
+     "out": 40,
+     "sec": 17.39,
+     "tries": 2
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "HM-9858",
+    "description": "25x52x15 ball bearing",
+    "qty": 4.0,
+    "unit": "ea",
+    "requested_date": "2026-12-08",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10337",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10337",
+      "mpn": "6205",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10344",
+      "mpn": "6205-2RS",
+      "score": 0.963,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10351",
+      "mpn": "6205-ZZ",
+      "score": 0.958,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10274",
+      "mpn": "6202",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     },
+     {
+      "sku": "NW-10421",
+      "mpn": "6209",
+      "score": 0.225,
+      "how": "semantic",
+      "conflicts": [
+       "bore",
+       "od",
+       "width"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "bore": 25,
+     "od": 52,
+     "width": 15
+    }
+   },
+   "qty_base": 4.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "HM-8424",
+    "description": "Screw hex head DIN933 M8",
+    "qty": 1000.0,
+    "unit": "ea",
+    "requested_date": "2026-12-13",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10799",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10799",
+      "mpn": "DIN933-M8x25-A4",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10813",
+      "mpn": "DIN933-M8x30-8.8Z",
+      "score": 0.935,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10876",
+      "mpn": "DIN933-M8x50-8.8Z",
+      "score": 0.935,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10771",
+      "mpn": "DIN933-M8x20-8.8Z",
+      "score": 0.933,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10834",
+      "mpn": "DIN933-M8x35-8.8Z",
+      "score": 0.933,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M8",
+     "std": "933"
+    }
+   },
+   "qty_base": 1000.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": "UN 075 BR",
+    "description": "Union - spare",
+    "qty": 50.0,
+    "unit": "ea",
+    "requested_date": "2026-11-30",
+    "notes": "ship with order 4471"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11933",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11933",
+      "mpn": "UN-075-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11968",
+      "mpn": "UN-125-SS",
+      "score": 0.626,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11982",
+      "mpn": "UN-150-SS",
+      "score": 0.624,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11947",
+      "mpn": "UN-100-BR",
+      "score": 0.624,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11961",
+      "mpn": "UN-125-BR",
+      "score": 0.624,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "union"
+    }
+   },
+   "qty_base": 50.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Hex nipple 2\"",
+    "qty": 12.0,
+    "unit": "ea",
+    "requested_date": "2026-11-20",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The RFQ requests a 2 inch hex nipple but does not specify the material, leaving multiple valid candidates in brass, galvanized steel, and stainless steel.",
+    "candidates": [
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.976,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11912",
+      "mpn": "NP-200-GI",
+      "score": 0.971,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11905",
+      "mpn": "NP-200-SS",
+      "score": 0.97,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.229,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.227,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 2.0
+    },
+    "llm_usage": {
+     "in": 361,
+     "out": 55,
+     "sec": 8.88,
+     "tries": 1
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 549,
+  "extract_out": 134,
+  "extract_sec": 7.49,
+  "extract_tries": 1,
+  "rerank_calls": 3,
+  "rerank_in": 1198,
+  "rerank_out": 153,
+  "wall_sec": 37.36
+ }
+}

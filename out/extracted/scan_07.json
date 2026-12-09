@@ -1,0 +1,114 @@
+{
+ "extraction": {
+  "customer": "Linden Conveyor Systems",
+  "rfq_no": "LCS-6764",
+  "date": "2026-11-17",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "1-1/2\" ball valve PN25",
+    "qty": 5,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "din933-m10x30-8.8z",
+    "description": "Bolt M10 x 30 8.8 ZP",
+    "qty": 500,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Ball bearing 6005 metal shielded",
+    "qty": 8,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "CP-075-SS",
+    "description": "Coupling 3/4\" SS316",
+    "qty": 12,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "RoHS cert. required"
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": null,
+    "description": "Hex bolt M20x80 8.8 zinc plated",
+    "qty": 10,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "6008 2Z",
+    "description": "Ball bearing",
+    "qty": 25,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": "urgent"
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": "62100",
+    "description": "brg 6210 open",
+    "qty": 50,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Hex bolt M10x30",
+    "qty": 250,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Bearing 6306 sealed 2RS",
+    "qty": 20,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": "6308-2SR",
+    "description": "BRG 6308 rubber sealed",
+    "qty": 6,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 11,
+    "customer_part_no": "CP-050-SS",
+    "description": "Coupling 1/2\" SS316",
+    "qty": 50,
+    "unit": "pc",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 1342,
+  "out": 958,
+  "sec": 11.72,
+  "tries": 1
+ }
+}

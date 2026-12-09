@@ -1,0 +1,361 @@
+{
+ "doc_id": "pdf_20",
+ "type": "pdf",
+ "file": "docs/pdf_20.pdf",
+ "extraction": {
+  "customer": "Marlow Agricultural Supply",
+  "rfq_no": "MAS-RFQ-529",
+  "date": "2026-11-13"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "CP 125 SS",
+    "description": "Coupling - spare",
+    "qty": 100.0,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-12052",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-12052",
+      "mpn": "CP-125-SS",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12031",
+      "mpn": "CP-100-BR",
+      "score": 0.636,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12045",
+      "mpn": "CP-125-BR",
+      "score": 0.636,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12059",
+      "mpn": "CP-150-BR",
+      "score": 0.635,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-12003",
+      "mpn": "CP-050-BR",
+      "score": 0.635,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "coupling"
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "DIN933-M10x25-8.8Z",
+    "description": "Bolt M10 x 25 8.8 ZP",
+    "qty": 5.0,
+    "unit": "box of 100",
+    "requested_date": "2026-12-10",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10897",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10897",
+      "mpn": "DIN933-M10x25-8.8Z",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10960",
+      "mpn": "DIN933-M10x50-8.8Z",
+      "score": 0.212,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11058",
+      "mpn": "DIN933-M12x80-8.8Z",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-11114",
+      "mpn": "DIN933-M16x80-8.8Z",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "size",
+       "length"
+      ]
+     },
+     {
+      "sku": "NW-10939",
+      "mpn": "DIN933-M10x40-8.8Z",
+      "score": 0.211,
+      "how": "semantic",
+      "conflicts": [
+       "length"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt",
+     "size": "M10",
+     "length": 25,
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 500.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "NP-050-GI",
+    "description": "Nipple - spare",
+    "qty": 10.0,
+    "unit": "each",
+    "requested_date": "2026-12-02",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11807",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11807",
+      "mpn": "NP-050-GI",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11856",
+      "mpn": "NP-125-BR",
+      "score": 0.649,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.648,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11863",
+      "mpn": "NP-125-SS",
+      "score": 0.648,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.648,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "nipple"
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "DN15 brass union",
+    "qty": 8.0,
+    "unit": "each",
+    "requested_date": "2026-12-04",
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11919",
+    "confidence": 0.9254,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11919",
+      "mpn": "UN-050-BR",
+      "score": 0.925,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11975",
+      "mpn": "UN-150-BR",
+      "score": 0.197,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11961",
+      "mpn": "UN-125-BR",
+      "score": 0.197,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11947",
+      "mpn": "UN-100-BR",
+      "score": 0.197,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11933",
+      "mpn": "UN-075-BR",
+      "score": 0.196,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "union",
+     "size_in": 0.5,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 8.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "NP050BR",
+    "description": "Nipple (as before)",
+    "qty": 5.0,
+    "unit": "each",
+    "requested_date": "2026-12-21",
+    "notes": "for planned shutdown"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11793",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.652,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11856",
+      "mpn": "NP-125-BR",
+      "score": 0.651,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11814",
+      "mpn": "NP-075-BR",
+      "score": 0.651,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.651,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "nipple"
+    }
+   },
+   "qty_base": 5.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 400,
+  "extract_sec": 6.2,
+  "extract_tries": 1,
+  "rerank_calls": 0,
+  "rerank_in": 0,
+  "rerank_out": 0,
+  "wall_sec": 0.13
+ }
+}

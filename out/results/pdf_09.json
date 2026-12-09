@@ -1,0 +1,727 @@
+{
+ "doc_id": "pdf_09",
+ "type": "pdf",
+ "file": "docs/pdf_09.pdf",
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-8457",
+  "date": "2026-11-21"
+ },
+ "alerts": [],
+ "lines": [
+  {
+   "extracted": {
+    "line_no": 1,
+    "customer_part_no": "6007-3RS",
+    "description": "Ball bearing 6007 sealed 2RS",
+    "qty": 4,
+    "unit": "box of 10",
+    "requested_date": null,
+    "notes": "please confirm lead time"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10155",
+    "confidence": 0.9101,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10155",
+      "mpn": "6007-2RS",
+      "score": 0.91,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10071",
+      "mpn": "6003-2RS",
+      "score": 0.397,
+      "how": "fuzzy",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10617",
+      "mpn": "6307-2RS",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10197",
+      "mpn": "6009-2RS",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     },
+     {
+      "sku": "NW-10659",
+      "mpn": "6309-2RS",
+      "score": 0.226,
+      "how": "semantic",
+      "conflicts": [
+       "designation"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "bearing",
+     "designation": "6007",
+     "seal": "2RS"
+    }
+   },
+   "qty_base": 40.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 2,
+    "customer_part_no": "RL3056",
+    "description": "2\" tee",
+    "qty": 12,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11779",
+    "confidence": 0.97,
+    "method": "xref",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11779",
+      "mpn": "TE-200-SS",
+      "score": 0.97,
+      "how": "xref",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11772",
+      "mpn": "TE-200-BR",
+      "score": 0.934,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11786",
+      "mpn": "TE-200-GI",
+      "score": 0.928,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11674",
+      "mpn": "TE-050-SS",
+      "score": 0.203,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11758",
+      "mpn": "TE-150-SS",
+      "score": 0.201,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "tee",
+     "size_in": 2.0
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 3,
+    "customer_part_no": "DIN933 M8x40 A4",
+    "description": "Hex bolt",
+    "qty": 100,
+    "unit": "each",
+    "requested_date": null,
+    "notes": "call before delivery"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-10862",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-10862",
+      "mpn": "DIN933-M8x40-A4",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11044",
+      "mpn": "DIN933-M12x60-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11030",
+      "mpn": "DIN933-M12x50-8.8Z",
+      "score": 0.663,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11016",
+      "mpn": "DIN933-M12x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-10757",
+      "mpn": "DIN933-M6x40-8.8Z",
+      "score": 0.662,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "hex bolt"
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 4,
+    "customer_part_no": "DIN934-M6-8ZZ",
+    "description": "Hex nut M6 zp",
+    "qty": 1,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11128",
+    "confidence": 0.9474,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11128",
+      "mpn": "DIN934-M6-8Z",
+      "score": 0.947,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11296",
+      "mpn": "DIN934-M16-8Z",
+      "score": 0.393,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11170",
+      "mpn": "DIN934-M8-8Z",
+      "score": 0.378,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11254",
+      "mpn": "DIN934-M12-8Z",
+      "score": 0.369,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11212",
+      "mpn": "DIN934-M10-8Z",
+      "score": 0.368,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nut",
+     "size": "M6",
+     "materials": [
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 250.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 5,
+    "customer_part_no": "TE-050-BR",
+    "description": "Tee (as before)",
+    "qty": 12,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11667",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11667",
+      "mpn": "TE-050-BR",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11758",
+      "mpn": "TE-150-SS",
+      "score": 0.639,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11737",
+      "mpn": "TE-125-SS",
+      "score": 0.639,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11674",
+      "mpn": "TE-050-SS",
+      "score": 0.637,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11751",
+      "mpn": "TE-150-BR",
+      "score": 0.636,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "type": "tee"
+    }
+   },
+   "qty_base": 12.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 6,
+    "customer_part_no": "DIN1255-M8-8.8Z",
+    "description": "Washer M8 DIN125 8.8 ZP",
+    "qty": 8,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11184",
+    "confidence": 0.9547,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11184",
+      "mpn": "DIN125-M8-8.8Z",
+      "score": 0.955,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11142",
+      "mpn": "DIN125-M6-8.8Z",
+      "score": 0.389,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11226",
+      "mpn": "DIN125-M10-8.8Z",
+      "score": 0.378,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11310",
+      "mpn": "DIN125-M16-8.8Z",
+      "score": 0.377,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     },
+     {
+      "sku": "NW-11268",
+      "mpn": "DIN125-M12-8.8Z",
+      "score": 0.377,
+      "how": "fuzzy",
+      "conflicts": [
+       "size"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "washer",
+     "size": "M8",
+     "std": "125",
+     "materials": [
+      "8.8",
+      "ZINC"
+     ]
+    }
+   },
+   "qty_base": 800.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 7,
+    "customer_part_no": "NP-150-RB",
+    "description": "1-1/2\" BR hex nipple",
+    "qty": 10,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11877",
+    "confidence": 0.9143,
+    "method": "fuzzy",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11877",
+      "mpn": "NP-150-BR",
+      "score": 0.914,
+      "how": "fuzzy",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11793",
+      "mpn": "NP-050-BR",
+      "score": 0.232,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11856",
+      "mpn": "NP-125-BR",
+      "score": 0.231,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11835",
+      "mpn": "NP-100-BR",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11898",
+      "mpn": "NP-200-BR",
+      "score": 0.23,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "nipple",
+     "size_in": 1.5,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 10.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 8,
+    "customer_part_no": null,
+    "description": "Union 1-1/4\" brass",
+    "qty": 100,
+    "unit": "each",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11961",
+    "confidence": 0.9624,
+    "method": "semantic",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11961",
+      "mpn": "UN-125-BR",
+      "score": 0.962,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11975",
+      "mpn": "UN-150-BR",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11947",
+      "mpn": "UN-100-BR",
+      "score": 0.22,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11919",
+      "mpn": "UN-050-BR",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11933",
+      "mpn": "UN-075-BR",
+      "score": 0.218,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "union",
+     "size_in": 1.25,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 100.0,
+   "unit_base": "pcs"
+  },
+  {
+   "extracted": {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Hydraulic hose 1/2\" 2SN, 10 m coil",
+    "qty": 20,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   "flags": [],
+   "match": {
+    "tie": true,
+    "sku": null,
+    "confidence": 0.3,
+    "method": "llm_none",
+    "llm_used": true,
+    "reason": "The catalog does not contain hydraulic hoses, only ball valves and check valves.",
+    "candidates": [
+     {
+      "sku": "NW-11338",
+      "mpn": "BV-050-BR-25",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11331",
+      "mpn": "BV-050-BR-16",
+      "score": 0.634,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11345",
+      "mpn": "BV-050-SS-40",
+      "score": 0.632,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11359",
+      "mpn": "CV-050-SS-40",
+      "score": 0.628,
+      "how": "semantic",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11352",
+      "mpn": "CV-050-BR-16",
+      "score": 0.626,
+      "how": "semantic",
+      "conflicts": []
+     }
+    ],
+    "parsed": {
+     "size_in": 0.5
+    },
+    "llm_usage": {
+     "in": 420,
+     "out": 39,
+     "sec": 3.12,
+     "tries": 1
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "m"
+  },
+  {
+   "extracted": {
+    "line_no": 10,
+    "customer_part_no": "BV-100-BR-25",
+    "description": "Ball valve 1 inch brass PN25",
+    "qty": 20,
+    "unit": "each",
+    "requested_date": null,
+    "notes": "alternative brand OK"
+   },
+   "flags": [],
+   "match": {
+    "tie": false,
+    "sku": "NW-11408",
+    "confidence": 0.97,
+    "method": "exact",
+    "llm_used": false,
+    "reason": null,
+    "candidates": [
+     {
+      "sku": "NW-11408",
+      "mpn": "BV-100-BR-25",
+      "score": 0.97,
+      "how": "exact",
+      "conflicts": []
+     },
+     {
+      "sku": "NW-11478",
+      "mpn": "BV-150-BR-25",
+      "score": 0.234,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11443",
+      "mpn": "BV-125-BR-25",
+      "score": 0.233,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11338",
+      "mpn": "BV-050-BR-25",
+      "score": 0.233,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     },
+     {
+      "sku": "NW-11373",
+      "mpn": "BV-075-BR-25",
+      "score": 0.228,
+      "how": "semantic",
+      "conflicts": [
+       "size_in"
+      ]
+     }
+    ],
+    "parsed": {
+     "type": "ball valve",
+     "size_in": 1.0,
+     "pn": 25,
+     "materials": [
+      "BRASS"
+     ]
+    }
+   },
+   "qty_base": 20.0,
+   "unit_base": "pcs"
+  }
+ ],
+ "usage": {
+  "extract_in": 782,
+  "extract_out": 900,
+  "extract_sec": 4.8,
+  "extract_tries": 1,
+  "rerank_calls": 1,
+  "rerank_in": 420,
+  "rerank_out": 39,
+  "wall_sec": 3.89
+ }
+}

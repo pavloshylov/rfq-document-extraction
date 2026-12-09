@@ -1,0 +1,114 @@
+{
+ "extraction": {
+  "customer": "Ridgeline Packaging Co.",
+  "rfq_no": "RP-RFQ-0875",
+  "date": "2026-11-27",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": null,
+    "description": "Ball bearing 6007 2RS",
+    "qty": 2,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": "NP 050 BR",
+    "description": "Hex nipple 1/2 inch BR",
+    "qty": 5,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": null,
+    "description": "Non-return valve 1 inch stainless 316 PN40",
+    "qty": 6,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": null,
+    "description": "Hex nut M6 stainless steel",
+    "qty": 3,
+    "unit": "box of 100",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "RL1417",
+    "description": "Threaded rod - spare",
+    "qty": 5,
+    "unit": "m",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": "el90-100-br",
+    "description": "Elbow 90° 1\" brass",
+    "qty": 20,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 7,
+    "customer_part_no": null,
+    "description": "1/2 inch inox hex nipple",
+    "qty": 100,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "ship with order 4471"
+   },
+   {
+    "line_no": 8,
+    "customer_part_no": "RL2103",
+    "description": "Ball bearing - spare",
+    "qty": 8,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 9,
+    "customer_part_no": null,
+    "description": "Safety gloves size 9 (pair)",
+    "qty": 5,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 10,
+    "customer_part_no": null,
+    "description": "1/2 inch SS316 ball valve PN40",
+    "qty": 6,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 11,
+    "customer_part_no": "EL90-050-I",
+    "description": "elb 90° 1/2\" GI",
+    "qty": 50,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   }
+  ]
+ },
+ "usage": {
+  "in": 580,
+  "out": 699,
+  "sec": 10.7,
+  "tries": 1
+ }
+}

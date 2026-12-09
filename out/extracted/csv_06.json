@@ -1,0 +1,69 @@
+{
+ "extraction": {
+  "customer": "Tessin Pump Works GmbH",
+  "rfq_no": "TPW/2026/5639",
+  "date": "2026-10-17",
+  "lines": [
+   {
+    "line_no": 1,
+    "customer_part_no": "DIN933-M6x16-A2",
+    "description": "Spare hex bolt",
+    "qty": 10.0,
+    "unit": "box of 250",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 2,
+    "customer_part_no": null,
+    "description": "DN15 SS316 ball valve PN40",
+    "qty": 2.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-04",
+    "notes": null
+   },
+   {
+    "line_no": 3,
+    "customer_part_no": "TPW-22267",
+    "description": "Hex bolt",
+    "qty": 50.0,
+    "unit": "pcs",
+    "requested_date": "2026-11-07",
+    "notes": null
+   },
+   {
+    "line_no": 4,
+    "customer_part_no": "TPW-55482",
+    "description": "Ball bearing",
+    "qty": 10.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 5,
+    "customer_part_no": "DIN933 M8X50 8.8Z",
+    "description": "Bolt M8 x 50 zinc plated 8.8",
+    "qty": 1000.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": null
+   },
+   {
+    "line_no": 6,
+    "customer_part_no": null,
+    "description": "Elbow 90° 3/4\"",
+    "qty": 8.0,
+    "unit": "pcs",
+    "requested_date": null,
+    "notes": "please confirm lead time"
+   }
+  ]
+ },
+ "usage": {
+  "in": 389,
+  "out": 139,
+  "sec": 0.8,
+  "tries": 1
+ }
+}

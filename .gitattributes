@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.jpg binary
+*.xlsx binary
+data/** -text
+assets/** -text
+out/** -text
